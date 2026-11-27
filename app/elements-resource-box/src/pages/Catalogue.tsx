@@ -785,17 +785,17 @@ export function Catalogue() {
             cell: (info) => joinArr(info.getValue()),
             size: 140,
           }),
-          columnHelper.accessor("study_corpora", {
-            header: () => <Row gap={0.5}>Study Corpus</Row>,
-            cell: (info) =>
-              joinArr(
-                info
-                  .getValue()
-                  .sort()
-                  .map((val) => STUDY_CORPUSES[val] || val),
-              ),
-            size: 120,
-          }),
+        columnHelper.accessor("study_corpora", {
+          header: () => <Row gap={0.5}>Study Corpus</Row>,
+          cell: (info) =>
+            joinArr(
+              info
+                .getValue()
+                .sort()
+                .map((val) => STUDY_CORPUSES[val] || val),
+            ),
+          size: 120,
+        }),
       ].filter(Boolean) as ColumnDef<ItemWithCluster>[],
     [
       showOtherColumns,
