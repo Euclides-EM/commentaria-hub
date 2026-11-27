@@ -36,15 +36,12 @@ import { FaCheck, FaChevronDown, FaChevronRight } from "react-icons/fa";
 import { AiFillEdit, AiOutlineCopy } from "react-icons/ai";
 import { SEA_COLOR } from "../utils/colors.ts";
 import { AuthContext } from "../contexts/Auth.ts";
-import { TOOLTIP_BOOK_TYPE } from "../components/map/MapTooltips.tsx";
-import { HelpTip } from "../components/map/Filter.tsx";
 import { Switch, SwitchOption } from "../components/map/Switch.tsx";
 import { Stats } from "../components/Stats.tsx";
 import { exportCitationsAsRTF } from "../utils/chicagoCitationExport";
 import { useLocalStorage } from "usehooks-ts";
 import { withAppBasePath } from "../utils/basePath";
 import { PiArrowBendDownRightBold } from "react-icons/pi";
-import { inEuclidesMode } from "../utils/mode.ts";
 import { useAutoOpenEditionFromQuery } from "../hooks/useAutoOpenEditionFromQuery.ts";
 import { FacsimileLinks } from "../components/FacsimileLinks.tsx";
 import { openAuthenticatedFacsimilePDF } from "../utils/facsimilePdf.ts";
@@ -210,10 +207,6 @@ const LanguageSpan = styled.span`
   background-color: #e0e0e0;
   border-radius: 0.25rem;
   font-size: 0.8rem;
-`;
-
-const StyledHelpTip = styled(HelpTip)`
-  margin: 0;
 `;
 
 const ExportButton = styled.button`
@@ -792,16 +785,6 @@ export function Catalogue() {
             cell: (info) => joinArr(info.getValue()),
             size: 140,
           }),
-        !inEuclidesMode() &&
-          columnHelper.accessor("type", {
-            header: () => (
-              <Row gap={0.5}>
-                Classification <StyledHelpTip tooltipId={TOOLTIP_BOOK_TYPE} />
-              </Row>
-            ),
-            size: 140,
-          }),
-        inEuclidesMode() &&
           columnHelper.accessor("study_corpora", {
             header: () => <Row gap={0.5}>Study Corpus</Row>,
             cell: (info) =>

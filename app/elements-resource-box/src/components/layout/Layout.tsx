@@ -4,15 +4,17 @@ import styled from "@emotion/styled";
 import { FilterPane } from "../map/FilterPane";
 import { MAIN_CONTENT_ID, MAP_ROUTE, NAVBAR_HEIGHT } from "./routes.ts";
 import { useEditFilter } from "../../contexts/FilterEditContext";
+import { inTitlePagesMode } from "../../utils/mode.ts";
 
 const LayoutContainer = styled.div`
   height: 100vh;
   width: 100vw;
 `;
 
-const ContentRow = styled.div`
+const ContentRow = styled.div<{ withHeader: boolean }>`
   display: flex;
-  height: calc(100vh - ${NAVBAR_HEIGHT}px);
+  height: ${({ withHeader }) =>
+    withHeader ? `calc(100vh - ${NAVBAR_HEIGHT}px)` : "100vh"};
 `;
 
 const MainContent = styled.main`
@@ -29,12 +31,13 @@ export function Layout() {
   const { filterOpen, setFilterOpen } = useEditFilter();
   const location = useLocation();
   const isMapRoute = location.pathname === MAP_ROUTE;
+  const withHeader = !inTitlePagesMode();
 
   return (
     <LayoutContainer>
-      <Navigation />
+      {withHeader && <Navigation />}
       {isMapRoute && <FilterPane overlay />}
-      <ContentRow>
+      <ContentRow withHeader={withHeader}>
         {!isMapRoute && <FilterPane />}
         <MainContent
           id={MAIN_CONTENT_ID}

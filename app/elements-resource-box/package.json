@@ -5,10 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "euclides": "vite --mode euclides",
-    "euclides:huma-num": "VITE_BACKEND_URL=https://euclides.huma-num.fr/commentaria vite --mode euclides",
+    "euclides:huma-num": "VITE_BACKEND_URL=https://euclides.huma-num.fr/commentaria vite",
     "build": "tsc -b && vite build",
-    "build:euclides:huma-num": "VITE_BACKEND_URL=https://euclides.huma-num.fr/commentaria tsc -b && vite build --mode euclides",
+    "build:euclides:huma-num": "tsc -b && VITE_BACKEND_URL=https://euclides.huma-num.fr/commentaria vite build",
+    "title-pages": "VITE_TITLE_PAGES_MODE=true vite",
+    "build:title-pages": "tsc -b && VITE_TITLE_PAGES_MODE=true vite build",
+    "redirect": "VITE_REDIRECT_URL=https://euclides.huma-num.fr/resourcebox vite",
+    "build:redirect": "tsc -b && VITE_REDIRECT_URL=https://euclides.huma-num.fr/resourcebox vite build",
     "lint": "eslint . --max-warnings 0",
     "preview": "vite preview",
     "format": "prettier --write ."

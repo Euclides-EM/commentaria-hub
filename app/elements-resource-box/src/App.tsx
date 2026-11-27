@@ -5,7 +5,6 @@ import {
   Route,
   RouterProvider,
 } from "react-router-dom";
-import { HomeResourceBox } from "./pages/HomeResourceBox.tsx";
 import { Gallery } from "./pages/Gallery.tsx";
 import { Layout } from "./components/layout/Layout";
 import { TourProvider } from "@reactour/tour";
@@ -31,7 +30,7 @@ import { Presentation } from "./pages/Presentation.tsx";
 import { Diagrams } from "./pages/Diagrams.tsx";
 import { useLocalStorage } from "usehooks-ts";
 import { AuthContext } from "./contexts/Auth.ts";
-import { inEuclidesMode } from "./utils/mode.ts";
+import { inTitlePagesMode } from "./utils/mode.ts";
 import { HomeCommentaria } from "./pages/HomeCommentaria.tsx";
 import { getRouterBasename } from "./utils/basePath.ts";
 import { configureHubApi } from "./api/hubApiConfig.ts";
@@ -41,8 +40,25 @@ import { Sep24Page } from "./pages/sep24/Sep24Page.tsx";
 import { Nov24Page } from "./pages/nov24/Nov24Page.tsx";
 import { HerigoneMar26Page } from "./pages/herigone-mar26/HerigoneMar26Page.tsx";
 
-const router = createBrowserRouter(
-  createRoutesFromElements(
+const titlePagesRoutes = createRoutesFromElements(
+  <Route
+    element={
+      <NuqsAdapter>
+        <FilterAppliedProvider>
+          <Layout />
+        </FilterAppliedProvider>
+      </NuqsAdapter>
+    }
+  >
+    <Route
+      path={TITLE_PAGES_ROUTE}
+      element={<Gallery titlePagesModeOn={true} />}
+    />
+    <Route path="*" element={<Navigate replace to={TITLE_PAGES_ROUTE} />} />
+  </Route>,
+);
+
+const defaultRoutes = createRoutesFromElements(
     <>
       <Route
         element={
@@ -55,7 +71,7 @@ const router = createBrowserRouter(
       >
         <Route
           path={HOME_ROUTE}
-          element={inEuclidesMode() ? <HomeCommentaria /> : <HomeResourceBox />}
+          element={<HomeCommentaria />}
         />
         <Route
           path={GALLERY_ROUTE}
@@ -98,7 +114,10 @@ const router = createBrowserRouter(
       <Route path="/herigone-mar26" element={<HerigoneMar26Page />} />
       <Route path="*" element={<Navigate replace to={HOME_ROUTE} />} />
     </>,
-  ),
+);
+
+const router = createBrowserRouter(
+  inTitlePagesMode() ? titlePagesRoutes : defaultRoutes,
   { basename: getRouterBasename() },
 );
 
@@ -107,14 +126,16 @@ export function App() {
     "resource-box-auth",
     null,
   );
-  configureHubApi(authToken);
+  const titlePagesMode = inTitlePagesMode();
+  configureHubApi(titlePagesMode ? null : authToken);
 
   return (
     <AuthContext.Provider
-      value={{
-        token: authToken,
-        setToken: setAuthToken,
-      }}
+      value={
+        titlePagesMode
+          ? { token: null, setToken: () => {} }
+          : { token: authToken, setToken: setAuthToken }
+      }
     >
       <RouterProvider router={router} />
     </AuthContext.Provider>

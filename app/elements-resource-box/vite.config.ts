@@ -49,7 +49,7 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [react(), svgr(), basePathRedirectPlugin(base)],
     server: {
-      port: mode === "euclides" ? 5195 : 5190,
+      port: 5195,
       allowedHosts: ["euclides.huma-num.fr"],
     },
   };

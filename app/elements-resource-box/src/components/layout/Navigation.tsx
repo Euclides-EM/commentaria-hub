@@ -13,7 +13,6 @@ import { FilterButton } from "./FilterButton";
 import { MobileNavigation } from "./MobileNavigation";
 import { NavItems } from "./NavItem";
 import { useIsMobile } from "./isMobile.ts";
-import { inEuclidesMode } from "../../utils/mode.ts";
 import { useNavigateWithQuery } from "../../utils/navigationUtils";
 import { useEditFilter } from "../../contexts/FilterEditContext.tsx";
 
@@ -27,7 +26,7 @@ const NavContainer = styled.nav`
   width: 100vw;
   padding: 1rem;
   height: calc(${NAVBAR_HEIGHT}px - 2rem);
-  background-color: ${inEuclidesMode() ? "DarkSlateGray" : "black"};
+  background-color: DarkSlateGray;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   z-index: 1001;
 `;
@@ -93,9 +92,7 @@ export function Navigation() {
       <NavContainer>
         <NavContent>
           <SiteTitle onClick={() => navigateWithQuery(HOME_ROUTE)}>
-            {inEuclidesMode()
-              ? "Commentaria in Euclidem"
-              : "Euclid's Elements: A Resource Box"}
+            Commentaria in Euclidem
           </SiteTitle>
           <StyledBoxIcon onClick={() => navigateWithQuery(HOME_ROUTE)} />
           <VerticalLine />
