@@ -123,6 +123,7 @@ func (ec *EnvConfig) defaultAllowedOriginsCORS() []string {
 	domains := []string{
 		"euclides.huma-num.fr",
 		"elements-resource-box.netlify.app",
+		"elements-title-pages.netlify.app",
 		"localhost",
 		"127.0.0.1",
 	}
