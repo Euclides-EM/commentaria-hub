@@ -32,21 +32,21 @@
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_737a7n
 
-637/945
+764/945
 
 ## Rome_1589_vol2
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_8e08i6
 
-589/1063
+702/1063
+
+# Manual Curation
 
 ## Pisa_1658
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_469aie
 
-438/509
-
-# Manual Curation
+Skipped Kraken, run OCR with Opus.
 
 ## Venice_1505
 
