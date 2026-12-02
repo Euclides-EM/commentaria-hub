@@ -1,0 +1,14 @@
+<!-- Running title: LIBER II. -->
+<!-- Page number: 93 -->
+
+propterea A B E angulus non erit (cùm angulus in inclinatione conſiſtat); & prius oſtenſus fuit angulus quolibet obtuſo maior, quod impoſſibile eſt. Non igitur curuilinei, aut mixti veri ſunt anguli. Et re vera mirum eſt Inuentorem horum mirabilium angulorum, poſtquàm adnotauit angulum contingentię minorem eſſe quolibet acuto rectilineo, & angulum ſemicirculi maximum omnium acutorum rectilineorum, tertium, & quartum miraculum tacuiſſe; nimirum angulum à tangente E B, & oppoſita peripheria conuexa B A contentum, duobus rectis maiorem eſſe; atque angulum à tangente E B, & concaua peripheria A B comprehenſum, maiorem eſſe quolibet obtuſo angulo rectilineo. At ego ex hac diſſimulatione conijcio percepiſſe auctorem ipſum curuam circuli peripheriam A B cum tangente B E in directum continuatam eſſe; quod rationi, & naturę valdè conſentaneum eſt. Ducta enim circuli peripheria N B O ęquali peripheriæ circuli A B C, & tangente eam in B. manifeſtum eſt angulum contingentię N B E ęqualem eſſe angulo A B G; & additis communiter duobus angulis A B D, & D B E, erunt tres anguli N B E, E B D, & D B A, ideſt duo anguli N B D, & D B A, ſimul ſumpti, ęquales tribus angulis G B A, A B D, D B E, ideſt duobus angulis rectis G B D, D B E, ſimul ſumptis. Quare ad punctum B rectę lineæ D B conueniunt duę lineę A B, N B, non ad eaſdem partes ductæ, quę cum illa efficiunt duos angulos, deinceps æqules duobus rectis; & propterea, ſi fieri poteſt, vt duę lineę curuę continuentur directè abſque fractione, & inclinatione, k
+
+[Margin]
+k prop. 13. lib. 1.
+[/Margin]
+
+neceſſariò lineę A B, & B N in directum erunt continuatę; cùmque duę curuæ A B, & B C ſeſe in directum continuari conceſſæ ſint, cur eadem linea curua A B cum intermedia recta tangente B E non dicetur in directum conſtituta, dum in puncto B illę lineę non franguntur, neque inflectuntur? Nonne concipi poteſt punctum fluere itinere curuo, & poſtea dirigere ſuum curſum abſque vlla fractione, aut ſectione? Nonne lege naturę pila B in peripheria rotę, vel fundę A B reuoluta, impetum acquirit circularem A B, & idemmet circularis impetus poſtea continuatur, & dirigitur per rectam tangentem B E? Certum eſt ergo curuam peripheriam B A in directum continuari non minus cum tangente B E, quàm cum peripherijs B N, aut B C; & propterea ſicuti non eſt inclinata peripheria A B cum peripheria N B, vel cum C B, ita neque inclinata erit peripheria A B cum tangente B E: ideoque peripheria C B, & tangens E B, neque ad inuicem inclinatę erunt; eo quod ſuper aliquam lineam A B E quęlibet linea eleuata duos angulos deinceps efficere debet, aut nullum. Cùmque linea curua C B cum curua A B, neque inclinationem, neque angulum efficiat, nulla ratione ſpatium contingentiæ C B E, quod ei deinceps eſt, incliuatio, aut angulus erit. Quod erat probandum.
+
+Poſtremò animaduertendum eſt Inclinationem ſolummodo eſſentiam
+
+<!-- Catchword: anguli -->

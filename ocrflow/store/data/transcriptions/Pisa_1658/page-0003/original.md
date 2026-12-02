@@ -1,0 +1,1 @@
+[Illustration: engraved armorial bookplate pasted on marbled endpaper; mitred winged cherub above two ovals, one with a lamb in a landscape, the other with a radiant cross above an anchor, and a coat of arms below; labels "INVENTA LEVETVR", "FRANCISCUS PRÆPOSITUS CANN", "REGG. IN POLLING Anno 1744", "QUONIAM SUSCEPISTI ME", "EXALTABO TE.", "P.S. 27", "Iungwierth Sc. Mon."]
