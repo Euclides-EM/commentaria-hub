@@ -81,7 +81,7 @@ func NewOCRFlowApp() (*OCRFlowApp, error) {
 		return err
 	})
 	editionPreferredTranscriptionStore := store.NewEditionPreferredAnnotationSql(sqlDB)
-	editionStore := store.NewEditionCSV(env.ItemsMetadataStoreDir(), editionPreferredTranscriptionStore.OnDeleteEdition)
+	editionStore := store.NewEditionCSV(env.ItemsMetadataStoreDir(), fileSystemManager.DatasetImagesDirByID(titlepage.DatasetID), editionPreferredTranscriptionStore.OnDeleteEdition)
 	facsimileStore := store.NewFacsimileSql(sqlDB, env.ItemsMetadataStoreDir())
 	datasetStore := store.NewDatasetSQL(sqlDB, fileSystemManager)
 	annotationStore := store.NewAnnotationSQL(sqlDB)
