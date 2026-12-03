@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">THE ELEMENTS OF GEOMETRIE of the most auncient Philosopher EVCLIDE of Megara. Faithfully (now first) translated into the Englishe toung, by H. Billingsley, Citizen of London. Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age. With a very fruitfull Præface made by M. I. Dee, specifying the chiefe Mathematicall Sciences, what they are, and wherunto commodious: where, also, are disclosed certaine new Secrets Mathematicall and Mechanicall, vntill these our daies, greatly missed.</title>
+            <title type="short">The elements of geometrie of the most ancient philosopher Euclide of Megara</title>
+            <editor>Henry Billingsley</editor>
+            <editor>John Dee</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>London</pubPlace>
+            <date when="1570">1570</date>
+            <publisher>John Daye</publisher>
+            <p>Imprint: Imprinted at London by Iohn Daye.</p>
+            <p>Colophon: AT LONDON Printed by Iohn Daye, dwelling ouer Aldersgate beneath Saint Martins. These Bookes are to be solde at his shop vnder the gate. 1570.</p>
+            <p>Digital scan: https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">London_1570</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">english</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">London_1570_tp.png</note>
+            <note type="shelfmark[0].copyright">Public domain. The Library considers that this work is no longer under copyright protection</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="280"></pb>
+      <div type="transcription" n="280">
+        <ab xml:id="transcription_anon_blk_page_280_1" type="running-title">
+          <l xml:id="line_page_280_1_1">The third Booke.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_2" type="paragraph">
+          <l xml:id="line_page_280_2_1">ſquares of the lines FB and BD. Take away the ſquare of the line FB which is common to them both. Wherefore that which remayneth, namely, that which is contayned vnder the lines AD and DC, is equall to the ſquare made of the line DB which toucheth the circle.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_3" type="margin">
+          <l xml:id="line_page_280_3_1">The ſecond caſe.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_4" type="paragraph">
+          <l xml:id="line_page_280_4_1">But now ſuppoſe that the right line DC be not drawen by the centre of the circle ABC.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_5" type="margin">
+          <l xml:id="line_page_280_5_1">Conſtruction.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_6" type="paragraph">
+          <l xml:id="line_page_280_6_1">And (by the firſt of the third) let the point E be yͤ centre of the circle ABC. And from yͤ poynt E, draw (by the 12. of the firſt) vnto the line AC a perpendicular line EF, and draw theſe right lines EB, EC, and ED.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_7" type="diagram">
+          <l xml:id="line_page_280_7_1">circle with vertical secant D C F A, tangent D B, and lines B E, C E, D E, and E F</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_8" type="margin">
+          <l xml:id="line_page_280_8_1">Demonſtration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_9" type="paragraph">
+          <l xml:id="line_page_280_9_1">Now the angle EFD is a right angle. And for aſmuch as a certaine right line EF drawen by the centre, cutteth a certayne other right line AC not drawen by the centre, in ſuch ſort that it maketh right angles, it deuideth it (by yͤ third of the third) into two equall partes. Wherefore the line AF is equall to the line FC. And for aſmuch as the right line AC is deuided into two equall partes in the poynt F, &amp; vnto it is added directly an other right line making both one right line, therefore (by the 6. of the ſecond) that which is contayned vnder the lines DA and DC together with the ſquare of the line FC, is equall to the ſquare of the line FD: put the ſquare of the line FE common to them both. Wherefore that which is contayned vnder the lines DA and DC together with the ſquares of the lines CF and FE, is equall to the ſquares of the lines FD and FE. But to the ſquares of the lines FD and FE, is equall the ſquare of the line DE (by the 47. of the firſt) for the angle EFD is a right angle. And to the ſquares of the lines CF and FE, is equall the ſquare of the line CE (by the ſame). Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EC, is equall to the ſquare of the line ED. But the line EC is equall to the line EB: for they are drawen from the centre to the circumference. Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EB, is equall to the ſquare of the line ED. But to the ſquare of the line ED, are equall the ſquares of the lines EB and BD (by the 47. of the firſt) for the angle EBD is a right angle: Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EB, is equall to the ſquares of the lines EB and BD. Take away the ſquare of the line EB which is common to them both: Wherefore the reſidue, namely, that which is contayned vnder the lines AD and DC, is equall to the ſquare of the line DB. If therfore without a circle be taken a certaine point, and from that poynt be drawen to the circle two right lines, ſo that the one of them do cut the circle, and the other do</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_280_10" type="catchword">
+          <l xml:id="line_page_280_10_1">touch</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

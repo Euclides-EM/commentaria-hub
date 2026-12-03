@@ -1,0 +1,122 @@
+[
+  {
+    "edition": "Oxford_1703",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ej5frn",
+    "facsimile_pages": 719,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ypncw4",
+    "facsimile_pages": 221,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ilx0l7",
+    "facsimile_pages": 221,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "stratum": "Latin, 1650+",
+    "dataset_id": "ds_9ni7al",
+    "facsimile_pages": 417,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "stratum": "Latin, 1650+",
+    "dataset_id": "ds_ii8nbl",
+    "facsimile_pages": 431,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Venice_1482",
+    "stratum": "Latin, before 1650; spreads",
+    "dataset_id": "ds_6vegrr",
+    "facsimile_pages": 284,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "stratum": "Latin, before 1650",
+    "dataset_id": "ds_g17zx1",
+    "facsimile_pages": 544,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Lyon_1603",
+    "stratum": "Latin, before 1650",
+    "dataset_id": "ds_69jfii",
+    "facsimile_pages": 89,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "stratum": "French",
+    "dataset_id": "ds_9m13nh",
+    "facsimile_pages": 410,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Paris_1685",
+    "stratum": "French",
+    "dataset_id": "ds_fa95xr",
+    "facsimile_pages": 388,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "Basel_1562",
+    "stratum": "German / blackletter",
+    "dataset_id": "ds_emvd28",
+    "facsimile_pages": 213,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  },
+  {
+    "edition": "London_1570",
+    "stratum": "English",
+    "dataset_id": "ds_9lpdf8",
+    "facsimile_pages": 1098,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example"
+  }
+]

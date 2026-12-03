@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_catch_word">catch_word</interp>
+        <interp xml:id="zone_cat_graphic_diagram">graphic_diagram</interp>
+        <interp xml:id="zone_cat_main">main</interp>
+        <interp xml:id="zone_cat_main_head_section">main_head_section</interp>
+        <interp xml:id="zone_cat_numbering">numbering</interp>
+        <interp xml:id="zone_cat_running_title">running_title</interp>
+      </interpGrp>
+      <certainty target="#line_page_57_1_1" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_57_1_2" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_3" locus="value" degree="0.997"></certainty>
+      <certainty target="#line_page_57_1_4" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_5" locus="value" degree="0.998"></certainty>
+      <certainty target="#line_page_57_1_6" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_57_1_7" locus="value" degree="0.995"></certainty>
+      <certainty target="#line_page_57_1_8" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_9" locus="value" degree="0.991"></certainty>
+      <certainty target="#line_page_57_1_10" locus="value" degree="0.943"></certainty>
+      <certainty target="#line_page_57_1_11" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_57_1_12" locus="value" degree="0.995"></certainty>
+      <certainty target="#line_page_57_1_13" locus="value" degree="0.994"></certainty>
+      <certainty target="#line_page_57_1_14" locus="value" degree="0.995"></certainty>
+      <certainty target="#line_page_57_1_15" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_16" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_17" locus="value" degree="0.987"></certainty>
+      <certainty target="#line_page_57_1_18" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_19" locus="value" degree="0.990"></certainty>
+      <certainty target="#line_page_57_1_20" locus="value" degree="0.997"></certainty>
+      <certainty target="#line_page_57_1_21" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_57_1_22" locus="value" degree="0.912"></certainty>
+      <certainty target="#line_page_57_1_23" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_24" locus="value" degree="0.980"></certainty>
+      <certainty target="#line_page_57_1_25" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_57_1_26" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_1_27" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_57_1_28" locus="value" degree="0.993"></certainty>
+      <certainty target="#line_page_57_1_29" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_57_1_30" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_57_1_31" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_57_2_1" locus="value" degree="1.000"></certainty>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_57" facs="/data/euclides/commentaria-hub/store/data/ds_uwclpr/imgs/page-0057.png" n="57" ulx="0" uly="0" lrx="1267" lry="1799.9999999999998">
+      <zone xml:id="zone_blk_page_57_1" type="text-block" ana="#zone_cat_main" ulx="102.60915492957747" uly="25.642613812325795" lrx="1027.7645246478874" lry="1529.6376587178693" corresp="alto:textblock:6e647192-b36d-438d-86d6-e3b6729fa5e2"></zone>
+      <zone xml:id="zone_blk_page_57_2" type="text-block" ana="#zone_cat_main_head_section" ulx="301.6932218309859" uly="769.2784143697738" lrx="804.7011443661972" lry="837.8445339114276" corresp="alto:textblock:52308561-6871-498d-b444-3da3953949a6"></zone>
+      <zone xml:id="zone_blk_page_57_3" type="text-block" ana="#zone_cat_catch_word" ulx="970.3257042253522" uly="1505.6673892846081" lrx="1018.2843309859155" lry="1550.2632393930007" corresp="alto:textblock:d5ebb6c6-fe1f-4218-aaec-c51bcd539a7a"></zone>
+      <zone xml:id="zone_blk_page_57_4" type="text-block" ana="#zone_cat_running_title" ulx="400.95642605633805" uly="56.302260761845766" lrx="682.0162852112676" lry="107.03004026014244" corresp="alto:textblock:68911191-ffb8-4dde-a3e0-bc2349d2d6bd"></zone>
+      <zone xml:id="zone_blk_page_57_5" type="text-block" ana="#zone_cat_graphic_diagram" ulx="622.3468309859155" uly="1234.1901517497677" lrx="1019.399647887324" lry="1546.9185506348713" corresp="alto:textblock:d6dd59db-5c9b-48f0-8b9a-f4b22e6be774"></zone>
+      <zone xml:id="zone_blk_page_57_6" type="text-block" ana="#zone_cat_numbering" ulx="892.2535211267606" uly="68.56611954165376" lrx="1028.3221830985915" lry="114.83431402911117" corresp="alto:textblock:d716c89d-073f-42a1-af7a-4daf78144f9b"></zone>
+      <zone xml:id="z_line_page_57_1_1" type="text-line" ulx="124.91549295774648" uly="101.45555899659337" lrx="1022.7455985915493" lry="151.62589036853512" corresp="alto:textline:eSc_line_c19c0d31d9d3"></zone>
+      <zone xml:id="z_line_page_57_1_2" type="text-line" ulx="126.03080985915493" uly="141.59182409414677" lrx="1022.7455985915493" lry="191.76215546608856" corresp="alto:textline:eSc_line_975360c961b0"></zone>
+      <zone xml:id="z_line_page_57_1_3" type="text-line" ulx="126.58846830985917" uly="181.7280891917002" lrx="1021.6302816901409" lry="232.4558686899969" corresp="alto:textline:eSc_line_fcfe248a13e5"></zone>
+      <zone xml:id="z_line_page_57_1_4" type="text-line" ulx="126.03080985915493" uly="220.7494580365438" lrx="1020.5149647887324" lry="268.68999690306595" corresp="alto:textline:eSc_line_c068997704f5"></zone>
+      <zone xml:id="z_line_page_57_1_5" type="text-line" ulx="126.03080985915493" uly="259.7708268813874" lrx="1019.399647887324" lry="309.94115825332915" corresp="alto:textline:eSc_line_efd09ef519d6"></zone>
+      <zone xml:id="z_line_page_57_1_6" type="text-line" ulx="126.03080985915493" uly="298.792195726231" lrx="1018.2843309859155" lry="348.96252709817276" corresp="alto:textline:eSc_line_babb0500e6bc"></zone>
+      <zone xml:id="z_line_page_57_1_7" type="text-line" ulx="126.58846830985917" uly="341.715701455559" lrx="1019.399647887324" lry="390.77113657479094" corresp="alto:textline:eSc_line_23d6e537ee85"></zone>
+      <zone xml:id="z_line_page_57_1_8" type="text-line" ulx="127.70378521126761" uly="380.7370703004026" lrx="1019.399647887324" lry="431.4648497986993" corresp="alto:textline:eSc_line_e3a38c515cd2"></zone>
+      <zone xml:id="z_line_page_57_1_9" type="text-line" ulx="124.91549295774648" uly="419.75843914524614" lrx="1019.399647887324" lry="469.92877051718796" corresp="alto:textline:eSc_line_4ddda924160c"></zone>
+      <zone xml:id="z_line_page_57_1_10" type="text-line" ulx="121.56954225352113" uly="461.56704862186433" lrx="1020.5149647887324" lry="508.95013936203156" corresp="alto:textline:eSc_line_748f6d9d0697"></zone>
+      <zone xml:id="z_line_page_57_1_11" type="text-line" ulx="122.68485915492958" uly="498.9160730876432" lrx="1019.399647887324" lry="549.6438525859398" corresp="alto:textline:eSc_line_a80649e60f1b"></zone>
+      <zone xml:id="z_line_page_57_1_12" type="text-line" ulx="122.68485915492958" uly="535.7076494270672" lrx="1020.5149647887324" lry="587.5503251780736" corresp="alto:textline:eSc_line_8b79b2e5f3e8"></zone>
+      <zone xml:id="z_line_page_57_1_13" type="text-line" ulx="122.68485915492958" uly="577.5162589036853" lrx="1019.399647887324" lry="628.8014865283369" corresp="alto:textline:eSc_line_c33afb0bd0f5"></zone>
+      <zone xml:id="z_line_page_57_1_14" type="text-line" ulx="121.56954225352113" uly="616.5376277485288" lrx="1017.7266725352113" lry="668.9377516258903" corresp="alto:textline:eSc_line_35e3348f25e7"></zone>
+      <zone xml:id="z_line_page_57_1_15" type="text-line" ulx="121.56954225352113" uly="656.6738928460824" lrx="1015.4960387323944" lry="702.9420873335397" corresp="alto:textline:eSc_line_fb372784fc06"></zone>
+      <zone xml:id="z_line_page_57_1_16" type="text-line" ulx="119.89656690140845" uly="696.8101579436358" lrx="1014.380721830986" lry="749.7677299473521" corresp="alto:textline:eSc_line_0c0749143300"></zone>
+      <zone xml:id="z_line_page_57_1_17" type="text-line" ulx="121.56954225352113" uly="734.7166305357695" lrx="311.17341549295776" lry="773.7379993806131" corresp="alto:textline:eSc_line_f527b50a630e"></zone>
+      <zone xml:id="z_line_page_57_1_18" type="text-line" ulx="121.01188380281691" uly="860.6999070919788" lrx="1013.2654049295775" lry="922.5766491173737" corresp="alto:textline:eSc_line_15ed41d5cb47"></zone>
+      <zone xml:id="z_line_page_57_1_19" type="text-line" ulx="115.99295774647888" uly="916.4447197274698" lrx="1001.5545774647887" lry="981.666150510994" corresp="alto:textline:eSc_line_61c30d3824ff"></zone>
+      <zone xml:id="z_line_page_57_1_20" type="text-line" ulx="116.5506161971831" uly="971.6320842366057" lrx="1011.5924295774648" lry="1036.85351502013" corresp="alto:textline:eSc_line_fb71ee0b41e1"></zone>
+      <zone xml:id="z_line_page_57_1_21" type="text-line" ulx="114.87764084507043" uly="1057.4790956952615" lrx="1012.7077464788733" lry="1106.5345308144936" corresp="alto:textline:eSc_line_bce8a6b25d00"></zone>
+      <zone xml:id="z_line_page_57_1_22" type="text-line" ulx="110.97403169014085" uly="1095.9430164137502" lrx="1011.5924295774648" lry="1141.6537627748528" corresp="alto:textline:eSc_line_bb627b6d64d6"></zone>
+      <zone xml:id="z_line_page_57_1_23" type="text-line" ulx="113.76232394366198" uly="1136.6367296376586" lrx="1011.5924295774648" lry="1187.9219572623101" corresp="alto:textline:eSc_line_3c42fc701652"></zone>
+      <zone xml:id="z_line_page_57_1_24" type="text-line" ulx="112.64700704225352" uly="1178.4453391142767" lrx="1007.6888204225353" lry="1224.713533601734" corresp="alto:textline:eSc_line_1485d392c41b"></zone>
+      <zone xml:id="z_line_page_57_1_25" type="text-line" ulx="113.76232394366198" uly="1215.7943635800557" lrx="611.193661971831" lry="1258.7178693093836" corresp="alto:textline:eSc_line_c573044ffa4c"></zone>
+      <zone xml:id="z_line_page_57_1_26" type="text-line" ulx="112.64700704225352" uly="1253.7008361721894" lrx="610.0783450704225" lry="1298.854134406937" corresp="alto:textline:eSc_line_c7ceb905e8cc"></zone>
+      <zone xml:id="z_line_page_57_1_27" type="text-line" ulx="111.53169014084507" uly="1298.854134406937" lrx="610.0783450704225" lry="1345.6797770207493" corresp="alto:textline:eSc_line_6109f5236ad5"></zone>
+      <zone xml:id="z_line_page_57_1_28" type="text-line" ulx="110.97403169014085" uly="1335.645710746361" lrx="612.3089788732394" lry="1382.4713533601732" corresp="alto:textline:eSc_line_5a83f87157e9"></zone>
+      <zone xml:id="z_line_page_57_1_29" type="text-line" ulx="110.97403169014085" uly="1374.6670795912046" lrx="612.3089788732394" lry="1421.492722205017" corresp="alto:textline:eSc_line_c3e0b7aa24da"></zone>
+      <zone xml:id="z_line_page_57_1_30" type="text-line" ulx="109.8587147887324" uly="1415.9182409414677" lrx="612.3089788732394" lry="1460.5140910498606" corresp="alto:textline:eSc_line_cb9da614640f"></zone>
+      <zone xml:id="z_line_page_57_1_31" type="text-line" ulx="108.74339788732395" uly="1453.8247135336017" lrx="624.0198063380282" lry="1506.7822855373179" corresp="alto:textline:eSc_line_867522e4b03a"></zone>
+      <zone xml:id="z_line_page_57_2_1" type="text-line" ulx="323.99955985915494" uly="776.5252400123877" lrx="792.4326584507043" lry="827.8104676370392" corresp="alto:textline:eSc_line_45f2a9569ef6"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_57" n="57"></pb>
+      <div type="transcription" n="57">
+        <ab xml:id="transcription_anon_blk_page_57_1" facs="#zone_blk_page_57_1" type="transcription-block">
+          <l xml:id="line_page_57_1_1" facs="#z_line_page_57_1_1">riores.ABC.CBA.B A C. del triangulo son yguales a dosre</l>
+          <l xml:id="line_page_57_1_2" facs="#z_line_page_57_1_2">ctos. Tirese (por la precedente) por el puncto. C.la linea. CE</l>
+          <l xml:id="line_page_57_1_3" facs="#z_line_page_57_1_3">parallela a la linea recta. A B. Y porque. A B.es parallela a la</l>
+          <l xml:id="line_page_57_1_4" facs="#z_line_page_57_1_4">CE.Ysobre las mismas lineas cae. A C.los angulos alternos.</l>
+          <l xml:id="line_page_57_1_5" facs="#z_line_page_57_1_5">BAC.ACE.son entresi yguales. De mas desto porque AB.</l>
+          <l xml:id="line_page_57_1_6" facs="#z_line_page_57_1_6">es parallela a la.CE. y fobre ellas cae la linearecta. B D. el an</l>
+          <l xml:id="line_page_57_1_7" facs="#z_line_page_57_1_7">gulo exterior, E CD (por las.27. 28. 29. proposiciones) es y¬</l>
+          <l xml:id="line_page_57_1_8" facs="#z_line_page_57_1_8">gual al angulo interior. A B C.oppuesto. y demostrofe, que</l>
+          <l xml:id="line_page_57_1_9" facs="#z_line_page_57_1_9">A CE, es ygual al angulo. B A C.Luego todo el angulo exte¬</l>
+          <l xml:id="line_page_57_1_10" facs="#z_line_page_57_1_10">rior.A C D.es ygual a los dos mteriores y opuestos, que son</l>
+          <l xml:id="line_page_57_1_11" facs="#z_line_page_57_1_11">BAC.ABC, Y pongase por comun el angulo. A CB. Luego</l>
+          <l xml:id="line_page_57_1_12" facs="#z_line_page_57_1_12">ACD.A CB. son yguales a los tres angulos. ABC.BCAC</l>
+          <l xml:id="line_page_57_1_13" facs="#z_line_page_57_1_13">A B.PerO ACD.ACB(por la.1 3. proposicion) son yguales</l>
+          <l xml:id="line_page_57_1_14" facs="#z_line_page_57_1_14">a dos rectos, luego los angulos. ACB.CA B.CB A. sonygua</l>
+          <l xml:id="line_page_57_1_15" facs="#z_line_page_57_1_15">les a dos rectos.Luego estendido el vn lado de todo triangu</l>
+          <l xml:id="line_page_57_1_16" facs="#z_line_page_57_1_16">lo, y lo de mas que se sigue como enel theorema, q̃ conuino</l>
+          <l xml:id="line_page_57_1_17" facs="#z_line_page_57_1_17">demostrarse</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_57_2" facs="#zone_blk_page_57_1" type="transcription-block">
+          <l xml:id="line_page_57_2_1" facs="#z_line_page_57_2_1">Theorema.23 Proposiciõ.3 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_57_3" facs="#zone_blk_page_57_1" type="transcription-block">
+          <l xml:id="line_page_57_1_18" facs="#z_line_page_57_1_18">TLas lineas rectas que juntan a ygualeslineas</l>
+          <l xml:id="line_page_57_1_19" facs="#z_line_page_57_1_19">rectas y parallelas hacia vnas mismas partes,</l>
+          <l xml:id="line_page_57_1_20" facs="#z_line_page_57_1_20">ellas mismas tambiẽ son yguales y parallelas.</l>
+          <l xml:id="line_page_57_1_21" facs="#z_line_page_57_1_21">2wSean las lineas rectas yguales y parallelas AB CD. y jun</l>
+          <l xml:id="line_page_57_1_22" facs="#z_line_page_57_1_22">tẽ las hacia vnas mismas partes las lineas rectas. A C.B D. di</l>
+          <l xml:id="line_page_57_1_23" facs="#z_line_page_57_1_23">go que. A C.y BD. son yguales y parallelas. Tire se (por la pri</l>
+          <l xml:id="line_page_57_1_24" facs="#z_line_page_57_1_24">mera peticion) la linea. B C.Y assi porque. A B.a la. C D. espa</l>
+          <l xml:id="line_page_57_1_25" facs="#z_line_page_57_1_25">rallela y sobre ellas cae.B C.los</l>
+          <l xml:id="line_page_57_1_26" facs="#z_line_page_57_1_26">angulos alternos. A BC.RCD.sõ</l>
+          <l xml:id="line_page_57_1_27" facs="#z_line_page_57_1_27">entre si yguales (por la 29. propo</l>
+          <l xml:id="line_page_57_1_28" facs="#z_line_page_57_1_28">ficion) y porque.A B.es ygual ala</l>
+          <l xml:id="line_page_57_1_29" facs="#z_line_page_57_1_29">CD.y comun-B.C. luego las dos</l>
+          <l xml:id="line_page_57_1_30" facs="#z_line_page_57_1_30">AB.B G. son yguales a las dos. B</l>
+          <l xml:id="line_page_57_1_31" facs="#z_line_page_57_1_31">CC D. Y&#39;el ãgulo.A B C. es ygual</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

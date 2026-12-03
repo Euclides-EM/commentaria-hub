@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ&#xA;ΤΑ ΣΩΖΟΜΕΝΑ.&#xA;&#xA;EUCLIDIS&#xA;QUAE SUPERSUNT&#xA;OMNIA.&#xA;&#xA;Ex Recensione DAVIDIS GREGORII M. D.&#xA;Astronomiae Professoris Saviliani, &amp; R. S. S.</title>
+            <title type="short">Eukleidou Ta Swzomena, Euclidis quae supersunt omnia</title>
+            <title type="translated" xml:lang="en">OF EUCLID&#xA;THE SURVIVING WORKS.&#xA;&#xA;OF EUCLID&#xA;ALL THAT SURVIVES.&#xA;&#xA;From the edition of DAVID GREGORY, M.D.&#xA;Savilian Professor of Astronomy, &amp; Fellow of the Royal Society.</title>
+            <editor>David Gregory</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Oxford</pubPlace>
+            <date when="1703">1703</date>
+            <p>Imprint: OXONIAE,&#xA;E THEATRO SHELDONIANO, An. Dom. MDCCIII.</p>
+            <p xml:lang="en">Imprint translation: OXFORD,&#xA;From the Sheldonian Theatre, A.D. 1703.</p>
+            <p>Frontispiece: Aristippus Philosophus Socraticus, naufragio cum ejectus ad Rhodiensium&#xA;litus animadvertisset Geometrica schemata descripta, exclamavisse ad&#xA;comites ita dicitur. Bene speremus, Hominum enim vestigia video.&#xA;Vitruvius Architect. lib. 6. Praef.&#xA;&#xA;Joh. Meyssens figuravit, Paul. Pontius sculpsit.</p>
+            <p xml:lang="en">Frontispiece translation: Aristippus, the Socratic philosopher, when shipwrecked and cast ashore on the coast of the Rhodians,&#xA;is said to have noticed geometrical diagrams drawn there, and exclaimed to his companions:&#xA;“Let us take heart, for I see the traces of men.”&#xA;— Vitruvius, *Architecture*, Book 6, Preface&#xA;&#xA;Drawn by Johannes Meyssens, engraved by Paulus Pontius.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10209645</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Oxford_1703</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Printed at &#34;Theatro Sheldoniano&#34;. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin, greek</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="additionalContent">Optica | Catoptrica | Introductio harmonica | Sectio canonis | Phaenomena | Data | De Divisionibus | De levi et ponderoso</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Oxford_1703_tp.png</note>
+            <note type="shelfmark[0].frontispieceImg">Oxford_1703_frontispiece.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10209645</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="381"></pb>
+      <div type="transcription" n="381">
+        <ab xml:id="transcription_anon_blk_page_381_1" type="page-number">
+          <l xml:id="line_page_381_1_1">356</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_2" type="running-title">
+          <l xml:id="line_page_381_2_1">EUCLIDIS ELEMENTORUM</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_3" type="paragraph">
+          <l xml:id="line_page_381_3_1">æquales; erit parallelogrammum ΡΧ æquale &amp; ſimile parallelogrammo ΘΛ. &amp; rurſus quoniam ΑΛ eſt æqualis ΡΤ, &amp; ΑΜ ipſi ΡΣ, anguloſque æquales continent; parallelogrammum ΡΨ parallelogrammo ΑΜ æquale &amp; ſimile erit. eadem ratione ΛΕ parallelogrammum ipſi ΣΤ æquale eſt &amp; ſimile: tria igitur parallelogramma ſolidi ΑΕ tribus parallelogrammis ſolidi ΨΤ æqualia &amp; ſimilia ſunt. ſed [per 24. 11.] tria tribus oppoſita æqualia ſunt &amp; ſimilia: totum igitur ΑΕ ſolidum parallelepipedum [per 10. def. 11.] toti ſolido parallelepipedo ΨΤ eſt æquale.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_4" type="paragraph">
+          <l xml:id="line_page_381_4_1">ἴσον ἄρα καὶ ὅμοιόν ἐστι τὸ ΡΧ παραλληλόγραμμον τῷ ΘΛ παραλληλογράμμῳ. καὶ ἐπεὶ πάλιν ἴση ἐστὶν ἡ μὲν ΑΛ τῇ ΡΤ, ἡ δὲ ΑΜ τῇ ΡΣ, καὶ γωνίας ὀρθὰς περιέχουσιν· ἴσον ἄρα καὶ ὅμοιόν ἐστι τὸ ΡΨ παραλληλόγραμμον τῷ ΑΜ παραλληλογράμμῳ. διὰ τὰ αὐτὰ δὴ καὶ τὸ ΛΕ τῷ ΣΤ ἴσον τέ ἐστι καὶ ὅμοιον· τρία ἄρα παραλληλόγραμμα τῷ ΑΕ στερεῷ τρισὶ παραλληλογράμμοις τῷ ΨΤ στερεῷ ἴσα ἐστὶ καὶ ὅμοια. ἀλλὰ τὰ μὲν τρία τρισὶ τοῖς ἀπεναντίον ἴσα τέ ἐστι καὶ ὅμοια· ἴσον ἄρα τὸ ΑΕ στερεὸν παραλληλεπίπεδον ὅλον τῷ ΨΤ στερεῷ παραλληλεπιπέδῳ ὅλον ἐστίν.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_5" type="diagram">
+          <l xml:id="line_page_381_5_1">two parallelepiped constructions</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_6" type="paragraph">
+          <l xml:id="line_page_381_6_1">producantur ΔΡ, ΧΤ conveniantque inter ſe in puncto Ω, &amp; per Τ ipſi ΔΩ parallela ducatur Ττ, &amp; producantur Ττ, ΟΔ donec conveniant in α, compleanturque ſolida ΩΨ, ΡΙ: ſolidum igitur ΨΩ, cujus baſis eſt ΡΨ parallelogrammum ipſi autem oppoſitum Ωπ, eſt [per 29. 11.] æquale ſolido ΨΤ cujus baſis eſt ΡΨ parallelogrammum &amp; ipſi oppoſitum Γφ, in eadem enim ſunt baſi ΡΨ &amp; eadem altitudine, &amp; eorum inſiſtentes lineæ ΡΩ, ΡΥ, Ττ, ΤΧ, Σσ, ΣΝ, Ψπ, Ψφ in eiſdem ſunt rectis lineis ΩΧ, σφ. ſed ſolidum ΨΤ æquale eſt ſolido ΑΕ: ergo &amp; ΨΩ ſolido ΑΕ eſt æquale. præterea quoniam parallelogrammum ΡΤΧΤ [per 35. 1.] eſt æquale parallelogrammo ΩΤ, etenim in eadem ſunt baſi ΡΤ &amp; in eiſdem parallelis ΡΤ, ΩΧ; ſed &amp; parallelogrammum ΡΤΧΤ parallelogrammo ΓΔ eſt æquale, quoniam &amp; ipſi ΑΒ: parallelogrammum igitur ΩΤ æquale eſt parallelogrammo ΓΔ. aliud autem eſt parallelogrammum ΔΤ: eſt igitur [per 7. 5.] ut ΓΔ baſis ad baſim ΔΤ ita ΩΤ ad ipſam ΔΤ. &amp; quoniam ſolidum parallelepipedum ΓΙ ſecatur plano ΡΖ planis oppoſitis parallelo; erit [per 25. 11.] ut ΓΔ baſis ad baſim ΔΤ ita ſolidum ΓΖ ad ΡΙ ſolidum. eadem ratione quoniam ſolidum parallelepipedum ΩΙ ſecatur plano ΡΨ oppoſitis planis parallelo, ut ΩΤ baſis ad baſim ΔΤ ita erit ſolidum ΩΨ ad ΡΙ ſolidum. ſed ut ΓΔ baſis ad baſim ΔΤ ita baſis ΩΤ ad ipſam ΔΤ: ut igitur ſolidum ΓΖ ad ΡΙ ſolidum ita [per 11. 5.] ſolidum ΩΨ ad ſolidum ΡΙ. quod cum utrumque ſolidorum ΓΖ, ΩΨ ad ſolidum ΡΙ eandem habet rationem, ſolidum ΓΖ [per 9. 5.] ſolido ΩΨ eſt æquale. ſolidum autem ΩΨ oſtenſum eſt æquale ſolido ΑΕ: ergo &amp; ΑΕ ipſi ΓΖ æquale erit. Sed non ſint inſiſtentes lineæ ΑΗ, ΘΚ, ΒΕ, ΛΜ, ΓΞ, ΟΠ, ΔΖ, ΡΣ ad</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_7" type="paragraph">
+          <l xml:id="line_page_381_7_1">διήχθωſαν αἱ ΔΡ, ΧΤ καὶ ſυμπιπτέτωſαν ἀλλήλαις κατὰ τὸ Ω, καὶ διὰ δὴ Τ τῇ ΔΩ παράλληλος ἤχθω ἡ Ττ, καὶ ἐκβεβλήſθωſαν ἡ Ττ καὶ ἡ ΟΔ καὶ ſυνεζεύχθωſαν κατὰ τὸ α, καὶ ſυμπεπληρώſθωſαν τὰ ΩΨ, ΡΙ ſτερεά· ἴſον δή ἐſτι τὸ ΨΩ ſτερεόν, ᾧ βάſις μέν ἐſτι τὸ ΡΨ παραλληλόγραμμον, ἀπεναντίον δὲ τὸ Ωπ, τῷ ΨΤ ſτερεῷ, ᾧ βάſις ἐſτὶ τὸ ΡΨ παραλληλόγραμμον, ἀπεναντίον δὲ τὸ Γφ, ἐπείπερ δὴ ἐν τῇ αὐτῇ βάſει εἰſὶ τῇ ΡΨ, καὶ ὑπὸ τὸ αὐτὸ ὕψος, καὶ αὐτῶν αἱ ἐφεſτῶſαι αἱ ΡΩ, ΡΥ, Ττ, ΤΧ, Σσ, ΣΝ, Ψπ, Ψφ ἐπὶ τῶν αὐτῶν εἰſιν εὐθειῶν τῶν ΩΧ, σφ. ἀλλὰ τὸ ΨΤ ſτερεὸν τῷ ΑΕ ἴſον ἐſτίν· καὶ τὸ ΨΩ ἄρα ſτερεὸν τῷ ΑΕ ſτερεῷ ἴſον ἐſτίν. καὶ ἐπεὶ ἴſον ἐſτὶ τὸ ΡΤΧΤ παραλληλόγραμμον τῷ ΩΤ παραλληλογράμμῳ, ἐπὶ τῆς αὐτῆς βάſεως εἰſὶ τῆς ΡΤ, καὶ ἐν ταῖς αὐταῖς παραλλήλοις ταῖς ΡΤ, ΩΧ, ἀλλὰ τὸ ΡΤΧΤ τῷ ΓΔ ἐſτὶν ἴſον ἐπεὶ καὶ τῷ ΑΒ· καὶ τὸ ΩΤ ἄρα παραλληλόγραμμον τῷ ΓΔ ἐſτὶν ἴſον. ἄλλο δὴ τὸ ΔΤ· ἔſτιν ἄρα ὡς ἡ ΓΔ βάſις πρὸς τὴν ΔΤ οὕτως ἡ ΩΤ πρὸς τὴν ΔΤ. καὶ ἐπεὶ ſτερεὸν παραλληλεπίπεδον τὸ ΓΙ ἐπιπέδῳ τῷ ΡΖ τέτμηται, παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔſτιν ὡς ἡ ΓΔ βάſις πρὸς τὴν ΔΤ βάſιν οὕτως τὸ ΓΖ ſτερεὸν πρὸς τὸ ΡΙ ſτερεόν. διὰ τὰ αὐτὰ δὴ, ἐπεὶ ſτερεὸν παραλληλεπίπεδον τὸ ΩΙ ἐπιπέδῳ τῷ ΡΨ τέτμηται, παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔſτιν ὡς ἡ ΩΤ βάſις πρὸς τὴν ΔΤ βάſιν οὕτως τὸ ΩΨ ſτερεὸν πρὸς τὸ ΡΙ ſτερεόν. ἀλλ᾽ ὡς ἡ ΓΔ βάſις πρὸς τὴν ΔΤ, οὕτως ἡ ΩΤ πρὸς τὴν ΔΤ· καὶ ὡς ἄρα τὸ ΓΖ ſτερεὸν πρὸς τὸ ΡΙ ſτερεὸν οὕτως τὸ ΩΨ ſτερεὸν πρὸς τὸ ΡΙ ſτερεόν· ἑκάτερον ἄρα τῶν ΓΖ, ΩΨ ſτερεῶν πρὸς τὸ ΡΙ τὸν αὐτὸν ἔχει λόγον· ἴſον ἄρα τὸ ΓΖ ſτερεὸν τῷ ΩΨ ſτερεῷ. ἀλλὰ τὸ ΩΨ τῷ ΑΕ ἐδείχθη ἴſον· καὶ τὸ ΑΕ ἄρα τῷ ΓΖ ἐſτὶν ἴſον. Μὴ ἔſτωſαν δὴ αἱ ἐφεſτηκυῖαι αἱ ΑΗ, ΘΚ, ΒΕ, ΛΜ, ΓΞ, ΟΠ, ΔΖ, ΡΣ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_381_8" type="catchword">
+          <l xml:id="line_page_381_8_1">πρὸς</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EUCLIDIS&#xA;ELEMENTORUM  &#xA;&#xA;LIBRI PRIORES SEX,  &#xA;ITEM  &#xA;UNDECIMUS ET DUODECIMUS,  &#xA;&#xA;EX VERSIONE LATINA  &#xA;FEDERICI COMMANDINI;  &#xA;&#xA;Sublatis iis quibus olim Libri hi a THEONE, aliisve, Vitiati sunt,  &#xA;Et quibusdam EUCLIDIS Demonstrationibus Restitutis,  &#xA;&#xA;A ROBERTO SIMSON, M.D.  &#xA;In Academia Glasguensi Matheseos Professore.</title>
+            <title type="short">Euclidis Elementorum libri priores sex item undecimus et duodecimus ex versione latina Federici Commandini</title>
+            <title type="translated" xml:lang="en">EUCLID’S&#xA;ELEMENTS&#xA;&#xA;THE FIRST SIX BOOKS,&#xA;TOGETHER WITH&#xA;THE ELEVENTH AND TWELFTH,&#xA;&#xA;From the Latin version of&#xA;FEDERICO COMMANDINO;&#xA;&#xA;With those corruptions removed with which these Books were once vitiated by THEON and others,&#xA;And with some of Euclid’s demonstrations restored,&#xA;&#xA;By ROBERT SIMSON, M.D.&#xA;Professor of Mathematics in the University of Glasgow.</title>
+            <editor>Robert Simson</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Glasgow</pubPlace>
+            <date when="1756">1756</date>
+            <publisher>Robert Foulis; Andrew Foulis</publisher>
+            <p>Imprint: GLASGUAE,  &#xA;IN AEDIBUS ACADEMICIS  &#xA;EXCUDEBANT ROBERTUS ET ANDREAS FOULIS  &#xA;ACADEMIAE TYPOGRAPHI  &#xA;M.DCC.LVI.</p>
+            <p xml:lang="en">Imprint translation: GLASGOW,  &#xA;At the Academic Press,  &#xA;Printed by Robert and Andrew Foulis,  &#xA;Printers to the University.  &#xA;1756.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/554627701/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Glasgow_1756</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Public domain facsimile is missing these pages: Printed pages 166–167 of Book V are missing from the scan, should be between pages 180 and 181 of the facsimile.</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Glasgow_1756_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</note>
+            <note type="shelfmark[1].copyright">Public Domain by Google Digitalised https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/554627701/5/-/</note>
+            <note type="shelfmark[2].titlePageImg">glasgow_1756_tp_7nfb3d.jpg</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="238"></pb>
+      <div type="transcription" n="238">
+        <ab xml:id="transcription_anon_blk_page_238_1" type="running-title">
+          <l xml:id="line_page_238_1_1">LIBER UNDECIMUS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_2" type="page-number">
+          <l xml:id="line_page_238_2_1">225</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_3" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_238_3_1">PROP. I. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_4" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_238_4_1">PROP. I. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_5" type="header2">
+          <l xml:id="line_page_238_5_1">PROP. I. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_6" type="paragraph">
+          <l xml:id="line_page_238_6_1">
+            <hi rend="dropcap lines=2 style=plain">R</hi>ECTAE lineae pars quaedam non eſt in ſubjecto plano, quaedam vero in ſublimi.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_7" type="paragraph">
+          <l xml:id="line_page_238_7_1">Si enim fieri poteſt, rectae lineae ABC pars quidem AB ſit in ſubjecto plano, pars vero BC in ſublimi. Erit igitur recta linea quaedam ipſi AB in directum continuata in ſubjecto plano; ſit DB. duabus igitur rectis lineis ABC, ABD commune ſegmentum eſt AB, quod fieri non poteſtᵃ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_8" type="margin">
+          <l xml:id="line_page_238_8_1">a. Cor. 11. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_9" type="paragraph">
+          <l xml:id="line_page_238_9_1">Non igitur rectae &amp;c. Q. E. D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_10" type="diagram">
+          <l xml:id="line_page_238_10_1">plane containing the line A–B–D, with the line B–C rising beyond it</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_11" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_238_11_1">PROP. II. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_12" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_238_12_1">PROP. II. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_13" type="header2">
+          <l xml:id="line_page_238_13_1">PROP. II. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_14" type="paragraph">
+          <l xml:id="line_page_238_14_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>I duae rectae lineae ſe invicem ſecent, in uno ſunt plano; et quaelibet tres rectae quae ſibi mutuo occurrunt, ſunt in uno plano.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_15" type="paragraph">
+          <l xml:id="line_page_238_15_1">Duae enim rectae lineae AB, CD ſe invicem in puncto E ſecent; erunt AB, CD in uno plano. et tres rectae EC, CB, BE quae ſibi mutuo occurrunt in uno ſunt plano.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_16" type="paragraph">
+          <l xml:id="line_page_238_16_1">Per rectam EB ducatur quodvis planum, et circa EB, productam ſi opus fuerit, convertatur planum donec tranſeat per punctum C; quoniam igitur puncta E, C ſunt in plano hoc, in eodem eritᵃ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_17" type="margin">
+          <l xml:id="line_page_238_17_1">a. 7. Def. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_18" type="paragraph">
+          <l xml:id="line_page_238_18_1">recta EC; eadem ratione, in eodem plano eſt recta BC; et in eodem, ex hypotheſi, eſt recta EB. igitur tres rectae lineae EC, CB, BE in uno ſunt plano. in quo autem plano ſunt EC, EB in eodem ſuntᵇ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_19" type="margin">
+          <l xml:id="line_page_238_19_1">b. 1. 11.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_20" type="paragraph">
+          <l xml:id="line_page_238_20_1">et rectae CD, AB.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_21" type="diagram">
+          <l xml:id="line_page_238_21_1">intersecting lines A–E–B and D–E–C, with C and B joined</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_22" type="signature">
+          <l xml:id="line_page_238_22_1">F f</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_238_23" type="catchword">
+          <l xml:id="line_page_238_23_1">Ergo</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

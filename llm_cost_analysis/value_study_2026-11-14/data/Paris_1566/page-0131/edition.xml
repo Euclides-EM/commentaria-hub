@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA GEOMETRICA, LIBRIS XV. AD GERMANAM&#xA;GEOMETRIAE INTELligentiam è diuersis lapsibus temporis iniuria contractis restituta, adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. His accessit decimus sextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus, tum etiam cœptum opusculum de Com-positis regularibus solidis planè peragendum. AVTHORE Francisco Flussate Candalla. AD Carolum IX. Christianissimum Galliarum Regem.</title>
+            <title type="short">Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV</title>
+            <title type="translated" xml:lang="en">THE ELEMENTS OF GEOMETRY BY THE MOST FAMOUS MATHEMATICIAN EUCLID OF MEGARA, IN FIFTEEN BOOKS. RESTORED TO THE TRUE UNDERSTANDING OF GEOMETRY FROM VARIOUS ERRORS CONTRACTED THROUGH THE INJURY OF TIME, WITH ADDITIONS BEYOND THE EXPECTATION OF THE ELDERS, WHICH HAVE HITHERTO BEEN LACKING, OF THE COMPARISONS AND INSCRIPTIONS OF REGULAR SOLIDS. TO THIS IS ADDED A SIXTEENTH BOOK, ON THE COMPARISONS OF REGULAR SOLIDS INSCRIBED WITHIN EACH OTHER, AND ALSO A BEGUN WORK ON THE COMPLETION OF REGULAR COMPOSITE SOLIDS. BY THE AUTHOR Francis Flussate Candalla. TO Charles IX, THE MOST CHRISTIAN KING OF THE FRANKS.</title>
+            <editor>François de Foix-Candale</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Johann Royer</publisher>
+            <p>Imprint: PARISIIS, Apud Iohannem Royerium typographum Regium. Ex iussu &amp; priuilegio Regis. 1566.</p>
+            <p xml:lang="en">Imprint translation: PARIS, At John Royer, Royal Printer. By order &amp; privilege of the King. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb11199175</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">scans show two different editions, although seems like same text</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1566_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb11199175</note>
+            <note type="shelfmark[1].titlePageImg">Paris_1566_tp_alt.png</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].scan">https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="131"></pb>
+      <div type="transcription" n="131">
+        <ab xml:id="transcription_anon_blk_page_131_1" type="page-number">
+          <l xml:id="line_page_131_1_1">53</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_2" type="running-title">
+          <l xml:id="line_page_131_2_1">EVCL. ELEMENT. GEO.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_3" type="paragraph">
+          <l xml:id="line_page_131_3_1">Sint duo triangula A B G &amp; D E Z, quorum latera ſint proportionalia A B ad A G vt D E ad D Z, vtque A B ad B G ſic D E ad E Z, &amp; ſicut A G ad G B ſic D Z ad Z E: Dico ea triangula eſſe æquiangula, &amp; æquales habere angulos, quos eiuſdem rationis latera ſubtendunt, ſcilicet A ipſi D, &amp; B ipſi E, ac G ipſi Z, ſuper rectam E Z ad ſignum E angulus angulo B æqualis conſtituatur Z E I, ad ſignum verò Z æqualis ipſi G ſit E Z I, per 23 primi, reliquus igitur Z I E reliquo A eſt æqualis, per corollarium primum 32 primi. Aequiangula igitur ſunt A B G &amp; I E Z triangula. Erunt itaque (per præcedentem) circa A &amp; I (æquales angulos) latera proportionalia, A B ad A G vt I E ad I Z, &amp; A B ad B G vt I E ad E Z, &amp; A G ad G B vt I Z ad Z E, ſed ſicut A B ad B G ſic fuit D E ad E Z, igitur I E &amp; D E ad eandem E Z eandem rationem habẽtes, ſunt (per 9 quinti) æquales, ſimiliter D Z &amp; I Z æquales erunt. Sequetur itaque (per 8 primi) cũ D E D Z ipſis I E I Z &amp; baſes ſint æquales æquiangula eſſe D E Z &amp; I E Z triangula, ſed ipſi A B G triangulo æquiangulum fuit I E Z. Per primam igitur communem ſententiam, eidem A B G æquiangulum erit D E Z triangulum, &amp; æquales erunt anguli B A G ipſis E D Z eiuſdem rationis lateribus ſubtenſis. Si igitur duo triangula latera proportionalia habuerint, &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_4" type="diagram">
+          <l xml:id="line_page_131_4_1">triangle A B G and triangle D E I, with Z on D I and line E Z</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_5" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_131_5_1">Propoſitio ſexta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_6" type="header2">
+          <l xml:id="line_page_131_6_1">Propoſitio ſexta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_7" type="paragraph">
+          <l xml:id="line_page_131_7_1">Si bina triangula vnum angulum vni angulo æqualem habuerint, &amp; circum æquales angulos latera proportionalia æquiangula erunt triangula, &amp; æquales habebunt angulos ſub quibus eiuſdem rationis lateta ſubtenduntur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_8" type="paragraph">
+          <l xml:id="line_page_131_8_1">Sint duo triangula A B G &amp; D E Z, vnũ angulum A vni angulo D æqualem habẽtia, circum eos autem angulos, latera B A ad A G, ſicut E D ad D Z: Dico reliquos angulos (ſcilicet B ipſi E &amp; G ipſi Z (eiuſdem rationis lateribus ſubſtenſos) æquos eſſe. Ad datam rectam D Z ſignumque eius Z ipſi G, æqualis angulus conſtituatur D Z I: ad ſignũ autem D ipſi A æqualis fiat Z D I, reliquus itaq; B reliquo I æquus erit per corollarium 32 primi. Aequiangula igitur erunt A B G &amp; D I Z triangula, &amp; proinde (per 4 huius) erit A B ad A G, ſicut D I ad D Z. Suſceptum eſt autem vt B A ad A G, ſic D E ad D Z: ſicut igitur (per 11 quinti) D E ad D Z, ſic D I ad D Z, æquales igitur ſunt (per 9 quinti) D E &amp; D I. Sed trianguli E D Z duo latera E D D Z duobus I D D Z &amp; angulus E D Z angulo I D Z ſunt æqualia. Aequiangula igitur, per 4 primi, erunt triangula E D Z I D Z, &amp; æqualia, æquiangula proinde erunt, per primam communem ſententiam, A B G &amp; D E Z: quia verò, per hypotheſim, æqualis fuit angulus B ipſi I, &amp; eidem I æquus oſtenſus eſt E, &amp; ideo E ipſi B æquus erit, ſimiliter Z ipſi G, reliqui quidem ſub quibus eiuſdem rationis latera ſubtenduntur. Si igitur bina triangula vnum angulum vni angulo æqualem &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_9" type="diagram">
+          <l xml:id="line_page_131_9_1">triangle A B G and triangle D E I, with Z on E I and lines A G and D Z</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_10" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_131_10_1">Propoſitio ſeptima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_11" type="header2">
+          <l xml:id="line_page_131_11_1">Propoſitio ſeptima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_12" type="paragraph">
+          <l xml:id="line_page_131_12_1">Si bina triangula vnũ angulum vni angulo æqualem habuerint, circum autem alios angulos latera proportionalia: Reliquorum verò vtrumque ſimul aut minorem aut non minorem recto, æquiangula erunt triangula, &amp; æquales habebunt angulos, circum quos proportionalia ſunt latera.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_131_13" type="catchword">
+          <l xml:id="line_page_131_13_1">Sint</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

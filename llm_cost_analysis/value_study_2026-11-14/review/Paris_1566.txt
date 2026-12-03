@@ -1,0 +1,324 @@
+
+SCAN 53 probability
+BASELINE
+(per a1 huius) quia ſimiliter triangulum zEG & quadratum Az ſuper eadem ſunt baſi z1, & in
+eiſdem parallelis zE1 O, duplum eſt (per candem) A2 ipſius z2B0.Igitur BL parallelogrammum
+&7 D quadratum, equalinm triangulorum A BD ZB G duplicia, adinuicem erunt equalia. Simili.
+argumento oſtendemus reliquum quadratum AO KT, rectangulo 6L æquum eſſe. Bina igitur AE
+21& A K quadrata, toti BGED erunt aqualia: & proinde quadratum quod fit ex B O cquum
+eſl eis que fiuns ex AB AG lateribus. In triangulis itaque rectangulis quadratum quod à laie¬
+re, &c.
+Propoſitio quadrageſimaoctaua.
+Si trianguli quod ab vno laterum quadratum, æquale fuerit binis qux¬
+ex reliquis trianguli lateribus quadratis, angulus comprehenſus ſub reli¬
+quis trianguli duobus lateribus, rectus erit.
+Sit AEG triangulum, cuius latus GB efficiat quadra¬
+tumn æquale binis cx reliquis lateribus AG AB (uaidra¬
+is: Dico angulum ſub ipſis AO AB comprehenſum ſcilicet
+BAO, rectum eße.Ad rectam oA ſignimque eius a per¬
+pendicularis excitetur a D,que ſit equalis ipſi AB, & con¬
+iungatur DG. Et quoniam AD & AG rectee ipſis BA& AG
+ſunt aquales, ex ipſis aD & aG quadraia, equalia erunt
+eis que ex BA AG quadratis, Sed eis quee ex AD AG,
+quum eſt, per precedentem, quod fit ex GD, cum ſit rectus,
+DA Gangulus. Ergo eis que ex BA aC, equum erit idemB
+quodex n o,Eis autemque ex na a o,equum eſt per hyppotheſim quod ex n0. ue igitur ex
+D&Bo quadrata ſunt equalia, & proinde recte BO OD ſuni equales. Triangulorum itaque
+B0&2Gn duo latera AD a o, duobus AE A0, & baſis nobaſi on ſunt equaliaangulus igitur
+EA Oaangulo D A G recto æquus erit, per S huius, & itaque rectus.Si igitur trianguli quod ab vno
+laterum quadratum, aquale fuerit, &c,
+MONITVM.
+His duabus proximis propoſitionibus, innumeroſa admodum conferrentur aquiſita, ſi iamex¬
+poſuiſſet Euclides quid ſit ratio, ſiue proportio, qua namque arte ſuper datam conſtituatur rectus
+angulus lineam, quidve ſit linea poientia, quorum cum ad ſinem ſexta ventum ſit, aliqua ab his
+orta enarrabimus, interim his qua ad futura demonſtranda neceſſario exhibentur contenti.
+EDITION
+(per 41 huius) quia ſimiliter triangulum Z B G & quadratum A Z ſuper eadem ſunt baſi Z B, & in eiſdem parallelis Z B I G, duplum eſt (per eandem) A Z ipſius Z B G. Igitur B L parallelogrammum & Z D quadratum, æqualium triangulorum A B D Z B G duplicia, adinuicem erunt æqualia. Simili argumento oſtendemus reliquum quadratum A G K T, rectangulo G L æquum eſſe. Bina igitur A B Z I & A G K T quadrata, toti B G E D erunt æqualia: & proinde quadratum quod fit ex B G æquum eſt eis quæ fiunt ex A B A G lateribus. In triangulis itaque rectangulis quadratum quod à latere, &c.
+Propoſitio quadrageſimaoctaua.
+Si trianguli quod ab vno laterum quadratum, æquale fuerit binis quæ ex reliquis trianguli lateribus quadratis, angulus comprehenſus ſub reliquis trianguli duobus lateribus, rectus erit.
+Sit A B G triangulum, cuius latus G B efficiat quadratum æquale binis ex reliquis lateribus A G A B quadratis: Dico angulum ſub ipſis A G A B comprehenſum ſcilicet B A G, rectum eſſe. Ad rectam G A ſignumque eius A perpendicularis excitetur A D, quæ ſit æqualis ipſi A B, & coniungatur D G. Et quoniam A D & A G rectæ ipſis B A & A G ſunt æquales, ex ipſis A D & A G quadrata, æqualia erunt eis quæ ex B A A G quadratis, Sed eis quæ ex A D A G, æquum eſt, per præcedentem, quod fit ex G D, cùm ſit rectus D A G angulus. Ergo eis quæ ex B A A G, æquum erit idem quod ex D G. Eis autem quæ ex B A A G, æquum eſt per hypotheſim quod ex B G. Quæ igitur ex G D & B G quadrata ſunt æqualia, & proinde rectæ B G G D ſunt æquales. Triangulorum itaque A B G & A G D duo latera A D A G, duobus A B A G, & baſis D G baſi G B ſunt æqualia: angulus igitur B A G, angulo D A G recto æquus erit, per 8 huius, & itaque rectus. Si igitur trianguli quod ab vno laterum quadratum, æquale fuerit, &c.
+MONITVM.
+His duabus proximis propoſitionibus, innumeroſa admodum conferrentur aquiſita, ſi iam expoſuiſſet Euclides quid ſit ratio, ſiue proportio, qua namque arte ſuper datam conſtituatur rectus angulus lineam, quidue ſit lineæ potentia, quorum cùm ad finem ſextæ ventum ſit, aliqua ab his orta enarrabimus, interim his quæ ad futura demonſtranda neceſſario exhibentur contenti.
+
+
+SCAN 131 probability
+BASELINE
+Sint duo triangula AnOCDtI, quorum latera ſint
+proportionalia AE ad AVI DE adDZ, vique AB ad B0
+ſie Drads,&ſieut oadon ſie n2 ad 2: Dico ca tri¬
+anonla eſſe cquiangula, & equales habere angulos, quos
+einſdemrationis latera ſubtendunt, ſeilicet a ipſiD, &
+ipſi vanc oipſi z, ſuper rectam t zad ſignum rangulus an¬
+gulo naqualis constunaiur 2Ei,ad ſignum veroz aqua¬
+lis ipſi oſit t2n,per 23 primi, reliquus igitur 21E reli¬
+quo Aeſt qualis, per corollarium primum ;a primi. Ae¬
+quiangula igitur ſunt aB6&11z triangula. Erunt ita¬
+que (per precedentem) circa a & (equales angulos) la¬
+ert proportionalia, , nad 46 vt 1Ead12, & A adn G vt 1E adEz, & AG ad Gn vt 12 adZE.
+ſed ſicut A Badn o ſic fuit Dadr 2, igitur IE& DEad eandem Ez candem rationem habẽtes, ſunt
+(per 9 quint1) equales, ſimiliter DZ & IZ æquales erunt. Sequetur itaque (per S primi) cu DE DZ.
+ipſis 1E 1Z& baſes ſint aquales quiangula eſſe DEz& IEZ triangula, ſed ipſi ABG triangulo a¬
+quiangulum fuit1E2. Per primam igitur communem ſententiam, eidem aB G æquiangulum erit
+DEZ triangulum, & equales erunt anguli BAO ipſis EDz eiuſdem rationis lateribus ſubtenſis.Si
+igitur duo triangula latera proportionalia habuerint, &c.
+Propoſitio ſexta.
+Si bina triangula vnum angulum vni angulo cqualem habuerint, & cir¬
+cum equales angulos latera proportionalia æquiangula erunt triangula,
+& æquales habebunt angulos ſub quibus eiuſdem rationis lateta ſubten¬
+duntur.
+Sint duo triangula aB6& DEZ, vnu angulum
+A vni angulo n eequalem habetia, circum eos autem
+angulos, latera BA ad A O, ſicut 1 D adn2: Dico re¬
+liquos angulos ſcilicet n ipſir & G ipſiz (eiuſdem
+rat ionis later ibus ſubst enſos) .equos eſſe. A ddatam
+rectam Dz ſignumque eius z ipſi G, equalis angu¬
+lus conſtitnatur Dz 1:ad ſignũ autem D ipſis aqua¬
+lis ſiat ZD, reliquus itag, B reliquo 1 aquus erit per
+corollarium 3 2 primi. Aequiangula igitur erunt B
+ABGCDIzIriangula, & proinde (per a huius) e¬
+rit AB Ad AG, ſicut D I ad DZ. Suſceptum est autem vt E A ad AG, ſic DE ad DZ: ſicut igitur (per II
+quinti) DE ad D 2, ſic DI ad Dz, aquales igitur ſunt (per o quinti) DE& D I. Sed triãguli E Dz duo la
+era ED Dz duobus ID Dz & angulus EDz angulo IDz ſunt equalia. Aequiangula igitur, per 4
+primi, erunt triangula EDZ IDZ, & equalia, equiangula proinde erunt, per primam communem ſen
+tentia, aBG& DEz: quia vero, per hypotheſim, aqualis fuit angulus n ipſi 1, & eidem 1æquus oſſen¬
+ſus est r,& ideor ipſi n æquus erit, ſimiliterz ipſi , reliqui quidem ſub quibus eiuſdem rationis late
+ra ſubienduntur. Si igitur bina triangula vnum angulum vni angulo aqualem &c.
+Propoſitio ſeptima.
+Si bina tr iangula vnũ angulum vni angulo æqualem habuerint, circum
+autem alios angulos latera proportionalia: Reliquorum vero vtrumque ſi¬
+mul aut minorem aut non minorem recto, equiangula erunt triangula, &
+cquales habebunt angulos, circum quos proportionalia ſunt latera.
+EDITION
+Sint duo triangula A B G & D E Z, quorum latera ſint proportionalia A B ad A G vt D E ad D Z, vtque A B ad B G ſic D E ad E Z, & ſicut A G ad G B ſic D Z ad Z E: Dico ea triangula eſſe æquiangula, & æquales habere angulos, quos eiuſdem rationis latera ſubtendunt, ſcilicet A ipſi D, & B ipſi E, ac G ipſi Z, ſuper rectam E Z ad ſignum E angulus angulo B æqualis conſtituatur Z E I, ad ſignum verò Z æqualis ipſi G ſit E Z I, per 23 primi, reliquus igitur Z I E reliquo A eſt æqualis, per corollarium primum 32 primi. Aequiangula igitur ſunt A B G & I E Z triangula. Erunt itaque (per præcedentem) circa A & I (æquales angulos) latera proportionalia, A B ad A G vt I E ad I Z, & A B ad B G vt I E ad E Z, & A G ad G B vt I Z ad Z E, ſed ſicut A B ad B G ſic fuit D E ad E Z, igitur I E & D E ad eandem E Z eandem rationem habẽtes, ſunt (per 9 quinti) æquales, ſimiliter D Z & I Z æquales erunt. Sequetur itaque (per 8 primi) cũ D E D Z ipſis I E I Z & baſes ſint æquales æquiangula eſſe D E Z & I E Z triangula, ſed ipſi A B G triangulo æquiangulum fuit I E Z. Per primam igitur communem ſententiam, eidem A B G æquiangulum erit D E Z triangulum, & æquales erunt anguli B A G ipſis E D Z eiuſdem rationis lateribus ſubtenſis. Si igitur duo triangula latera proportionalia habuerint, &c.
+Propoſitio ſexta.
+Si bina triangula vnum angulum vni angulo æqualem habuerint, & circum æquales angulos latera proportionalia æquiangula erunt triangula, & æquales habebunt angulos ſub quibus eiuſdem rationis lateta ſubtenduntur.
+Sint duo triangula A B G & D E Z, vnũ angulum A vni angulo D æqualem habẽtia, circum eos autem angulos, latera B A ad A G, ſicut E D ad D Z: Dico reliquos angulos (ſcilicet B ipſi E & G ipſi Z (eiuſdem rationis lateribus ſubſtenſos) æquos eſſe. Ad datam rectam D Z ſignumque eius Z ipſi G, æqualis angulus conſtituatur D Z I: ad ſignũ autem D ipſi A æqualis fiat Z D I, reliquus itaq; B reliquo I æquus erit per corollarium 32 primi. Aequiangula igitur erunt A B G & D I Z triangula, & proinde (per 4 huius) erit A B ad A G, ſicut D I ad D Z. Suſceptum eſt autem vt B A ad A G, ſic D E ad D Z: ſicut igitur (per 11 quinti) D E ad D Z, ſic D I ad D Z, æquales igitur ſunt (per 9 quinti) D E & D I. Sed trianguli E D Z duo latera E D D Z duobus I D D Z & angulus E D Z angulo I D Z ſunt æqualia. Aequiangula igitur, per 4 primi, erunt triangula E D Z I D Z, & æqualia, æquiangula proinde erunt, per primam communem ſententiam, A B G & D E Z: quia verò, per hypotheſim, æqualis fuit angulus B ipſi I, & eidem I æquus oſtenſus eſt E, & ideo E ipſi B æquus erit, ſimiliter Z ipſi G, reliqui quidem ſub quibus eiuſdem rationis latera ſubtenduntur. Si igitur bina triangula vnum angulum vni angulo æqualem &c.
+Propoſitio ſeptima.
+Si bina triangula vnũ angulum vni angulo æqualem habuerint, circum autem alios angulos latera proportionalia: Reliquorum verò vtrumque ſimul aut minorem aut non minorem recto, æquiangula erunt triangula, & æquales habebunt angulos, circum quos proportionalia ſunt latera.
+
+
+SCAN 260 probability
+BASELINE
+Propoſitio quinquageſima.
+Problema 15.
+Inuenire Ex binis nominibus tertiam.
+Sumpta precedentiũ hypotheſi, ſuma¬
+tur (per coroll. primi lẽmatis 2S huius)
+numerus AB quadratus, excedens BG
+quadratumi non quadrato AG. Sumatur
+item alius non quadratus, vnitate vel binarioab ipſo A o distans, qui ſit D. Exponatur item Certa
+E, cuius quadratum ſit ad quadratum zI ſicut D numerus ad AB, per coroll. ſexta huius, & ſicut AB
+adao ſic fiat (per idem coroll.) quod ex 2Iad quod ex1r,quoniam quadratume certe adquadra¬
+tum 2I habet numerorum D ad A B rationem, ceria erit z 1, quia vero quadratum z21 ad quadratum
+IT est vt AB ads o numeri, certa itemerit 1r.Cu autem a n ſit quadratus, a O vero non,ioſe 222
+longitudine incommenſurabiles erunt, per 9 huius. Certa itaque 21 1T potentia tantum com¬
+menſurabiles erunt, & proinde tota zTEx binis erit nominibus, per 36 huius: Dico quod & tertia,
+cum ſit quod ex z 1ad quadratum1r, vt AB ad AO, maior erit z1 ipſa 1T, cum maior ſit AB ipſo 2G
+numero, quod igitur ex z1 plus poßit eo quodex 1T, quadrato recte x, per decimamquintam huius.
+Erit igitur ſicut antecedens a B adexceſſum on quo excedit ſuum conſequens a0, ſic per coroll. 19
+quinti) conuerſione rationis, quadratum z1 ad quadratum ipſius x, quo quod ex 21 excedit ſuum
+conſequens quod ex1r, ſed ABad B G rationem habent quam quadrati, ex hypotheſi:quod igitur ex
+Zrad id quod exx (eandem rationem habens) efficit latera 2I &x longitudine commenſurabilia,
+per nonam huius. CMaius itaque nomenzi plus poiest minore 1T eo quod fit ex x ſibi longitudine
+commenſurabili. Preterea cum ſit vt Dad A B ſic quadratũ E ad quod ex z I,vtque AB ad 2O, ſic 21
+ad 1T quadrata, erit æqua ratione, vt D ad A G ſic quod ex E ad quod ex 1T, per 22 quinti. Cum in¬
+ſuper D numerus ſit (ex hypotheſi) non quadratus, is ad ipſum AE quadratum non habet rationem
+quam quadrati, per coroll. 25 octaui. Quia vero idem n vnitate aut binario diſtat à numero AG, ipſi
+rationem ſuperparticularem, aut ſuperbipartientem habent, & proinde nec rationẽ quam quadrati
+habent, per coroll. 26 octaui. SedE propoſita certa poſita fuit potent ia ad ipſas zI& IT in ratione nu
+meri Dad numeros AB AO, Ipſius itaqueE potentia ad potẽtias ipſarumz1 1T ſingularum, rationẽ
+non habet quã quadrati numeri. Ipſarum igitur ZI& IT neutra eſt propoſite E certa longitudine
+commenſurabilis, per nonam huius, fuerunt autem zI IT certa potentia tantum commenſurabiles,
+quarum maior zr plus potuit minore 1r, eõ quodex ſibi longitudine commeſurabili. Inuenimus igi¬
+tur Ex binis nominibus tertiam, per tertiam diffinitionem binomiorum.
+ONITV M.
+Quoniam huius hypotheſim voluit fulcire Campanus per primum numerum, quem proponit, vt
+is ad alium quemuis rationem quam quadrati non habeat, concludere volens quod ſi is primus ad a¬
+liquem rationem haberet, quam quadrati numeri, inter eos medius caderet, per IS octaui, eo quod
+ſimiles eſſent plani, ex coroll.2 7 octaui, quod exiſtimat abſurdum, cu primus numerus planus nõ ſit.
+Proponit itaque numerum primum B & quadratum c
+diuiſibilem in quadratum D & non quadratumE & in¬
+fert, cumE ſit primus, non habet ad numerum Erationẽ,
+quam quadrati, quod ex hac figura falſum patet. Cum
+itaque cius demonstrationis hypotheſis fuerit inſufficiens: Theonis vero hypotheſis non probata, a¬
+liam cogimur afferre hypotheſim, qua idem conſequamur demonstratum. Si vero primus numerus
+planus ſit, huius ſolutionem (poſt ſeptimi principia monto ad finem circa) deduximus.
+Problema 16.
+Propoſitio quinquageſima prima.
+Inuenire Ex binis nominibus quartam.
+EDITION
+Propoſitio quinquageſima. Problema 15.
+Inuenire Ex binis nominibus tertiam.
+Sumpta præcedentiũ hypotheſi, ſumatur (per coroll. primi lẽmatis 28 huius) numerus A B quadratus, excedens B G quadratum non quadrato A G. Sumatur item alius non quadratus, vnitate vel binario ab ipſo A G diſtans, qui ſit D. Exponatur item Certa E, cuius quadratum ſit ad quadratum Z I ſicut D numerus ad A B, per coroll. ſextæ huius, & ſicut A B ad A G ſic fiat (per idem coroll.) quod ex Z I ad quod ex I T, quoniam quadratum E certæ ad quadratum Z I habet numerorum D ad A B rationem, certa erit Z I, quia verò quadratum Z I ad quadratum I T eſt vt A B ad A G numeri, certa item erit I T. Cũ autem A B ſit quadratus, A G verò non, ipſæ Z I I T longitudine incommenſurabiles erunt, per 9 huius. Certæ itaque Z I I T potentia tantùm commenſurabiles erunt, & proinde tota Z T Ex binis erit nominibus, per 36 huius: Dico quod & tertia, cùm ſit quod ex Z I ad quadratum I T, vt A B ad A G, maior erit Z I ipſa I T, cùm maior ſit A B ipſo A G numero, quod igitur ex Z I plus poßit eò quòd ex I T, quadrato rectæ K, per decimamquintam huius. Erit igitur ſicut antecedens A B ad exceſſum G B quo excedit ſuum conſequens A G, ſic per coroll. 19 quinti) conuerſione rationis, quadratum Z I ad quadratum ipſius K, quo quod ex Z I excedit ſuum conſequens quod ex I T, ſed A B ad B G rationem habent quam quadrati, ex hypotheſi: quod igitur ex Z I ad id quod ex K (eandem rationem habens) efficit latera Z I & K longitudine commenſurabilia, per nonam huius. Maius itaque nomen Z I plus poteſt minore I T eò quòd fit ex K ſibi longitudine commenſurabili. Præterea cùm ſit vt D ad A B ſic quadratũ E ad quod ex Z I, vtque A B ad A G, ſic Z I ad I T quadrata, erit æqua ratione, vt D ad A G ſic quod ex E ad quod ex I T, per 22 quinti. Cùm inſuper D numerus ſit (ex hypotheſi) non quadratus, is ad ipſum A B quadratum non habet rationem quam quadrati, per coroll. 25 octaui. Quia verò idem D vnitate aut binario diſtat à numero A G, ipſi rationem ſuperparticularem, aut ſuperbipartientem habent, & proinde nec rationẽ quam quadrati habent, per coroll. 26 octaui. Sed E propoſita certa poſita fuit potentia ad ipſas Z I & I T in ratione numeri D ad numeros A B A G, Ipſius itaque E potentia ad potẽtias ipſarum Z I I T ſingularum, rationẽ non habet quã quadrati numeri. Ipſarum igitur Z I & I T neutra eſt propoſitæ E certæ longitudine commenſurabilis, per nonam huius, fuerunt autem Z I I T certæ potentia tantùm commenſurabiles, quarum maior Z I plus potuit minore I T, eò quòd ex ſibi longitudine commẽſurabili. Inuenimus igitur Ex binis nominibus tertiam, per tertiam diffinitionem binomiorum.
+MONITVM.
+Quoniam huius hypotheſim voluit fulcire Campanus per primum numerum, quem proponit, vt is ad alium quemuis rationem quam quadrati non habeat, concludere volens quòd ſi is primus ad aliquem rationem haberet, quam quadrati numeri, inter eos medius caderet, per 18 octaui, eò quòd ſimiles eſſent plani, ex coroll. 27 octaui, quod exiſtimat abſurdum, cũ primus numerus planus nõ ſit.
+Proponit itaque numerum primum B & quadratum C diuiſibilem in quadratum D & non quadratum E & infert, cùm B ſit primus, non habet ad numerum E rationẽ, quam quadrati, quod ex hac figura falſum patet. Cùm itaque eius demonſtrationis hypotheſis fuerit inſufficiens: Theonis verò hypotheſis non probata, aliam cogimur afferre hypotheſim, qua idem conſequamur demonſtratum. Si verò primus numerus planus ſit, huius ſolutionem (poſt ſeptimi principia monito ad finem circa) deduximus.
+Propoſitio quinquageſimaprima. Problema 16.
+Inuenire Ex binis nominibus quartam.
+
+
+SCAN 404 probability
+BASELINE
+decimitertij, ſed rectas ATTo poiest
+AG, cum rectus ſit angulus 4T6.
+Recta igitur AO triplum potest qua¬
+drati AD, quia vero recta est M GL ad
+planum a1G, parallelum cubi baſibus,
+per corollarium decimequarte vndeci¬
+mi, rectus erit angulus aGL:aqualis au
+tem eſt 2C ipſi AD, nam ſunt equalium
+maiora ſegmenta. Recta igitur o(iri¬
+plum poiens ipſius aD) triplum poterit
+rectae 20. Addito itaque eidem qua¬
+drato LO, rect a àL binas AGGL(per
+quadrageſimamſeptimam primi) potẽs,
+quadruplum poterit recte An vel 26.
+Recta igitur AL recte AD(per vigeſi¬
+mam ſexti) dupla erit, & igitur ipſi AF
+aqualis vel ipſi 2M. Hand ſecus equales
+oſtendentur qualibet alic, proximas ſe¬
+ctarum ſectiones coniungentes, vt AM
+AP PF PM MO, & relique. Triangu¬
+la igitur ALM APE AMP PMQ, & cetera huiuſmodi equalia, equiangula, & aquilatera erunt,
+per quartam & octauam primi. Cum autem circa ſingulas cubi rectas ſectas, bina conueniant trian¬
+gula, ſcilicet ALM BLN ſient duodecim triangula: quia vero ſub ſingulis cubi angulis octo, reliqua
+octo ſubtenduntur triangula, vt AMP producẽt ex duodecim & octo triangulis, viginti triangula,
+equalia, & aquliatera ſolidum icoſahedrum componentia, per vigeſimamquartã diffinitionem vn¬
+decimi, quod cubo aBc inſcriptum erit, per vigeſimam ſextam diffinitionem eiuſdem, huius de¬
+monstrande inuentio à precedetis dependet origine. In dato igitur cubo icoſabedrum deſcripſimus.
+Corollarium primum.
+Dimetiens Sphæræ Icoſahedrum ambientis, bina poteſt, & Icoſadri & ipſum continentis
+cubi latera. Nam ducta AB, rectos efficiet ad a r angulos, cum ſit cubi lateribus parallela: que igitur
+binos r & n oppoſitos icoſahedri coniunget angulos, ipſas aB (latus cubi) & Ar (latus Icoſahedri, per
+Ayprimi) potest: que dimetienti ſphere icoſahedrumambientis aqualis est per demõſtrationem de¬
+cime ſexte decimiterty.
+Corollarium ſecundum.
+Sex oppoſitorum Icoſahedri laterũ bifarias ſectiones, cõiungunt tres rectæ æquales in cen
+tro Sphærx Icoſahedrum continentis, ſeſe bifariam ſecantes & ad rectos. Sunt etenimtres ipſe
+centra baſium cubi Gn DE IK iungentes, que ſeſe hac lege ſecant, per corollarium tertie huius, & i¬
+deo lateribus cubi ſint equales.Ab eo auiem cubi centro ducte recte adangulos icoſabedri, ſingule
+dimidium cubi laius & dimidium icoſahedri (angulum rectum comprebendentes) ſubtendunt, qua¬
+re equales ſunt. Et proinde centrum pre fatum ſphere centrum eſſe demonſtrant icoſahedrumam¬
+bientis.
+Corollarium tertium.
+Cubi latus extrema & media ratione ſectum, efficit maius ſegmentum latus icoſahedri ſi¬
+bi inſcripti. Namdimidium cubi latus, dimidinm icoſahedri lateris maius ſegmentum effcit. To¬
+tumigutur cubi, totum icoſabedri maius ſegmentumefſiciet, per decimamquintam quinti, cum ſint
+ſimiles ſectiones, per ſecundam decimiquarti.
+Corollarium quartum.
+Icoſahedri latera & baſes qux ex oppoſito, parailela adinuicem erunt. cum oppoſta icoſabe¬
+arilaiera quenuain cabirectu parallelu eſe poſint, nempe oppoſiuisin cubo, que vero ex parallelis
+EDITION
+decimitertij, ſed rectas A T T G poteſt A G, cùm rectus ſit angulus A T G. Recta igitur A G triplum poteſt quadrati A D, quia verò recta eſt M G L ad planum A T G, parallelum cubi baſibus, per corollarium decimæquartæ vndecimi, rectus erit angulus A G L: æqualis autem eſt L G ipſi A D, nam ſunt æqualium maiora ſegmenta. Recta igitur A G (triplum potens ipſius A D) triplum poterit rectæ L G. Addito itaque eidem quadrato L G, recta A L binas A G G L (per quadrageſimamſeptimam primi) potẽs, quadruplum poterit rectæ A D vel L G. Recta igitur A L rectæ A D (per vigeſimam ſexti) dupla erit, & igitur ipſi A F æqualis vel ipſi L M. Haud ſecus æquales oſtendentur quælibet aliæ, proximas ſectarum ſectiones coniungentes, vt A M A P P F P M M Q, & reliquæ. Triangula igitur A L M A P F A M P P M Q, & cætera huiuſmodi æqualia, æquiangula, & æquilatera erunt, per quartam & octauam primi. Cùm autem circa ſingulas cubi rectas ſectas, bina conueniant triangula, ſcilicet A L M B L M fient duodecim triangula: quia verò ſub ſingulis cubi angulis octo, reliqua octo ſubtenduntur triangula, vt A M P producẽt ex duodecim & octo triangulis, viginti triangula, æqualia, & æquilatera ſolidum icoſahedrum componentia, per vigeſimamquartã diffinitionem vndecimi, quod cubo A B C inſcriptum erit, per vigeſimam ſextam diffinitionem eiuſdem, huius demonſtrandæ inuentio à præcedẽtis dependet origine. In dato igitur cubo icoſahedrum deſcripſimus.
+Corollarium primum.
+Dimetiens Sphæræ Icoſahedrum ambientis, bina poteſt, & Icoſadri & ipſum continentis cubi latera. Nam ducta A B, rectos efficiet ad A F angulos, cùm ſit cubi lateribus parallela: quæ igitur binos F & B oppoſitos icoſahedri coniunget angulos, ipſas A B (latus cubi) & A F (latus Icoſahedri, per 47 primi) poteſt: quæ dimetienti ſphæræ icoſahedrum ambientis æqualis eſt per demõſtrationem decimæ ſextæ decimitertij.
+Corollarium ſecundum.
+Sex oppoſitorum Icoſahedri laterũ bifarias ſectiones, cõiungunt tres rectæ æquales in centro Sphæræ Icoſahedrum continentis, ſeſe bifariam ſecantes & ad rectos. Sunt etenim tres ipſæ centra baſium cubi G H D E I K iungentes, quæ ſeſe hac lege ſecant, per corollarium tertiæ huius, & ideo lateribus cubi ſunt æquales. Ab eo autem cubi centro ductæ rectæ ad angulos icoſahedri, ſingulæ dimidium cubi latus & dimidium icoſahedri (angulum rectum comprehendentes) ſubtendunt, quare æquales ſunt. Et proinde centrum præfatum ſphæræ centrum eſſe demonſtrant icoſahedrum ambientis.
+Corollarium tertium.
+Cubi latus extrema & media ratione ſectum, efficit maius ſegmentum latus icoſahedri ſibi inſcripti. Nam dimidium cubi latus, dimidium icoſahedri lateris maius ſegmentum efficit. Totum igitur cubi, totum icoſahedri maius ſegmentum efficiet, per decimamquintam quinti, cùm ſint ſimiles ſectiones, per ſecundam decimiquarti.
+Corollarium quartum.
+Icoſahedri latera & baſes quæ ex oppoſito, parallela adinuicem erunt. Cùm oppoſita icoſahedri latera quæuis, in cubi rectis parallelis eſſe poſſint, nempe oppoſitis in cubo, quæ verò ex parallelis
+
+
+SCAN 84 low_confidence_challenge
+BASELINE
+per 47 primi) aquale yuadratis B2 2E, ſed quadratis D2, 2E aqualia ſunt quadrata DE, BE, cum
+ſint vtraque aqualia ei quod ex DE, per a7 primi, quod igitur ſub AD, p G cum quadraio Or (hot eſt
+BEex centro ſibi aquali) equum erit quadratis DB,BE, commune autem tollatur ex BE quadratu.
+Sequetur rectangulum ſub tora AD ſecante & parte D G extrinſecus ſumpia contentum, equum eſ¬
+ſe ei quod fi ex Du tangente quadrato. Si itaque extra circulum ſumatur ſignum ab eo, &c.
+Propoſitio trigeſimaſeptima.
+Si extra circulum ſumatur aliquod in plano ſignũ, & ab eo in circulum
+due incidant recte, quarum altera circulu ſeccet, altera vero incidat. Sit au¬
+té quod fit ſub tota ſecante & extrinſecus ſumpta eius parte, equale ci quod
+fit ex incidente, incidens circulum tanget.
+Sumatur extra cir culum a BE aliquod ſignum v in eodem plana¬
+à quo due procedant ad circulum recte, quarum altera ſcilicet nC
+circulum ſeccet, altera vero D B A incidat. Sit autẽ quod ſub tota 2n
+& eius parte extrinſecus ſumpta Do rectangulum, aquum ei quon
+fit ex DB incidente quadrato: Dico ipſam DB incidentem, circulum
+tangere, ſuſcipiatur (per primam huius) circuli centrum z.A da¬
+to vero ſigno D tangens ducatur DE, per 17 huius, coniunctis ZE,
+2D, 2E.Cumautem rectangulum comprehenſum ſub AD,D c aquum
+ſit (per hyppotheſim) quadrato quod fit ex DB incidente, & (per
+pracedentem) equum ſit quadrato DE tangentis, ipſe D B,DE erunt
+equales. Quia vero bina DB, B2 binis DE,EZ ſunt aquales, baſis au¬
+tem communis, angulus D B 2 angulo DEz recto aquus erit, per S pri
+mi. Rectus igitur erit DB 2 angulus, & proinde ad extremum dia¬
+metri B2 rectos efficiens DB incidens, circulum tanget, per coroll.
+16 huius. Si itaque extra circulum ſumatur aliquod ſignum, &c.
+Coroll arium.
+Si à ſigno extra circulum ſumpto, plures rectæ circulum ſecuerint, rectangula compre¬
+henſa ſub ſingulis & earum parte extrinſecus ſumpta, erunt ſibi inuicem æqualia.
+Nam quodlibet eorum, quadrato quod fit à tangente aquum osſenditur, inſuper à quouis ſigno
+bina tangentes, in circulum ducte ſibi inuicem ſunt aquales. Cum ſint ſingularum quadrata, aqua¬
+lia rectangulo ſub tota ſecante, & eius parte extrinſeca ſumpta.
+EDITION
+(per 47 primi) æquale quadratis DZ ZE, ſed quadratis DZ, ZE æqualia ſunt quadrata DB, BE, cùm ſint vtraque æqualia ei quod ex DE, per 47 primi, quod igitur ſub AD, DG cum quadrato GE (hoc eſt BE ex centro ſibi æquali) æquum erit quadratis DB, BE, commune autem tollatur ex BE quadratũ. Sequetur rectangulum ſub tota AD ſecante & parte DG extrinſecus ſumpta contentum, æquum eſſe ei quod fit ex DB tangente quadrato. Si itaque extra circulum ſumatur ſignum ab eo, &c.
+Propoſitio trigeſimaſeptima.
+Si extra circulum ſumatur aliquod in plano ſignũ, & ab eo in circulum duæ incidant rectæ, quarum altera circulũ ſeccet, altera verò incidat. Sit autẽ quod fit ſub tota ſecante & extrinſecus ſumpta eius parte, æquale ei quod fit ex incidente, incidens circulum tanget.
+Sumatur extra circulum ABE aliquod ſignum D in eodem plano, à quo duæ procedant ad circulum rectæ, quarum altera ſcilicet DGA circulum ſeccet, altera verò DBA incidat. Sit autẽ quod ſub tota AD & eius parte extrinſecus ſumpta DG rectangulum, æquum ei quod fit ex DB incidente quadrato: Dico ipſam DB incidentem, circulum tangere, ſuſcipiatur (per primam huius) circuli centrum Z. A dato verò ſigno D tangens ducatur DE, per 17 huius, coniunctis ZB, ZD, ZE. Cùm autem rectangulum comprehenſum ſub AD, DG æquum ſit (per hyppotheſim) quadrato quod fit ex DB incidente, & (per præcedentem) æquum ſit quadrato DE tangentis, ipſæ DB, DE erunt æquales. Quia verò bina DB, BZ binis DE, EZ ſunt æquales, baſis autem communis, angulus DBZ angulo DEZ recto æquus erit, per 8 primi. Rectus igitur erit DBZ angulus, & proinde ad extremum diametri BZ rectos efficiens DB incidens, circulum tanget, per coroll. 16 huius. Si itaque extra circulum ſumatur aliquod ſignum, &c.
+Corollarium.
+Si à ſigno extra circulum ſumpto, plures rectæ circulum ſecuerint, rectangula comprehenſa ſub ſingulis & earum parte extrinſecus ſumpta, erunt ſibi inuicem æqualia.
+Nam quodlibet eorum, quadrato quod fit à tangente æquum oſtenditur, inſuper à quouis ſigno binæ tangentes, in circulum ductæ ſibi inuicem ſunt æquales. Cùm ſint ſingularum quadrata, æqualia rectangulo ſub tota ſecante, & eius parte extrinſeca ſumpta.
+
+
+SCAN 267 high_confidence_control
+BASELINE
+ta.ioſim ar ſecabit per incommenſurabiles longitudine A1 Ir, per ſecũdam partem 1S huius, qua¬
+emncommenſurabilia erunt (per primam ſexii) AT1x, aqualia quidem quadratis u0 Rx:& id¬
+circoitſi u0 Rx quadrata incommenſurabilia erunt. Recte itaque MN NX (eorum latera) poien¬
+i incommenſurabiles erunt, efficientes quidem conflaium ex earum quadratis M0 Rx medium.
+quodantem bis ſub ipſis rectangulum ox & u Rmedium, & incommenſurabile inſuper ipſi cemto¬
+ſito ex quadratis, vt oſtenſum est. Tota ideo M x recta bina media potens dicitur, per 41 huius, que
+cum poß'it quadratums P æquum rectangulo AO ea Mx poterit idem rectangulum, A BOD ſub certa
+AB & ca que ex binis nominibus ſexta aD, comprehenſum. Si igitur areola comprehedatur ſub cer¬
+ta, & ex binis nominibus ſexta, &c.
+MONITVM.
+Peaſſumit hic Theon lemma non ſuo loco, ſcilicet quadrata inequalium ſectionum alicuius recta.
+maiora eſſe rectangulo bis ſub eis comprehenſo. Nam eodem vſus est demonſtrans ao huius, quo loco
+ſatis ſupérque monuimus huius demonſtrationem lemmatis, fruſtra igitur illud idem repeteremus,
+quod corollario ſeptimo ſecundi diximus.
+Propoſitio ſexageſima.
+Quod ex ea que Ex binis nominibus ad Certam comparatum, latitudi¬
+nem efficit Ex binis nominibus primam.
+Eſto recta ex binis nominibus AG B, cuius maius nomen
+ſit AO, minus vero 0B. Exponatur autem certa DE, cui (per
+5 primi) applicetur aquum quadrato cx AB, ſitq. DEzI la¬
+titndinem efficiens DI: Dico DI eſſe ex binis nominibus pri¬
+mam. Conſtituatur rurſus ad rectam DE æquum quadrato
+AG,ſit ( DETK. AEquu vero quadrato GB quod ſit KTLM,
+per eandem 4; primi. Reliquum igitur M2 ei quod bis ſub
+AOGB equum erit, per quartam ſecundi. Cum totumex AB
+quetur tot: D &, & minus ipſo DL erit ME, cum quadrata ex
+AO. GB inecqualibus ſini maiora rectangnlo bis ſub ipſis com¬
+prehenſo, per coroll. ſeptime ſecundi. Cumautema oGB no¬
+mina ſint certe potentia commenſurabiles, earum quadrata
+crunt cerla, & commen ſa rab. l'a. Quare DT KL rectangula
+(eis æqualia) cerla erũt, & inuicem cõmenſurabilia, & igitur
+(per primam ſexi) recte DK KS longitudine commenſurabiles. Cnm autem certum ſit totum DL,
+x certis DT KL comipoſitum, & ad certam DE comparatum latitudinem D M certam longitudine
+pſi DE certe commẽſurabilem(per 2o huius) efficiet. Quia vero ſub aOOn medium eſt, per a 1hu
+ius, id quod bis ſub ipſis medium erit, per coroll. 2 3 huius, & proinde M z (ipſis equum)medium erit,,
+& ad certam Dr comparatum, latitudinem M1 certam porent ia tantumipſi Dr commenſurabilem
+efſiciet, per a 2 huins. Quia vero binarium DE D M commenſurabilium, aliera Dr alicui x1 longitu¬
+dine incommenſurabilis eſt, vt modo patuit. Et reliqua igitur D v eidem M1 incommenſurabilis erit
+longitudine, per ſecundum coroll. decime huius. Sed cum certa ſint DM M1, potent ia tantum com¬
+menſurabiles erunt. Tota itaque Di ex binis nominibus erit, per 3G huius. Secetur igitur u1 bifa¬
+riam, ducta x c parallela, ipſis DE 12, duplum erit M2 ipſius Mc, per primam ſexti.Ipſi vero uz
+quumest duplum eius quod ſub 20 GE.AEquum igitur erit uc ei quod ſub a0 GB. Sed quod
+ſub AOOn medium proportionale est, inter que ex A 6& On quadrala, per coroll. a 5 huius. Igitur
+Mc medium proportionale erit inter DT xL ipſis quadratis equalia. Quare & v x media inter DK
+& KS proportionalis erit, per primam ſexti. Qnod itaque ſub extremis DK KM, &quum est ei quod
+à media Nx,per 17 ſexti. Sunt igitur bine recte Du M1 inequales. Quarte autem parti eius quod
+à minore MI equum (ſcilicet ei quod ex MN) ad maiorem D M comparatum, quod ſcilicet ſub DK
+KM, def ficiens ſpecie quadrata, per coroll. 2S ſexti, & ipſam Mx maiorem per comimenſurabilia lon¬
+gitudine DK XM distribuit. Maior igitur D M plus poiest minore M1, eo quod à ſibi longitudine com
+menſurabili, per 17 huius, fuit autem maius nomen D M propoſita certe DE longitudine commenſu¬
+EDITION
+ta, ipſam A E ſecabit per incommenſurabiles longitudine A I I E, per ſecũdam partem 18 huius, quare incommenſurabilia erunt (per primam ſexti) A T I K, æqualia quidem quadratis M O R X: & idcirco ipſa M O R X quadrata incommenſurabilia erunt. Rectæ itaque M N N X (eorum latera) potentia incommenſurabiles erunt, efficientes quidem conflatum ex earum quadratis M O R X medium, quod autem bis ſub ipſis rectangulum O X & M R medium, & incommenſurabile inſuper ipſi compoſito ex quadratis, vt oſtenſum eſt. Tota ideo M X recta bina media potens dicitur, per 41 huius, quæ cùm poſſit quadratum S P æquum rectangulo A G ea M X poterit idem rectangulum, A B G D ſub certa A B & ea quæ ex binis nominibus ſexta A D, comprehenſum. Si igitur areola comprehẽdatur ſub certa, & ex binis nominibus ſexta, &c.
+MONITVM.
+Reaſſumit hìc Theon lemma non ſuo loco, ſcilicet quadrata inæqualium ſectionum alicuius rectæ maiora eſſe rectangulo bis ſub eis comprehenſo. Nam eodem vſus eſt demonſtrans 39 huius, quo loco ſatis ſupérque monuimus huius demonſtrationem lemmatis, fruſtra igitur illud idem repeteremus, quod corollario ſeptimo ſecundi diximus.
+Propoſitio ſexageſima.
+Quod ex ea quę Ex binis nominibus ad Certam comparatum, latitudinem efficit Ex binis nominibus primam.
+Eſto recta ex binis nominibus A G B, cuius maius nomen ſit A G, minus verò G B. Exponatur autem certa D E, cui (per 45 primi) applicetur æquum quadrato ex A B, ſitq́; D E Z I latitudinem efficiens D I: Dico D I eſſe ex binis nominibus primam. Conſtituatur rurſus ad rectam D E æquum quadrato A G, ſitq́; D E T K. AEquũ verò quadrato G B quod ſit K T L M, per eandem 45 primi. Reliquum igitur M Z ei quod bis ſub A G G B æquum erit, per quartam ſecundi. Cùm totum ex A B æquetur toti D Z, & minus ipſo D L erit M Z, cùm quadrata ex A G G B inæqualibus ſint maiora rectangulo bis ſub ipſis comprehenſo, per coroll. ſeptimæ ſecundi. Cùm autem A G G B nomina ſint certæ potentia commenſurabiles, earum quadrata erunt certa, & commenſurabilia. Quare D T K L rectangula (eis æqualia) certa erũt, & inuicem cõmenſurabilia, & igitur (per primam ſexti) rectæ D K K M longitudine commenſurabiles. Cùm autem certum ſit totum D L, ex certis D T K L compoſitum, & ad certam D E comparatum latitudinem D M certam longitudine ipſi D E certæ commẽſurabilem (per 20 huius) efficiet. Quia verò ſub A G G B medium eſt, per 21 huius, id quod bis ſub ipſis medium erit, per coroll. 23 huius, & proinde M Z (ipſis æquum) medium erit, & ad certam D E comparatum, latitudinem M I certam potentia tantùm ipſi D E commenſurabilem efficiet, per 22 huius. Quia verò binarium D E D M commenſurabilium, altera D E alicui M I longitudine incommenſurabilis eſt, vt modò patuit. Et reliqua igitur D M eidem M I incommenſurabilis erit longitudine, per ſecundum coroll. decimæ huius. Sed cùm certæ ſint D M M I, potentia tantùm commenſurabiles erunt. Tota itaque D I ex binis nominibus erit, per 36 huius. Secetur igitur M I bifariam, ducta N C parallela, ipſis D E I Z, duplum erit M Z ipſius M C, per primam ſexti. Ipſi verò M Z æquum eſt duplum eius quod ſub A G G B. AEquum igitur erit M C ei quod ſub A G G B. Sed quod ſub A G G B medium proportionale eſt, inter quæ ex A G & G B quadrata, per coroll. 25 huius. Igitur M C medium proportionale erit inter D T K L ipſis quadratis æqualia. Quare & M N media inter D K & K M proportionalis erit, per primam ſexti. Quod itaque ſub extremis D K K M, æquum eſt ei quod à media M N, per 17 ſexti. Sunt igitur binæ rectæ D M M I inæquales. Quartæ autem parti eius quod à minore M I æquum (ſcilicet ei quod ex M N) ad maiorem D M comparatum, quod ſcilicet ſub D K K M, defficiens ſpecie quadrata, per coroll. 28 ſexti, & ipſam M N maiorem per commenſurabilia longitudine D K K M diſtribuit. Maior igitur D M plus poteſt minore M I, eò quòd à ſibi longitudine commenſurabili, per 17 huius, fuit autem maius nomen D M propoſitæ certæ D E longitudine commenſu-

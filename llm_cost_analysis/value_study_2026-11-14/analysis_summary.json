@@ -1,0 +1,19 @@
+{
+  "pairs": 78,
+  "valid_pairs": 72,
+  "primary_pairs": 48,
+  "scored_probes": 190,
+  "archived_pairs": 48,
+  "correlation_confidence_deficit_vs_change": 0.10529743812418584,
+  "cluster_bootstrap_95_interval": [
+    -0.21046540749638232,
+    0.4270398190049738
+  ],
+  "large_change_primary": 29,
+  "text_page_sensitivity": {
+    "primary_pages": 47,
+    "large_change_pages": 28,
+    "selected_below_095": 1
+  },
+  "note": "All numeric change metrics are disagreement, not OCR error rates, net improvement, or a causal LLM effect."
+}

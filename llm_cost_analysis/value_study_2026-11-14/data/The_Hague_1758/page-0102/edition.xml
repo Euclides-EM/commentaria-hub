@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="102"></pb>
+      <div type="transcription" n="102">
+        <ab xml:id="transcription_anon_blk_page_102_1" type="page-number">
+          <l xml:id="line_page_102_1_1">90</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_2" type="running-title">
+          <l xml:id="line_page_102_2_1">ELEMENS D&#39;EUCLIDE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_3" type="diagram">
+          <l xml:id="line_page_102_3_1">obtuse triangle C A B with dotted perpendicular from B to point D on the dotted prolongation of C A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_102_4_1">PROPOSITION XII. THEOREME XI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_5" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_102_5_1">PROPOSITION XII. THEOREME XI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_6" type="header2">
+          <l xml:id="line_page_102_6_1">PROPOSITION XII. THEOREME XI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_7" type="paragraph">
+          <l xml:id="line_page_102_7_1">
+            <hi rend="dropcap lines=2 style=plain">E</hi>N tout triangle amblygone (CBA) le quarré du côté (BC): qui eſt oppoſé à l&#39;angle obtus (A) eſt plus grand que les quarrés des deux autres côtés (AB, CA), du double rectangle compris d&#39;un des côtés (CA) alentour de l&#39;angle obtus, ſur le prolongement duquel tombe la perpendiculaire abaiſſée de l&#39;angle oppoſé (B), &amp; de la partie (AD) compriſe entre cette perpendiculaire &amp; le ſommet de l&#39;angle obtus (A).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_8" type="header3">
+          <l xml:id="line_page_102_8_1">HYPOTHESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_9" type="paragraph">
+          <l xml:id="line_page_102_9_1">
+            <hi rend="italic">I. CBA eſt un △ amblygone,</hi>
+          </l>
+          <l xml:id="line_page_102_9_2">
+            <hi rend="italic">II. Et BD la ⊥ abaiſſée du ſommet de l&#39;angle B, ſur le prolongement du côté oppoſé CA.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_10" type="header3">
+          <l xml:id="line_page_102_10_1">THESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_11" type="paragraph">
+          <l xml:id="line_page_102_11_1">
+            <hi rend="italic">Le □ de BC eſt = au □ de AB + au □ de AC + au double Rgle CAD.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_12" type="header3">
+          <l xml:id="line_page_102_12_1">Demonstration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_13" type="paragraph">
+          <l xml:id="line_page_102_13_1">PUiſque la droite CD eſt coupée en deux parties quelconques CA, AD (
+            <hi rend="italic">Hyp.</hi> 2).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_14" type="paragraph">
+          <l xml:id="line_page_102_14_1">1. Le □ de CD eſt = au double Rgle CA.AD &amp; aux □ de CA &amp; de AD pris enſemble.</l>
+          <l xml:id="line_page_102_14_2">Si on ajoute donc de part &amp; d&#39;autre le □ de BD.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_15" type="paragraph">
+          <l xml:id="line_page_102_15_1">2. Le □ de CD + le □ de BD ſera = au double Rgle CA.AD + au □ de CA + au □ de AD + au □ de BD.</l>
+          <l xml:id="line_page_102_15_2">Mais le □ de CD avec le □ de BD eſt = au □ de BC, &amp; le □ de AD avec le □ de BD eſt = au □ de AB (
+            <hi rend="italic">Prop.</hi> 47. 
+            <hi rend="italic">L.</hi> 1).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_16" type="paragraph">
+          <l xml:id="line_page_102_16_1">3. Par conſéquent, le □ de BC eſt = au double Rgle de CAD + au □ de CA + au □ de AB.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_17" type="margin">
+          <l xml:id="line_page_102_17_1">Prop. 4. L. 2.</l>
+          <l xml:id="line_page_102_17_2">Ax. 2. L. 1.</l>
+          <l xml:id="line_page_102_17_3">Ax. 1. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_18" type="paragraph">
+          <l xml:id="line_page_102_18_1">C. Q. F. D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_19" type="ornament">
+          <l xml:id="line_page_102_19_1">engraved tailpiece in the form of a bracket or console with scrolled foliate ends and a pendant finial</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

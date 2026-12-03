@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EUCLIDIS&#xA;ELEMENTORUM  &#xA;&#xA;LIBRI PRIORES SEX,  &#xA;ITEM  &#xA;UNDECIMUS ET DUODECIMUS,  &#xA;&#xA;EX VERSIONE LATINA  &#xA;FEDERICI COMMANDINI;  &#xA;&#xA;Sublatis iis quibus olim Libri hi a THEONE, aliisve, Vitiati sunt,  &#xA;Et quibusdam EUCLIDIS Demonstrationibus Restitutis,  &#xA;&#xA;A ROBERTO SIMSON, M.D.  &#xA;In Academia Glasguensi Matheseos Professore.</title>
+            <title type="short">Euclidis Elementorum libri priores sex item undecimus et duodecimus ex versione latina Federici Commandini</title>
+            <title type="translated" xml:lang="en">EUCLID’S&#xA;ELEMENTS&#xA;&#xA;THE FIRST SIX BOOKS,&#xA;TOGETHER WITH&#xA;THE ELEVENTH AND TWELFTH,&#xA;&#xA;From the Latin version of&#xA;FEDERICO COMMANDINO;&#xA;&#xA;With those corruptions removed with which these Books were once vitiated by THEON and others,&#xA;And with some of Euclid’s demonstrations restored,&#xA;&#xA;By ROBERT SIMSON, M.D.&#xA;Professor of Mathematics in the University of Glasgow.</title>
+            <editor>Robert Simson</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Glasgow</pubPlace>
+            <date when="1756">1756</date>
+            <publisher>Robert Foulis; Andrew Foulis</publisher>
+            <p>Imprint: GLASGUAE,  &#xA;IN AEDIBUS ACADEMICIS  &#xA;EXCUDEBANT ROBERTUS ET ANDREAS FOULIS  &#xA;ACADEMIAE TYPOGRAPHI  &#xA;M.DCC.LVI.</p>
+            <p xml:lang="en">Imprint translation: GLASGOW,  &#xA;At the Academic Press,  &#xA;Printed by Robert and Andrew Foulis,  &#xA;Printers to the University.  &#xA;1756.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/554627701/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Glasgow_1756</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Public domain facsimile is missing these pages: Printed pages 166–167 of Book V are missing from the scan, should be between pages 180 and 181 of the facsimile.</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Glasgow_1756_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</note>
+            <note type="shelfmark[1].copyright">Public Domain by Google Digitalised https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/554627701/5/-/</note>
+            <note type="shelfmark[2].titlePageImg">glasgow_1756_tp_7nfb3d.jpg</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="418"></pb>
+      <div type="transcription" n="418">
+        <ab xml:id="transcription_anon_blk_page_418_1" type="running-title">
+          <l xml:id="line_page_418_1_1">NOTAE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_2" type="page-number">
+          <l xml:id="line_page_418_2_1">405</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_3" type="paragraph">
+          <l xml:id="line_page_418_3_1">feſſor apparet, ipſo me monente, Eudoxum auctorem fuiſſe praecipuarum Propoſitionum quae in hoc Libro continentur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_4" type="header4">
+          <l xml:id="line_page_418_4_1">PROP. II. LIB. XII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_5" type="paragraph">
+          <l xml:id="line_page_418_5_1">Ad initium hujus habentur haec &#34; ſi enim non ita ſit, erit ut quadra&#34; tum ex BD ad quadratum ex FH, ita circulus ABCD vel ad ſpatium ali&#34; quod minus circulo EFGH, vel ad majus.&#34; et ſimilia rurſus occurrunt prope finem hujus Propoſitionis, ut et in Propp. 5. 11. 12. 18. hujus Libri. de quibus obſervandum eſt, demonſtrationi Theorematis ſufficere, in hiſce et ſimilibus caſibus, ut res quaedam poſſit exiſtere, dummodo hoc perſpicuum fuerit, quamvis non poſſit eadem Geometrice inveniri ſeu exhiberi. ita hic aſſumitur quartam exiſtere poſſe proportionalem tribus magnitudinibus, viz. duobus quadratis ex BD, FH et circulo ABCD, quoniam ſcilicet perſpicuum eſt eſſe quadratum aliquod aequale circulo ABCD, quamvis illud Geometrice inveniri non poteſt; tribus autem figuris rectilineis quadratis ſcilicet ex BD, FH, et quadrato quod circulo ABCD aequale eſt, exiſtit quartum proportionale quadratum; nam tribus rectis lineis quae ipſorum ſunt latera exiſtit quarta proportionalis rectaᵃ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_6" type="margin">
+          <l xml:id="line_page_418_6_1">a. 12. 6.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_7" type="paragraph">
+          <l xml:id="line_page_418_7_1">et ſpatium quarto huic quadrato aequale illud eſt quod in hac Propoſitione deſignatur litera S. ſimile autem intelligendum eſt in reliquis Propoſitionibus citatis; et veriſimile eſt haec oſtenſa fuiſſe ab Euclide, et a quodam Editore ex textu deleta. Lemma enim quod huic Propoſitioni ab imperito quodam ſubjungitur huic rei explicandae minime inſervit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_8" type="header4">
+          <l xml:id="line_page_418_8_1">PROP. III. LIB. XII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_9" type="paragraph">
+          <l xml:id="line_page_418_9_1">In textu Graeco et verſionibus ſequentia habentur, viz. &#34; Et cum &#34; duae rectae lineae ſeſe tangentes BA, AC&#34; &amp;c. hic anguli BAC, KHL ope Prop. 10. Lib. 11. aequales oſtenduntur, quod prius fac</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_418_10" type="catchword">
+          <l xml:id="line_page_418_10_1">tum</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

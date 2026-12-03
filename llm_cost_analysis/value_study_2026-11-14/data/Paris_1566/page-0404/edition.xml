@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA GEOMETRICA, LIBRIS XV. AD GERMANAM&#xA;GEOMETRIAE INTELligentiam è diuersis lapsibus temporis iniuria contractis restituta, adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. His accessit decimus sextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus, tum etiam cœptum opusculum de Com-positis regularibus solidis planè peragendum. AVTHORE Francisco Flussate Candalla. AD Carolum IX. Christianissimum Galliarum Regem.</title>
+            <title type="short">Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV</title>
+            <title type="translated" xml:lang="en">THE ELEMENTS OF GEOMETRY BY THE MOST FAMOUS MATHEMATICIAN EUCLID OF MEGARA, IN FIFTEEN BOOKS. RESTORED TO THE TRUE UNDERSTANDING OF GEOMETRY FROM VARIOUS ERRORS CONTRACTED THROUGH THE INJURY OF TIME, WITH ADDITIONS BEYOND THE EXPECTATION OF THE ELDERS, WHICH HAVE HITHERTO BEEN LACKING, OF THE COMPARISONS AND INSCRIPTIONS OF REGULAR SOLIDS. TO THIS IS ADDED A SIXTEENTH BOOK, ON THE COMPARISONS OF REGULAR SOLIDS INSCRIBED WITHIN EACH OTHER, AND ALSO A BEGUN WORK ON THE COMPLETION OF REGULAR COMPOSITE SOLIDS. BY THE AUTHOR Francis Flussate Candalla. TO Charles IX, THE MOST CHRISTIAN KING OF THE FRANKS.</title>
+            <editor>François de Foix-Candale</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Johann Royer</publisher>
+            <p>Imprint: PARISIIS, Apud Iohannem Royerium typographum Regium. Ex iussu &amp; priuilegio Regis. 1566.</p>
+            <p xml:lang="en">Imprint translation: PARIS, At John Royer, Royal Printer. By order &amp; privilege of the King. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb11199175</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">scans show two different editions, although seems like same text</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1566_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb11199175</note>
+            <note type="shelfmark[1].titlePageImg">Paris_1566_tp_alt.png</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].scan">https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="404"></pb>
+      <div type="transcription" n="404">
+        <ab xml:id="transcription_anon_blk_page_404_1" type="running-title">
+          <l xml:id="line_page_404_1_1">LIBER DECIMVSQVINTVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_2" type="page-number">
+          <l xml:id="line_page_404_2_1">188</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_3" type="paragraph">
+          <l xml:id="line_page_404_3_1">decimitertij, ſed rectas A T T G poteſt A G, cùm rectus ſit angulus A T G. Recta igitur A G triplum poteſt quadrati A D, quia verò recta eſt M G L ad planum A T G, parallelum cubi baſibus, per corollarium decimæquartæ vndecimi, rectus erit angulus A G L: æqualis autem eſt L G ipſi A D, nam ſunt æqualium maiora ſegmenta. Recta igitur A G (triplum potens ipſius A D) triplum poterit rectæ L G. Addito itaque eidem quadrato L G, recta A L binas A G G L (per quadrageſimamſeptimam primi) potẽs, quadruplum poterit rectæ A D vel L G. Recta igitur A L rectæ A D (per vigeſimam ſexti) dupla erit, &amp; igitur ipſi A F æqualis vel ipſi L M. Haud ſecus æquales oſtendentur quælibet aliæ, proximas ſectarum ſectiones coniungentes, vt A M A P P F P M M Q, &amp; reliquæ. Triangula igitur A L M A P F A M P P M Q, &amp; cætera huiuſmodi æqualia, æquiangula, &amp; æquilatera erunt, per quartam &amp; octauam primi. Cùm autem circa ſingulas cubi rectas ſectas, bina conueniant triangula, ſcilicet A L M B L M fient duodecim triangula: quia verò ſub ſingulis cubi angulis octo, reliqua octo ſubtenduntur triangula, vt A M P producẽt ex duodecim &amp; octo triangulis, viginti triangula, æqualia, &amp; æquilatera ſolidum icoſahedrum componentia, per vigeſimamquartã diffinitionem vndecimi, quod cubo A B C inſcriptum erit, per vigeſimam ſextam diffinitionem eiuſdem, huius demonſtrandæ inuentio à præcedẽtis dependet origine. In dato igitur cubo icoſahedrum deſcripſimus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_4" type="figure">
+          <l xml:id="line_page_404_4_1">cube with inscribed icosahedron, vertices labelled L, T, G, R, S, B, A, I, M, D, E, F, O, N, P, K, Q, H, C</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_5" type="header4">
+          <l xml:id="line_page_404_5_1">Corollarium primum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_6" type="paragraph">
+          <l xml:id="line_page_404_6_1">Dimetiens Sphæræ Icoſahedrum ambientis, bina poteſt, &amp; Icoſadri &amp; ipſum continentis cubi latera. Nam ducta A B, rectos efficiet ad A F angulos, cùm ſit cubi lateribus parallela: quæ igitur binos F &amp; B oppoſitos icoſahedri coniunget angulos, ipſas A B (latus cubi) &amp; A F (latus Icoſahedri, per 47 primi) poteſt: quæ dimetienti ſphæræ icoſahedrum ambientis æqualis eſt per demõſtrationem decimæ ſextæ decimitertij.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_7" type="header4">
+          <l xml:id="line_page_404_7_1">Corollarium ſecundum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_8" type="paragraph">
+          <l xml:id="line_page_404_8_1">Sex oppoſitorum Icoſahedri laterũ bifarias ſectiones, cõiungunt tres rectæ æquales in centro Sphæræ Icoſahedrum continentis, ſeſe bifariam ſecantes &amp; ad rectos. Sunt etenim tres ipſæ centra baſium cubi G H D E I K iungentes, quæ ſeſe hac lege ſecant, per corollarium tertiæ huius, &amp; ideo lateribus cubi ſunt æquales. Ab eo autem cubi centro ductæ rectæ ad angulos icoſahedri, ſingulæ dimidium cubi latus &amp; dimidium icoſahedri (angulum rectum comprehendentes) ſubtendunt, quare æquales ſunt. Et proinde centrum præfatum ſphæræ centrum eſſe demonſtrant icoſahedrum ambientis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_9" type="header4">
+          <l xml:id="line_page_404_9_1">Corollarium tertium.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_10" type="paragraph">
+          <l xml:id="line_page_404_10_1">Cubi latus extrema &amp; media ratione ſectum, efficit maius ſegmentum latus icoſahedri ſibi inſcripti. Nam dimidium cubi latus, dimidium icoſahedri lateris maius ſegmentum efficit. Totum igitur cubi, totum icoſahedri maius ſegmentum efficiet, per decimamquintam quinti, cùm ſint ſimiles ſectiones, per ſecundam decimiquarti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_11" type="header4">
+          <l xml:id="line_page_404_11_1">Corollarium quartum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_12" type="paragraph">
+          <l xml:id="line_page_404_12_1">Icoſahedri latera &amp; baſes quæ ex oppoſito, parallela adinuicem erunt. Cùm oppoſita icoſahedri latera quæuis, in cubi rectis parallelis eſſe poſſint, nempe oppoſitis in cubo, quæ verò ex parallelis</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_404_13" type="signature">
+          <l xml:id="line_page_404_13_1">AA ij</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

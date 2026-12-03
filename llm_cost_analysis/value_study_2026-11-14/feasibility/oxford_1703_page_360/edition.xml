@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ&#xA;ΤΑ ΣΩΖΟΜΕΝΑ.&#xA;&#xA;EUCLIDIS&#xA;QUAE SUPERSUNT&#xA;OMNIA.&#xA;&#xA;Ex Recensione DAVIDIS GREGORII M. D.&#xA;Astronomiae Professoris Saviliani, &amp; R. S. S.</title>
+            <title type="short">Eukleidou Ta Swzomena, Euclidis quae supersunt omnia</title>
+            <title type="translated" xml:lang="en">OF EUCLID&#xA;THE SURVIVING WORKS.&#xA;&#xA;OF EUCLID&#xA;ALL THAT SURVIVES.&#xA;&#xA;From the edition of DAVID GREGORY, M.D.&#xA;Savilian Professor of Astronomy, &amp; Fellow of the Royal Society.</title>
+            <editor>David Gregory</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Oxford</pubPlace>
+            <date when="1703">1703</date>
+            <p>Imprint: OXONIAE,&#xA;E THEATRO SHELDONIANO, An. Dom. MDCCIII.</p>
+            <p xml:lang="en">Imprint translation: OXFORD,&#xA;From the Sheldonian Theatre, A.D. 1703.</p>
+            <p>Frontispiece: Aristippus Philosophus Socraticus, naufragio cum ejectus ad Rhodiensium&#xA;litus animadvertisset Geometrica schemata descripta, exclamavisse ad&#xA;comites ita dicitur. Bene speremus, Hominum enim vestigia video.&#xA;Vitruvius Architect. lib. 6. Praef.&#xA;&#xA;Joh. Meyssens figuravit, Paul. Pontius sculpsit.</p>
+            <p xml:lang="en">Frontispiece translation: Aristippus, the Socratic philosopher, when shipwrecked and cast ashore on the coast of the Rhodians,&#xA;is said to have noticed geometrical diagrams drawn there, and exclaimed to his companions:&#xA;“Let us take heart, for I see the traces of men.”&#xA;— Vitruvius, *Architecture*, Book 6, Preface&#xA;&#xA;Drawn by Johannes Meyssens, engraved by Paulus Pontius.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10209645</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Oxford_1703</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Printed at &#34;Theatro Sheldoniano&#34;. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin, greek</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="additionalContent">Optica | Catoptrica | Introductio harmonica | Sectio canonis | Phaenomena | Data | De Divisionibus | De levi et ponderoso</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Oxford_1703_tp.png</note>
+            <note type="shelfmark[0].frontispieceImg">Oxford_1703_frontispiece.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10209645</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="360"></pb>
+      <div type="transcription" n="360">
+        <ab xml:id="transcription_anon_blk_page_360_1" type="running-title">
+          <l xml:id="line_page_360_1_1">LIBER UNDECIMUS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_2" type="page-number">
+          <l xml:id="line_page_360_2_1">335</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_3" type="paragraph">
+          <l xml:id="line_page_360_3_1">per ΔE, ΔB eſt ad rectos angulos. planum autem per ΔE, ΔB eſt ſubjectum planum: ergo ΓΔ ſubjecto plano ad rectos angulos erit. quod erat demonſtrandum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_4" type="header2">
+          <l xml:id="line_page_360_4_1">PROP. IX. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_5" type="subhead">
+          <l xml:id="line_page_360_5_1">Quæ eidem rectæ lineæ ſunt parallelæ, ſed non in eodem cum illa plano, etiam inter ſe parallelæ ſunt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_6" type="paragraph">
+          <l xml:id="line_page_360_6_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>IT enim utraque ipſarum AB, ΓΔ parallela rectæ EZ, non jacentes vero in eodem cum ipſa plano: dico AB ipſi ΓΔ parallelam eſſe.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_7" type="paragraph">
+          <l xml:id="line_page_360_7_1">Sumatur in EZ quodvis punctum H, à quo ipſi EZ in plano quidem per EZ, AB tranſeunte ad rectos angulos ducatur HΘ; in plano autem tranſeunte per ZE, ΓΔ rurſus ducatur ipſi EZ ad rectos angulos HK.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_8" type="diagram">
+          <l xml:id="line_page_360_8_1">three parallel lines BA, ZHE and ΔKΓ, joined through Θ, H and K</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_9" type="paragraph">
+          <l xml:id="line_page_360_9_1">quoniam ergo EZ ad utramque ipſarum HΘ, HK, eſt perpendicularis, erit EZ [per 4.11.] etiam ad rectos angulos plano per HΘ, HK tranſeunte. atque EZ ipſi AB parallela eſt: ergo [per 8.11.] &amp; AB plano per Θ, H, K ad rectos angulos eſt. eadem ratione &amp; ΓΔ plano per Θ, H, K eſt ad rectos angulos: utraque igitur ipſarum AB, ΓΔ plano per Θ, H, K ad rectos angulos erit. ſi autem duæ rectæ lineæ eidem plano ad rectos angulos fuerint [per 6.11.] parallelæ erunt inter ſeſe: ergo AB ipſi ΓΔ parallela eſt. quod erat demonſtrandum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_10" type="header2">
+          <l xml:id="line_page_360_10_1">PROP. X. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_11" type="subhead">
+          <l xml:id="line_page_360_11_1">Si duæ rectæ lineæ ſeſe tangentes duabus rectis lineis ſeſe tangentibus ſint parallelæ, non autem in eodem plano; illæ æquales angulos continebunt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_12" type="paragraph">
+          <l xml:id="line_page_360_12_1">
+            <hi rend="dropcap lines=2 style=plain">D</hi>UÆ enim rectæ lineæ ſeſe tangentes AB, BΓ duabus rectis lineis ΔE, EZ ſeſe tangentibus ſint parallelæ, non autem in eodem plano: dico angulum ABΓ angulo ΔEZ æqualem eſſe.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_13" type="paragraph">
+          <l xml:id="line_page_360_13_1">Aſſumantur enim BA, BΓ, EΔ, EZ inter ſe æquales; &amp; jungantur AΔ, ΓZ, BE, AΓ, ΔZ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_14" type="diagram">
+          <l xml:id="line_page_360_14_1">two joined angular figures labelled A, B, Γ, Δ, E and Z</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_15" type="paragraph">
+          <l xml:id="line_page_360_15_1">quoniam igitur BA ipſi EΔ æqualis eſt &amp; parallela, erit [per 35.I.] &amp; AΔ æqualis &amp; parallela ipſi BE. eadem ratione &amp; ΓZ ipſi BE æqualis &amp; parallela erit: utraque igitur ipſarum AΔ, ΓZ ipſi BE æqualis eſt &amp; parallela. quæ autem eidem rectæ lineæ ſunt parallelæ, [per 9.11.] &amp; inter ſe parallelæ erunt: ergo AΔ parallela eſt ipſi ΓZ &amp; æqualis. &amp; ipſas conjungunt rectæ AΓ, ΔZ; quare</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_16" type="paragraph">
+          <l xml:id="line_page_360_16_1">Διὰ τῶν ΔΕ, ΔΒ ἐπιπέδῳ πρὸς ὀρθάς ἐστι· τὸ δὲ διὰ τῶν ΔΕ, ΔΒ ἐπίπεδον τὸ ὑποκείμενόν ἐστιν· ἡ ΓΔ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_17" type="header2">
+          <l xml:id="line_page_360_17_1">ΠΡΟΤΑΣΙΣ θʹ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_18" type="subhead">
+          <l xml:id="line_page_360_18_1">Αἱ τῇ αὐτῇ εὐθείᾳ παράλληλοι, καὶ μὴ οὖσαι αὐτῇ ἐν τῷ αὐτῷ ἐπιπέδῳ, καὶ ἀλλήλαις εἰσὶ παράλληλοι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_19" type="paragraph">
+          <l xml:id="line_page_360_19_1">
+            <hi rend="dropcap lines=2 style=plain">Ἔ</hi>στω δὴ ἑκατέρα τῶν ΑΒ, ΓΔ παράλληλος τῇ ΕΖ, μὴ οὔσῃ αὐτῇ ἐν τῷ αὐτῷ ἐπιπέδῳ· λέγω ὅτι παράλληλός ἐστιν ἡ ΑΒ τῇ ΓΔ.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_20" type="paragraph">
+          <l xml:id="line_page_360_20_1">Εἰλήφθω δὴ ἐπὶ τῆς ΕΖ τυχὸν σημεῖον τὸ Η, καὶ ἀπ᾽ αὐτοῦ τῇ ΕΖ ἐν μὲν τῷ διὰ τῶν ΕΖ, ΑΒ ἐπιπέδῳ πρὸς ὀρθὰς ἤχθω ἡ ΗΘ, ἐν δὲ τῷ διὰ τῶν ΖΕ, ΓΔ τῇ ΕΖ πάλιν πρὸς ὀρθὰς ἤχθω ἡ ΗΚ. ἐπεὶ ἡ ΕΖ πρὸς ἑκατέραν τῶν ΗΘ, ΗΚ ὀρθή ἐστιν, ἡ ΕΖ ἄρα καὶ τῷ διὰ τῶν ΗΘ, ΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστι. καὶ ἔστιν ἡ ΕΖ τῇ ΑΒ παράλληλος· ἡ ΑΒ ἄρα τῷ διὰ τῶν Θ, Η, Κ ἐπιπέδῳ πρὸς ὀρθάς ἐστι. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΓΔ τῷ διὰ τῶν Θ, Η, Κ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν· ἑκατέρα ἄρα τῶν ΑΒ, ΓΔ τῷ διὰ τῶν Θ, Η, Κ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. ἐὰν δὲ δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσι, παράλληλοί εἰσιν αἱ εὐθεῖαι· παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΓΔ. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_21" type="header2">
+          <l xml:id="line_page_360_21_1">ΠΡΟΤΑΣΙΣ ιʹ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_22" type="subhead">
+          <l xml:id="line_page_360_22_1">Ἐὰν δύο εὐθεῖαι ἀπτόμεναι ἀλλήλων ὦσι δύο εὐθείαις ἀπτομέναις ἀλλήλων, μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ· ἴσας γωνίας περιέξουσι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_23" type="paragraph">
+          <l xml:id="line_page_360_23_1">
+            <hi rend="dropcap lines=2 style=plain">Δ</hi>ύο δὴ εὐθεῖαι ἀπτόμεναι ἀλλήλων αἱ ΑΒ, ΒΓ δύο εὐθείαις ταῖς ΔΕ, ΕΖ ἀπτομέναις ἀλλήλων ἔστωσαν, μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ· λέγω ὅτι ἴση ἐστὶν ἡ ὑπὸ ΑΒΓ γωνία τῇ ὑπὸ ΔΕΖ.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_24" type="paragraph">
+          <l xml:id="line_page_360_24_1">Ἀπειλήφθωσαν δὴ αἱ ΒΑ, ΒΓ, ΕΔ, ΕΖ ἴσαι ἀλλήλαις, καὶ ἐπεζεύχθωσαν αἱ ΑΔ, ΓΖ, ΒΕ, ΑΓ, ΔΖ. καὶ ἐπεὶ ἡ ΒΑ τῇ ΕΔ ἴση ἐστὶ καὶ παράλληλος, * καὶ ἡ ΑΔ ἄρα τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΓΖ τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος· ἑκατέρα ἄρα τῶν ΑΔ, ΓΖ τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος. αἱ δὴ τῇ αὐτῇ εὐθείᾳ παράλληλοι καὶ ἀλλήλαις εἰσὶ παράλληλοι· παράλληλος ἄρα ἐστὶν ἡ ΑΔ τῇ ΓΖ καὶ ἴση. καὶ ἐπιζευγνύωσαν αὐτὰς αἱ ΑΓ, ΔΖ· καὶ ἡ ΑΓ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_25" type="footnote">
+          <l xml:id="line_page_360_25_1">* Illa καὶ ἡ ΑΔ ἄρα τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος ſupplevimus ex Codd. MSS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_26" type="signature">
+          <l xml:id="line_page_360_26_1">X x 2</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_360_27" type="catchword">
+          <l xml:id="line_page_360_27_1">ΑΓ</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

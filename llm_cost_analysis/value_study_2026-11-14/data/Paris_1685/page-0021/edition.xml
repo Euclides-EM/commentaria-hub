@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LES&#xA;ELEMENS&#xA;DE&#xA;GEOMETRIE&#xA;OU&#xA;DE LA MESURE&#xA;DU CORPS.&#xA;Qui comprennent tout ce qu’Euclide, en a enseigné: Les plus belles propositions d’Archimede &amp; l’Analyse.&#xA;Par le R. P. BERNARD LAMY,&#xA;Prêtre de l’Oratoire.</title>
+            <title type="short">Les elemens de geometrie</title>
+            <title type="translated" xml:lang="en">THE&#xA;ELEMENTS&#xA;OF&#xA;GEOMETRY&#xA;OR&#xA;OF THE MEASUREMENT&#xA;OF THE BODY.&#xA;Which include all that Euclid has taught: The most beautiful propositions of Archimedes &amp; the Analysis.&#xA;By R. P. BERNARD LAMY,&#xA;Priest of the Oratory.</title>
+            <editor>Bernard Lamy</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1685">1685</date>
+            <publisher>André Pralard</publisher>
+            <p>Imprint: A PARIS ;&#xA;Chez ANDRE PRALARD, ruë S. Jacques,&#xA;à l’Occasion.&#xA;M. DC. LXXXV.&#xA;AVEC PRIVILEGE DU ROY.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS;&#xA;At ANDRE PRALARD&#39;s, St. Jacques Street,&#xA;at the Occasion.&#xA;M. DC. LXXXV.&#xA;WITH THE KING&#39;S PRIVILEGE.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1685</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, axiomatics_16, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1685_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</note>
+            <note type="shelfmark[1].titlePageImg">paris_1685_tp_b24cd2.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="21"></pb>
+      <div type="transcription" n="21">
+        <ab xml:id="transcription_anon_blk_page_21_1" type="running-title">
+          <l xml:id="line_page_21_1_1">PREFACE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_21_2" type="paragraph">
+          <l xml:id="line_page_21_2_1">utile. Je n’abbrege pas ces Elemens en retranchant des propoſitions neceſſaires: il y a plus de choſes que dans Euclide; mais en me ſervant de démonſtrations courtes, &amp; prenant des voyes abbregées par où je mene tout d’un coup à la verité.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_21_3" type="paragraph">
+          <l xml:id="line_page_21_3_1">Outre cela, je me ſers de démonſtrations generales, de ſorte qu’en ayant conceu une, on en conçoit pluſieurs autres. Ce qui fait qu’on rencontre peu de difficulté, car pourvû qu’on prenne peine à comprendre la demonſtration de certains Theorêmes fondamentaux, qui ſont en petit nombre, on trouve que tout le reſte eſt preſque connu; ainſi je reduis les matieres ſous certains chefs, ce qui contribue à faire retenir ce que l’on a apris.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_21_4" type="paragraph">
+          <l xml:id="line_page_21_4_1">Comme mon principal deſſein eſt de contribuer à rendre l’eſprit de ceux qui étudient, exact &amp; penetrant, à quoy la methode des Geometres, qu’ils appellent Analyſe, eſt particulierement utile, je tâche de donner une idée de cette methode, appliquant à la Geometrie ce que j’en ay dit ailleurs par rapport à la Grandeur en general. Je fais voir comment l’on peut porter loin les premieres connoiſſances de la Geometrie, &amp; en même temps je propoſe des modeles de la methode qu’il faut ſuivre dans la reſolution d’une queſtion.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_21_5" type="paragraph">
+          <l xml:id="line_page_21_5_1">Je n’enviſage la juſteſſe de l’eſprit que</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

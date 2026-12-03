@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="204"></pb>
+      <div type="transcription" n="204">
+        <ab xml:id="transcription_anon_blk_page_204_1" type="running-title">
+          <l xml:id="line_page_204_1_1">Commentaria</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_2" type="paragraph">
+          <l xml:id="line_page_204_2_1">hoc theoremate contemplatur quæ primo &amp; per ſe illi inſunt. Sunt autem hæc. Latera oppoſita eſſe æqualia: angulos oppoſitos eſſe æquales: &amp; ipſa χωρία ipſaſque figuras, à diametro diuidi in duas partes æquales, ſunt itaque tria πλευρῶν ἰſότης: γωνιῶν ἰſότης: ἡ τῶν χωρίων, κατὰ τὰς διαμέτρους διχοτομία. Ergo æqualitas parallelogrammorum in lateribus, in angulis, in figuris ipſis nunc eſt inuenta. Cum uero quatuor ſint ſpecies, quadrilaterarum figurarum: quadratum, heteromices, rhombus, rhomboeides. operæpræcium eſt uidere, quomodo diameter illas ſecet. quod ſi igitur ſecundum ὀρθογώνια: id eſt angulos rectos contemplemur: non tantum inueniemus ipſas diametros parallelogrãma rectangula, ſecare in duas partes æquales: ſed &amp; ipſas diametros æquales eſſe ad angulos illos rectos. quæ uero eiuſmodi non ſunt: inæquales, ſicuti antea eſt dictum. Sin uero ſecundum æqualitatem laterum cõſideremus hanc διχοτομίαν: in æquilateris non tantum figuræ ſectæ erunt per illas diametros in duas partes æquales: ſed &amp; angulos facient æquales. ſicuti in quadrato &amp; rhombo: in heteromice &amp; rhomboeide non item. Vt igitur paucis totum negotium expediatur: in quadrato, diametri ſunt æquales: propter angulorum rectitudinem. &amp; anguli ſecantur in duas partes æquales: propter æqualitatem laterum. &amp; ἐμβαδὸν ipſum ſeu ipſa figura, in partes æquales diuiditur per διαγώνιον propter cõmunem illam parallelogrãmorum ἰδιότητα proprietatem. deinde in heteromice diametri ſunt æquales: ſed anguli non ſecantur in duas partes æquales per diametrũ: uerũ ipſa figura, ſecatur in duas æquales partes: idque quatenus eſt parallelogrammũ. in rhombo, diametri ſunt inæquales: nihilominus tamen non tantum figuræ tanquam parallelogramma: ſed &amp; anguli tanquam ἰſόπλευροι: in duas partes æquales diuiduntur. In rhomboeide etiam diametri ſunt inæquales quia non eſt rectãgulum: &amp; anguli diuidũtur in partes inæquales, quia non eſt æquilaterum. ſed tantum ipſæ figuræ in partes æquales per diametrum diuiduntur quia eſt parallelogrammum. atque hæc ſint dicta de differentia quæ eſt in his figuris.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_3" type="header2">
+          <l xml:id="line_page_204_3_1">Propoſitio trigeſima quinta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_4" type="paragraph">
+          <l xml:id="line_page_204_4_1">
+            <hi rend="dropcap lines=3 style=plain">Τ</hi>ὰ παραλληλόγραμμα.) Hoc theorema etiam cõtinet geometricum παράδοξον. deinde ſciendum quod hic nihil de laterum æqualitate, ſed ἐμβαδῶν, hoc eſt arearum ſeu figurarum æqualitate tradatur. præterea primo loco mentionem facit trapeziorum in ipſa demonſtratione: hinc uidemus Euclidem non ſine cauſa, in principijs feciſſe mentionem trapeziorum. quæ trapezia ſunt quadrilateræ figuræ genere quidem: ſed ſpecie ipſa non ſunt parallelogramma.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_5" type="header2">
+          <l xml:id="line_page_204_5_1">Propoſitio trigeſima ſexta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_6" type="paragraph">
+          <l xml:id="line_page_204_6_1">
+            <hi rend="dropcap lines=3 style=plain">Τ</hi>ὰ παραλληλόγραμμα.) theorema præcedens unam eandemque habet baſim: hoc uero differentes quidem, ſed æquales. Commune tamen habent: quod parallelogrãma, inter eaſdẽ lineas rectas æquediſtãtes ſint poſita. atq; idcirco, neq; intra æquediſtantes lineas rectas, neque extra eas cadẽt. illa enim parallelogramma dicuntur eſſe inter eaſdem æquediſtãtes lineas rectas: quando baſes &amp; rectæ his oppoſitæ eiſdem ἐφαρμόζονται applicantur æquediſtantibus lineis rectis.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_7" type="header2">
+          <l xml:id="line_page_204_7_1">Propoſitio trigeſima ſeptima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_8" type="paragraph">
+          <l xml:id="line_page_204_8_1">
+            <hi rend="dropcap lines=3 style=plain">Τ</hi>ὰ τέſſαρα.) Hæc quatuor theoremata, quorum duo de parallelogrãmis: duo de triangulis doctrinã habent: unicam habent demonſtrationem in libro ſexto propoſitione prima. ſicuti eo in loco latius explicabitur.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_9" type="header2">
+          <l xml:id="line_page_204_9_1">Propoſitio trigeſima nona.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_10" type="paragraph">
+          <l xml:id="line_page_204_10_1">
+            <hi rend="dropcap lines=3 style=plain">Τ</hi>ὰ ἴſα τρίγωνα.) prætermiſſæ ſunt duæ propoſitiones ἀντίſτροφοι. conuerſæ, cũ duabus ſuperioribus quæ de parallelogrammis erant: &amp; poſitæ ſunt duæ de triangulis. cauſa hæc eſt, quia eadem eſt &amp; delineatio, &amp; demonſtratio in illis ut in his.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_11" type="paragraph">
+          <l xml:id="line_page_204_11_1">Ἐπὶ τὰ αὐτὰ μέρη.) quidam hæc omittunt, alij uero ut Proclus neceſſario additum eſſe contendunt. quia fieri poteſt ut duo trianguli æquales, habeant eandem baſim: ſed alter in hanc, alter in illam cõſtituetur partem. ſed omnino hi trianguli ſunt inter eaſdem æquediſtantes rectas.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_12" type="header2">
+          <l xml:id="line_page_204_12_1">Propoſitio quadrageſima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_13" type="paragraph">
+          <l xml:id="line_page_204_13_1">THeorema eſt, quod præcedenti correſpondet, &amp; cum ſuperiore conuertitur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_14" type="header2">
+          <l xml:id="line_page_204_14_1">Propoſitio quadrageſima prima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_15" type="paragraph">
+          <l xml:id="line_page_204_15_1">
+            <hi rend="dropcap lines=3 style=plain">Ἐ</hi>ὰν παραλληλογράμμων.) Seorſim triangulorum, ſeorſim etiã parallelogrammo
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_204_16" type="catchword">
+          <l xml:id="line_page_204_16_1">rum</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

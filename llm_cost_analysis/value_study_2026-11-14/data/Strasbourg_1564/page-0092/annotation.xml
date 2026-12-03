@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, &amp; Latinè. Cui accesserunt Scholia, in quibus quæ ad percipi-enda Geometriæ Elementa spectant, breuiter &amp; dilucidè explicantur, authore Cunrado Dasypodio, Scholæ Argentinensis professore.</title>
+            <title type="short">Euclidis quindecim Elementorum Geometriae primum</title>
+            <title type="translated" xml:lang="en">EUCLID&#39;S FIFTEEN ELEMENTS, FROM THE COMMENTARIES OF THEON, the first. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: from Theon&#39;s Commentaries in Greek, &amp; Latin. To which have been added Scholia, in which those things pertaining to the understanding of the Elements of Geometry are briefly &amp; clearly explained, by the author Conrad Dasypodius, professor of the Strasbourg School.</title>
+            <editor>Conrad Dasypodius</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1564">1564</date>
+            <publisher>Christian Mehl</publisher>
+            <p>Imprint: ARGENTORATI EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p xml:lang="en">Imprint translation: ARGENTORATI&#xA;EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p>Digital scan: https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1564</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1</note>
+            <note type="shelfmark[0].scan">https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1564_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1564_tp_ma0avq.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_catch_word">catch_word</interp>
+        <interp xml:id="zone_cat_main">main</interp>
+        <interp xml:id="zone_cat_numbering">numbering</interp>
+        <interp xml:id="zone_cat_running_title">running_title</interp>
+      </interpGrp>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_92" facs="/data/euclides/commentaria-hub/store/data/ds_ypncw4/imgs/page-0092.png" n="92" ulx="0" uly="0" lrx="1062" lry="1800">
+      <zone xml:id="zone_blk_page_92_1" type="text-block" ana="#zone_cat_main" ulx="29.735999999999997" uly="102.85714285714286" lrx="785.2092631578947" lry="1551.3540372670807" corresp="alto:textblock:be6bd083-5ca7-4c7e-8acc-9e4c10ad76a2"></zone>
+      <zone xml:id="zone_blk_page_92_2" type="text-block" ana="#zone_cat_numbering" ulx="667.6067368421052" uly="157.416149068323" lrx="763.7456842105263" lry="214.6583850931677" corresp="alto:textblock:3848dca7-3a6c-4d6a-8029-55eff57793e8"></zone>
+      <zone xml:id="zone_blk_page_92_3" type="text-block" ana="#zone_cat_catch_word" ulx="639.4357894736842" uly="1438.2111801242236" lrx="781.8555789473684" lry="1505.0683229813665" corresp="alto:textblock:082fb8c9-2485-4cf8-aef4-0cf50c14d36c"></zone>
+      <zone xml:id="zone_blk_page_92_4" type="text-block" ana="#zone_cat_running_title" ulx="243.70105263157893" uly="136.3975155279503" lrx="549.5570526315789" lry="213.09316770186336" corresp="alto:textblock:ffb006df-5a7a-4e02-a564-4253c00f944b"></zone>
+      <zone xml:id="z_line_page_92_1_1" type="text-line" ulx="33.984" uly="209.96273291925468" lrx="773.8067368421052" lry="277.9378881987578" corresp="alto:textline:eSc_line_aff215623335"></zone>
+      <zone xml:id="z_line_page_92_1_2" type="text-line" ulx="34.87831578947368" uly="264.9689440993789" lrx="775.818947368421" lry="334.95652173913044" corresp="alto:textline:eSc_line_b809f2de023d"></zone>
+      <zone xml:id="z_line_page_92_1_3" type="text-line" ulx="33.984" uly="320.8695652173913" lrx="619.9844210526315" lry="388.8447204968944" corresp="alto:textline:eSc_line_9d5a75cfe328"></zone>
+      <zone xml:id="z_line_page_92_1_4" type="text-line" ulx="85.85431578947367" uly="386.832298136646" lrx="771.7945263157894" lry="459.9503105590062" corresp="alto:textline:eSc_line_c5a1aa6f897b"></zone>
+      <zone xml:id="z_line_page_92_1_5" type="text-line" ulx="39.79705263157894" uly="441.83850931677017" lrx="773.8067368421052" lry="510.93167701863354" corresp="alto:textline:eSc_line_a7f66425ae41"></zone>
+      <zone xml:id="z_line_page_92_1_6" type="text-line" ulx="34.87831578947368" uly="498.8571428571429" lrx="772.9124210526315" lry="568.8447204968944" corresp="alto:textline:eSc_line_2cfe3970c8d2"></zone>
+      <zone xml:id="z_line_page_92_1_7" type="text-line" ulx="36.89052631578947" uly="550.9565217391305" lrx="774.9246315789474" lry="613.7888198757764" corresp="alto:textline:eSc_line_77e71cf3b9e6"></zone>
+      <zone xml:id="z_line_page_92_1_8" type="text-line" ulx="34.87831578947368" uly="602.8322981366459" lrx="775.818947368421" lry="669.9130434782609" corresp="alto:textline:eSc_line_2552f0bf429a"></zone>
+      <zone xml:id="z_line_page_92_1_9" type="text-line" ulx="39.79705263157894" uly="655.8260869565217" lrx="773.8067368421052" lry="725.8136645962733" corresp="alto:textline:eSc_line_7826f2cf727c"></zone>
+      <zone xml:id="z_line_page_92_1_10" type="text-line" ulx="38.90273684210526" uly="709.9378881987578" lrx="774.9246315789474" lry="778.8074534161491" corresp="alto:textline:eSc_line_2490beba9206"></zone>
+      <zone xml:id="z_line_page_92_1_11" type="text-line" ulx="36.89052631578947" uly="762.9316770186335" lrx="223.80252631578946" lry="826.8819875776397" corresp="alto:textline:eSc_line_a3d637ba5245"></zone>
+      <zone xml:id="z_line_page_92_1_12" type="text-line" ulx="91.89094736842105" uly="831.8012422360249" lrx="773.8067368421052" lry="900" corresp="alto:textline:eSc_line_30c06a42012f"></zone>
+      <zone xml:id="z_line_page_92_1_13" type="text-line" ulx="35.996210526315785" uly="885.9130434782609" lrx="752.7903157894737" lry="955.9006211180124" corresp="alto:textline:eSc_line_80a0b303bde1"></zone>
+      <zone xml:id="z_line_page_92_1_14" type="text-line" ulx="34.87831578947368" uly="938.9068322981367" lrx="773.8067368421052" lry="1006.8819875776397" corresp="alto:textline:eSc_line_8dfdeaeacae4"></zone>
+      <zone xml:id="z_line_page_92_1_15" type="text-line" ulx="35.996210526315785" uly="990.7826086956522" lrx="773.8067368421052" lry="1060.9937888198758" corresp="alto:textline:eSc_line_d3d346fad9af"></zone>
+      <zone xml:id="z_line_page_92_1_16" type="text-line" ulx="36.89052631578947" uly="1049.8136645962734" lrx="773.8067368421052" lry="1117.7888198757764" corresp="alto:textline:eSc_line_284e1b8d991f"></zone>
+      <zone xml:id="z_line_page_92_1_17" type="text-line" ulx="38.90273684210526" uly="1097.888198757764" lrx="772.9124210526315" lry="1170.7826086956522" corresp="alto:textline:eSc_line_f55479e9ecaa"></zone>
+      <zone xml:id="z_line_page_92_1_18" type="text-line" ulx="35.996210526315785" uly="1152" lrx="767.9936842105263" lry="1222.8819875776398" corresp="alto:textline:eSc_line_2a2e47111ec7"></zone>
+      <zone xml:id="z_line_page_92_1_19" type="text-line" ulx="38.90273684210526" uly="1207.9006211180124" lrx="755.9204210526316" lry="1280.7950310559006" corresp="alto:textline:eSc_line_3044ec3d28f8"></zone>
+      <zone xml:id="z_line_page_92_1_20" type="text-line" ulx="34.87831578947368" uly="1263.8012422360248" lrx="767.9936842105263" lry="1333.7888198757764" corresp="alto:textline:eSc_line_dac56ced6b10"></zone>
+      <zone xml:id="z_line_page_92_1_21" type="text-line" ulx="35.996210526315785" uly="1320.8198757763976" lrx="772.9124210526315" lry="1387.9006211180124" corresp="alto:textline:eSc_line_9bacde3ef9cf"></zone>
+      <zone xml:id="z_line_page_92_1_22" type="text-line" ulx="38.90273684210526" uly="1369.7888198757764" lrx="770.9002105263157" lry="1445.8136645962734" corresp="alto:textline:eSc_line_abe04c761f40"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_92" n="92"></pb>
+      <div type="transcription" n="92">
+        <ab xml:id="transcription_anon_blk_page_92_1" facs="#zone_blk_page_92_1" type="transcription-block">
+          <l xml:id="line_page_92_1_1" facs="#z_line_page_92_1_1"></l>
+          <l xml:id="line_page_92_1_2" facs="#z_line_page_92_1_2"></l>
+          <l xml:id="line_page_92_1_3" facs="#z_line_page_92_1_3"></l>
+          <l xml:id="line_page_92_1_4" facs="#z_line_page_92_1_4"></l>
+          <l xml:id="line_page_92_1_5" facs="#z_line_page_92_1_5"></l>
+          <l xml:id="line_page_92_1_6" facs="#z_line_page_92_1_6"></l>
+          <l xml:id="line_page_92_1_7" facs="#z_line_page_92_1_7"></l>
+          <l xml:id="line_page_92_1_8" facs="#z_line_page_92_1_8"></l>
+          <l xml:id="line_page_92_1_9" facs="#z_line_page_92_1_9"></l>
+          <l xml:id="line_page_92_1_10" facs="#z_line_page_92_1_10"></l>
+          <l xml:id="line_page_92_1_11" facs="#z_line_page_92_1_11"></l>
+          <l xml:id="line_page_92_1_12" facs="#z_line_page_92_1_12"></l>
+          <l xml:id="line_page_92_1_13" facs="#z_line_page_92_1_13"></l>
+          <l xml:id="line_page_92_1_14" facs="#z_line_page_92_1_14"></l>
+          <l xml:id="line_page_92_1_15" facs="#z_line_page_92_1_15"></l>
+          <l xml:id="line_page_92_1_16" facs="#z_line_page_92_1_16"></l>
+          <l xml:id="line_page_92_1_17" facs="#z_line_page_92_1_17"></l>
+          <l xml:id="line_page_92_1_18" facs="#z_line_page_92_1_18"></l>
+          <l xml:id="line_page_92_1_19" facs="#z_line_page_92_1_19"></l>
+          <l xml:id="line_page_92_1_20" facs="#z_line_page_92_1_20"></l>
+          <l xml:id="line_page_92_1_21" facs="#z_line_page_92_1_21"></l>
+          <l xml:id="line_page_92_1_22" facs="#z_line_page_92_1_22"></l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

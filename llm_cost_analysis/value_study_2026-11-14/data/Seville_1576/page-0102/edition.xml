@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="102"></pb>
+      <div type="transcription" n="102">
+        <ab xml:id="transcription_anon_blk_page_102_1" type="running-title">
+          <l xml:id="line_page_102_1_1">LIBRO TERCERO DE</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_2" type="paragraph">
+          <l xml:id="line_page_102_2_1">ygual.E I,a la.E D.Luego,I Z,Z E ſon mayores q̃.E D.Quite ſe la comũ,E Z,luego la q̃ reſta.I Z,es mayor que la reſtante Z D.Luego la mayor de todas es,Z A,y la menor.Z D. y es mayor,Z B. que,Z C y la.Z C,que la.Z I.Digo tambien q̃ deſde el puncto,Z,ſolamente dos lineas rectas yguales caen en el circulo,A B C D,a ambas partes dela menor.Haga ſe(por la.23.del.1.)ſobre la linea recta,E Z,y enel puncto.E. dado ẽ ella el angulo,Z E T.ygual al ãgulo.I E Z (y porla.1.peticiõ, tireſe.Z T.Pues porq̃ es ygual.I E,a la,E T,porla.15.definiciõ del.1.y la.E Z.es comun,luego las dos,I E,E Z,ſon yguales a las dos.T E,E Z.Y por la.23.del.1,el angulo,I E Z.es ygual al angulo.T E Z.Luego por la.4.del.1,la baſis.Z I.es ygual a la baſis,T Z.Digo tambien q̃ a la linea,Z I. ninguna otra le cae ygual enel circulo deſde el puncto,Z.porque ſi es poſſible caya,Z K.Y porque.Z K,es ygual a la,Z I,y la.Z T,es ygual ala Z I. Luego.Z K.es ygual a la,Z T,luego la que eſta mas propinqua a la que paſſa por el cẽtro es ygual a la mas apartada que por lo q̃ eſta demoſtrado es impoſſible. O deſta manera por la.1.peticiõ,tireſe,E K.y porq̃ (por la.15.definiciõ del,1.) es ygual.I E.a la,E K,y comun la,Z E,yla baſis.I Z.es ygual a la baſis,Z K.Luego por la.8.del.1.el angulo,I E Z, es ygual al angulo,K E Z,y el angulo.I E Z,es ygual al angulo,T E Z.Luego por la.1.comũ ſentencia,el angulo.T E Z.es ygual al angulo,K E Z,el menor al mayor que es impoſſible. Luego deſde el puncto,Z,ninguna otra cae enel circulo ygual a la.I Z. luego vna ſola.Luego ſi enel diametro de vn circulo,ylo que mas ſe ſigue como eñl theorema q̃ es lo q̃ ſe auia đ demoſtrar</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_3" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_102_3_1">Theorema,7 Propoſicion. 8.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_4" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_102_4_1">Theorema,7 Propoſicion. 8.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_5" type="header2">
+          <l xml:id="line_page_102_5_1">Theorema,7 Propoſicion. 8.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_6" type="paragraph">
+          <l xml:id="line_page_102_6_1">¶Si fuera de vn circulo ſe toma algũ pũcto y deſde aq̃l pũto al circulo ſe tirã algũas lineas rectas de las quales la vna ſe eſtiẽda por el cẽ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_102_7" type="catchword">
+          <l xml:id="line_page_102_7_1">tro</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

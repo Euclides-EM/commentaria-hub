@@ -1,0 +1,386 @@
+[
+  {
+    "edition": "Antwerp_1654",
+    "page": 50,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0050/round-01.md",
+    "sha256": "21af662d3f1c95cc7ece1c5847444654d35af4c8032bee514385eb2f7cfdcfde",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0050/archived_round_01.md"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 131,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0131/round-01.md",
+    "sha256": "6687f50c704c8c0c6437d09e16dc16b693919166e0ea22e22e27c93c93912781",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0131/archived_round_01.md"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 259,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0259/round-01.md",
+    "sha256": "f7e43867ea849a37034b3619174a05885ef4fd5db2db8feeb831301a7d388015",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0259/archived_round_01.md"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 343,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0343/round-01.md",
+    "sha256": "c32f9f19304b65030b34a1f3d229d720b4568750444f389f21492662f6b673ff",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0343/archived_round_01.md"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 32,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0032/round-01.md",
+    "sha256": "d9c95f4135ce210fb0a4bc35cd1f1fa3c0a4ccbf75f2b671a2a9bfa31c7aa51a",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0032/archived_round_01.md"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 19,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Antwerp_1654/page-0019/round-01.md",
+    "sha256": "79916bde812d4186b34314961183e7642bcd624238ee45cfe76fa13936852475",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Antwerp_1654/page-0019/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 46,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0046/round-01.md",
+    "sha256": "8165fbd21558f1302e87d9ae574f1124143df90bb6631cb7fb754d5bff181631",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0046/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 139,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0139/round-01.md",
+    "sha256": "639907321fd49c90541de88e61bd57d72f8a87c7e6d0363bd0be4f716b81b90e",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0139/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 238,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0238/round-01.md",
+    "sha256": "334df5de7435ce1c4a1fc647ae62cc44fdfe03890d0e5fd1379495719de27b56",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0238/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 429,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0429/round-01.md",
+    "sha256": "d65eb0d23d9179abdbe1f7b3cd566ad1a0125281785f0b3c5aac09e4c6edb1df",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0429/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 418,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0418/round-01.md",
+    "sha256": "c754e2272ffb25a06477737523b99a974a7bd70eae00d37b59f0b014ac6fb22d",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0418/archived_round_01.md"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 207,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Glasgow_1756/page-0207/round-01.md",
+    "sha256": "4f4aeb071ab8a1f53c4621a318a1ac84cbcb3ffc96ac9f49f28ce2a4ed3ccbfb",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Glasgow_1756/page-0207/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 66,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0066/round-01.md",
+    "sha256": "5dc3e6502aaebc6ffd0ef3de2cbe14fc100985f21702641dcd77d951c0597797",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0066/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 235,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0235/round-01.md",
+    "sha256": "47b9bf305b0e9159203582e9f0472a2f71926923b0047fe148f74b064c79e002",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0235/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 317,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0317/round-01.md",
+    "sha256": "47559f15f512b9271cd07158e2f47b8438e65afbd6241fadc9ee032a155849e2",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0317/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 534,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0534/round-01.md",
+    "sha256": "97bd334b9f25498f62b0dda382cbaceb78ed32f001083c00302f316019b6d866",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0534/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 530,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0530/round-01.md",
+    "sha256": "009f0ce4660cc63a96126d4763e3fddda1b719c6a7bcd5e90d2b5276a7829e84",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0530/archived_round_01.md"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 522,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/Pesaro_1572/page-0522/round-01.md",
+    "sha256": "7e015278753b70060e4164f6e5a24b70aa516415313719e1ec15c65960db5672",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Pesaro_1572/page-0522/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 16,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0016/round-01.md",
+    "sha256": "605aa3f121f5909ff8dc212a48929720853509328ea0d983fe2222e06ded688a",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0016/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 34,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0034/round-01.md",
+    "sha256": "d4bb1f38f01475ab02dbbb2f889a6e2f781bdb166e4069afb5cef20f596029d9",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0034/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 64,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0064/round-01.md",
+    "sha256": "0bb703d88bc7a46c5aacf162a73137cad940f49c892902efef9b781cfa4925e7",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0064/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 75,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0075/round-01.md",
+    "sha256": "080009e64fb3fdc2fde8311f65fbe5a3831599870dd03b33f4383b48b2a40310",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0075/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 88,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0088/round-01.md",
+    "sha256": "5cd532aadba1cb7bfb8aa85fb32cc080135d33fd2b1dc1c3ac1ce9f857577092",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0088/archived_round_01.md"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 4,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Lyon_1603/page-0004/round-01.md",
+    "sha256": "77b13b61721986281964e4dce17415451390f6ef9ee598c29263eb4850161003",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Lyon_1603/page-0004/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 102,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0102/round-01.md",
+    "sha256": "9eafa26ef0404f1104e4ccface24d8aaeb5aaa7b2f30989a61c700935719385c",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0102/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 137,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0137/round-01.md",
+    "sha256": "e34fce57e3b7af8831cf9e093340f68259d22eb57d9ac44776bbdb0fdda3a617",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0137/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 220,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0220/round-01.md",
+    "sha256": "b5610b57828241323f2ccfb435bc677734ba5446dba25e01eaeb04900166362e",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0220/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 400,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0400/round-01.md",
+    "sha256": "24e50b0711c3df9e93828e941296054ef11a5531aa4775d9509cfcd69e314da0",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0400/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 38,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0038/round-01.md",
+    "sha256": "66586c88d3f1f4962b4b2256fd5c3dd8a5444b8773c067648185d859bb0ab121",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0038/archived_round_01.md"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 126,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/The_Hague_1758/page-0126/round-01.md",
+    "sha256": "17611e825c1af34059d3bfaaee0c9e7c5f2ec3ade82ca5779102427d6768a108",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/The_Hague_1758/page-0126/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 191,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-0191/round-01.md",
+    "sha256": "c8f83b01a935decb5a72ee7ed52ebfb69ff4f00d35aea41f3d8c36ed353eff82",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-0191/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 280,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-0280/round-01.md",
+    "sha256": "9862f1a562a2c291765a7d604fb1266f3ad5c39cfe832ca99182446124de579a",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-0280/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 564,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-0564/round-01.md",
+    "sha256": "e7448cc51b5a9ba658068ed5ee8e19a91fce0d42af5ac09a2d2a5f12f8b236be",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-0564/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 1008,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-1008/round-01.md",
+    "sha256": "451e60b2e69a77f57d84b2d3060aed3a15a23abb36c5e1688e2aedc1809dbd3d",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-1008/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 867,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-0867/round-01.md",
+    "sha256": "c42b52a2d33bbbdc40cd6c01fa6b0d9e42cbce253f32bcc2f6db613a756f19e1",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-0867/archived_round_01.md"
+  },
+  {
+    "edition": "London_1570",
+    "page": 313,
+    "revision": "63bfc866a12f65812560dbc474fe35dbc42424ca",
+    "git_path": "ocrflow/store/data/transcriptions/London_1570/page-0313/round-01.md",
+    "sha256": "4bee13d2c306285e5408394fcb62bbb76de90a44b99cc3b067bd9691c1d9da97",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/London_1570/page-0313/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 11,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0011/round-01.md",
+    "sha256": "6970662f5093e548516bddfec6638fe5a20c6060c5a7d8950a302101a248caac",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0011/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 102,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0102/round-01.md",
+    "sha256": "6e18f73af1e8e3a4bf56be934d8b44aaed4c6a1f9b82abc61e6111c107a1057f",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0102/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 161,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0161/round-01.md",
+    "sha256": "d49f662fb85940a0c1ad01c6c40e4d371c48f216dca52cd6fd3406c53cfca75e",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0161/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 190,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0190/round-01.md",
+    "sha256": "9f3067b55fe67916d2382ed2ab0a48c7577c25f552f5d581c9e80c51f9f0aca5",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0190/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 215,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0215/round-01.md",
+    "sha256": "d8a5df68d58ac7c61659b0445d5f843f751ef75e5c57dcaeeb33c29c83b1b30d",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0215/archived_round_01.md"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 30,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Seville_1576/page-0030/round-01.md",
+    "sha256": "456e2c6e45130402f8c5e8041d4cb1b6ab19d1838e7a717547bbc3d6265d4f93",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Seville_1576/page-0030/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 53,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0053/round-01.md",
+    "sha256": "8a22e2e119880dcf548450638c752e894e88ff48494f33a073b028dc6e8e79c0",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0053/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 131,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0131/round-01.md",
+    "sha256": "e327365520e4ab9651bc31fcc87e98a68df721834e169fa00766e23c83fff968",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0131/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 260,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0260/round-01.md",
+    "sha256": "e26047b204cde8ef02a6b14b22adc569f319ff1522d6e56f656e82e09da7e041",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0260/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 404,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0404/round-01.md",
+    "sha256": "87d649e8f77515e441da60ac6388c4c923d7a9e51ee500d08256923a1569a0cd",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0404/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 84,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0084/round-01.md",
+    "sha256": "b572013b78ffdf320021c7b9d9af4f18b98774913eda5663e0a4013d836482d1",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0084/archived_round_01.md"
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 267,
+    "revision": "6deb4e12b84c1c034f9eb9d4a4c52e127553569f",
+    "git_path": "ocrflow/store/data/transcriptions/Paris_1566/page-0267/round-01.md",
+    "sha256": "dc47f9339cba9e026445e83dff3a662832c5ed00c8e158f2fb3e6b20763cc0c4",
+    "path": "llm_cost_analysis/value_study_2026-11-14/data/Paris_1566/page-0267/archived_round_01.md"
+  }
+]

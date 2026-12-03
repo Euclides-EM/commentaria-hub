@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="190"></pb>
+      <div type="transcription" n="190">
+        <ab xml:id="transcription_anon_blk_page_190_1" type="running-title">
+          <l xml:id="line_page_190_1_1">LIBRO QVINTO DE</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_2" type="paragraph">
+          <l xml:id="line_page_190_2_1">a la,D,por el corolario de la,4,del,5,y a la q̃ vna miſma tiene mayor razon, aquella es menor,por la.10. del.5.luego menor es la,Z. que la.D.luego mayor esla D,que la.Z. Tambiẽ demoſtraremos dela miſma ſuerte que ſi la.A, es ygual a la C.ſera tãbien la.D. ygual a la.Z.y ſi menor menor.Luego ſi fueren tres quantidades, y otras a ellas yguales é numero,tomadas de dos en dos y é vna miſma razõ y fuere la proporcion de ellas perturbada,pero por ygual la primera fuere mayor que la tercera:ſera tambien la quarta mayor q̃ la ſexta,y ſi ygual ygual,y ſi menor menor, lo qual conuenia demoſtrar ſe.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_3" type="diagram">
+          <l xml:id="line_page_190_3_1">ten vertical lines of varying heights labelled A, B, C, C, C, D, D, D, E and Z</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_190_4_1">Theorema.22. Propoſicion. 22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_5" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_190_5_1">Theorema.22. Propoſicion. 22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_6" type="header2">
+          <l xml:id="line_page_190_6_1">Theorema.22. Propoſicion. 22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_7" type="paragraph">
+          <l xml:id="line_page_190_7_1">Si fueren qualesquiera quantidades , y otras a ellas yguales é numero,tomadas de dos en dos en vna miſma razon, tambien por ygual eſtará en la miſma razon.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_8" type="paragraph">
+          <l xml:id="line_page_190_8_1">Sean qualesquiera quantidades. A B C. y otras a ellas yguales en numero.D.E.Z.tomadas de dos en dos en vna miſma razó,q̃ como la.A.ala.B.aſſi la.D.a la.E.y como la.B. a la C.aſſi la.E.a la.Z.Digo que tambien por ygual eſtaran en la miſma razon,que como la.A.a la.C.aſſi la.D.a la.Z. Tomenſe de las dos.A.D.las ygualmente multiplices.I.T.y delasdos B.E.otras quales quiera ygualmente multiplices.K.L. y tambié delas dos.C.Z.otras qualesquiera ygualmente multiplices.M.N.yporq̃ como ſe ha la.A.a la.B aſſi la. D, a la. E.y de las dos.A. D.ſe tomaron las ygualméte multiplices.I.T.y de</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_190_9" type="catchword">
+          <l xml:id="line_page_190_9_1">las</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

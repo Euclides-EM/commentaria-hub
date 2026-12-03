@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="66"></pb>
+      <div type="transcription" n="66">
+        <ab xml:id="transcription_anon_blk_page_66_1" type="running-title">
+          <l xml:id="line_page_66_1_1">EVCLID. ELEMENT.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_2" type="header2">
+          <l xml:id="line_page_66_2_1">F. C. COMMENTARIVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_3" type="margin">
+          <l xml:id="line_page_66_3_1">*</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_4" type="margin">
+          <l xml:id="line_page_66_4_1">Per datum punctum, &amp; a dato pūcto lineā ducere.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_5" type="paragraph">
+          <l xml:id="line_page_66_5_1">Per datum punctum datæ rectæ lineæ parallelam rectam lineam ducere. ] 
+            <hi rend="italic">Videtur hoc problema parallelarū ortū tradere. At datum punctū extra rectam lineam ſumere oportet, ita ut à puncto ad ipſam ducta recta linea angulum faciat, alioqui nulla alia pręter iam dictā, duci poterit. differunt autem per datum punctum, &amp; à dato puncto rectam lineam ducere. Quando enim punctum rectae lineae, quae ducitur, principium eſt; ab ipſo fit deductio, vt in illo problemate,</hi> [ſuper datam rectam lineam infinitam à puncto, quod in ea non eſt, perpendicularem rectam lineam ducere] 
+            <hi rend="italic">Quando autem punctum in recta linea eſt, per ipſum deductio fieri dicitur, vt nunc in parallelis.</hi> [per datum punctum datæ rectæ lineę parallelā rectam lineam ducere; ] 
+            <hi rend="italic">&amp; quemadmodum non licet ab eodem puncto ſuper datam rectam lineam duas perpendiculares, vel plures ducere, ita neque per idem punctum datae rectae lineae duas, uel plures parallelas ducere. parallelae enim in dicto puncto inter ſe conuenirent. quod eſt abſurdum.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_6" type="header2">
+          <l xml:id="line_page_66_6_1">THEOREMA XXII. ROPOSITIO
+            <note ana="printer-error-correction"> [correction: PROPOSITIO]</note> XXXII.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_7" type="paragraph">
+          <l xml:id="line_page_66_7_1">Omnis trianguli vno latere producto exterior angulus duobus interioribus, et oppoſitis eſt æqualis; et trianguli tres interiores anguli duobus rectis æquales ſunt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_8" type="diagram">
+          <l xml:id="line_page_66_8_1">triangle A B C with base B C extended to D, and a line C E parallel to A B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_9" type="margin">
+          <l xml:id="line_page_66_9_1">Ex antecedente.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_10" type="margin">
+          <l xml:id="line_page_66_10_1">29. huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_11" type="paragraph">
+          <l xml:id="line_page_66_11_1">Sit triangulum A B C: et vnum ipſius latus B C in D producatur. Dico angulum exteriorem A C D duobus interioribus et oppoſitis C A B A B C æqualem eſſe; et trianguli tres interiores angulos A B C B C A C A B duobus rectis eſſe æquales. Ducatur enim per punctū C ipſi A B rectæ lineę parallela C E. Et quoniam A B ipſi C E parallela eſt, et in ipſas incidit A C, alterni anguli B A C A C E inter ſe ęquales ſunt. Rurſus quoniā A B parallela eſt C E, et in ipſas incidit recta linea B D, exterior angulus E C D interiori et oppoſito A B C eſt æqualis. Oſtenſus autem eſt angulus A C E æqualis angulo B A C. Quare totus A C D exterior angulus æqualis eſt duobus interioribus et oppoſitis B A C A B C. communis apponatur A C B. anguli igitur A C D A C B tribus A B C B C A C A B ęquales ſunt. Sed anguli A C D A C B ſunt ęquales duobus rectis. Ergo et A C B C B A C A B duobus rectis æquales erunt. Omnis igitur trianguli uno latere producto exterior angulus duobus interioribus &amp; oppoſitis eſt ęqualis; et trianguli tres interiores anguli duobus rectis ęquales ſunt. quod demonſtrare oportebat.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_12" type="header2">
+          <l xml:id="line_page_66_12_1">F. C. COMMENTARIVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_13" type="paragraph">
+          <l xml:id="line_page_66_13_1">
+            <hi rend="italic">Quantum deficiebat in ſextodecimo, &amp; ſeptimodecimo theoremate, tantum in hoc addit, vt notat Proclus. non ſolum enim ex hoc diſcimus, trianguli exteriorem angulum vtroque interiore &amp; oppoſito maiorem eſſe, ſed &amp; quanto maiorem. nam cum vtriſque ſit aequalis, maior quàm alteruter reliquo eſt. nec trianguli duos quoſlibet angulos duobus rectis minores eſſe ſolum ex hoc cognoſcimus, ſed quanto etiam minores: reliquo enim trium. illa igitur quodam modo magis indefinita fuerunt theoremata, hoc vero ſcientiae terminum vtriſque attulit. eius theorematis, triangulum ſcilicet interiores angulos duobus rectis aequales habere, inuētionem ad Pythagoricos refert Eudemus, quod ipſi aliter demonſtrarunt, vt Proclus tradit. qui etiam huius theorematis duo oſtendit conuerſa, ex quibus apparere poteſt, quomodo vni duo conuertantur. Cum igitur ex hoc conſtet, trianguli tres interiores angulos duobus rectis eſſe aequales, aperta eſt nobis via, per quā ceterarum quoque figurarum rectilinearum angulos inueniemus, quot rectis aequales ſint. vt pu</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_66_14" type="catchword">
+          <l xml:id="line_page_66_14_1">ta</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

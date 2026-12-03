@@ -1,0 +1,505 @@
+
+SCAN 66 probability
+BASELINE
+Per datum punctum datæ rectæ lineæ parallelam rectam lincam ducere. I Fide¬
+tur hoc problema parallelari ortũ tradere. At datum punctũ extra restam lineam simere opor
+tet, ita ut à puncto ad ipsam ducta recta linea an gulio faciat, alioqui nulla alia pręter iam dictã,
+duci poterit. differit autem per datuom punctiom, & à dato picto rectu linemm ducere Qum
+Per datum
+do enim panctum rectae sineae, quae duciti, principiu est, ab ipso fit deduftio, vt in illo proble
+punctum, &
+matc, (super datam rectam lineam infinitam à puncto, quod in ea non est, perpen¬
+a dato pucto
+dicularem rectam lincam ducere) Quando auttm punctum in recta linca est, per ipsiom de¬
+lincã duex¬
+ductio fieri dicitur, xt nunc m parallelis. Eper datum punctum datæ rectæ linez parallelã
+rectam lineam ducere; 1 & quemadmodum non licet ab eodem puncto super datam rectam
+lineam duas perpendiculares, vel plures ducere, ita neque per idem punction datae recrae linat
+duas, uel plures parallelas ducere, parallelas eon in disto puncto nter se conuenrent. quot
+et absurdin.
+THEOREMA XXII. ROPOSITIO XXXII.
+Omnis trianguli vno latere producto exterior angulus duobus
+interioribus, et oppositis est æqualis; et trianguli tres interiores an
+guli duobus rectis æquales sunt.
+Sit triangulum ABCet vnum ipsius latuꝯ
+BCin D producatur. Dico angulum exterio
+rem ACD duobus interioribus et oppositis
+CAB ARC æqualem esse; et trianguli tres in¬
+teriores angulos ABCBCACAB duobus
+Ex antece¬
+rectis esse rquales. Ducatur enim per punctũ
+den¬¬
+Cipsi AB recta lineę parallela CE. Ét quo¬
+niam AB ipsi CE parallela est, et in ipsas inci¬
+dit AC, alterni anguli BACACE inter se
+equales sunt. Rursus quoniã AB parallela est CE, et in ipsas incidit recta linea BD,
+exterior angulus ECD interiori et opposito ARCest æqualis. Ostensus autem est
+angulus ACE æqualis angulo BAC. Quare totus A CD exterior angulus æqualis
+est duobus interioribus et oppositis BAC ABC. communis apponatur ACB. an¬
+guli igitur ACD ACBtribus ABCBCA CAB equales funt. Sed anguli A
+CDACB sunt equales duobus rectis. Ergoet ACECRACAB duobus rectis
+aquales erunt. Omnis igitur trianguli uno latere producto exterior augulus duc
+bus interioribus & oppositis est equalis; et trianguli tres interiores anguli duobus
+rectis cquales sunt quod demonstrare oportebat¬
+F. C. COMMENTARIXS.
+=
+Quantu deficiebat in sextodecimo, & seprimodecimo theoremate, tantu in hot adalt, vt'
+uotat Proctus. non solum eumm ex boc discimus, triangast exteriorem anguhion vtroque mtertore
+er opposito maiorem esse, sed & quanto maiorem. nam cux vtrisque sit aequalis, mmior quam
+alteruter rel iquo est, nec trianguli duos quostibet œquloς dubur restis minores esse solien ex hoc
+cognoscimur, sed quanto etimm minores: reliquo enim triimn. illa igite quodam modo magis indefi¬
+uita fuerunt theoremata, hoc vero scientiae termimmm vtrisque artulit. eis theorematis, triangu¬
+lum scilicet mteriores angulos duobus rectis arqales babere, inuẽtionrm ad Pyrhagoricos refert,
+Eudemus, quod ipsi aliter demoustrarit, vt Proclus tradæ. qui etiam huius reorenartis duo¬
+oftendit conuersa, ex quibus apparere potest, quomodo vni duo conuertantur. Cum Ktu er hoc
+constet, trianguli tres interiores angulos duobus rectis esse aequales, aperta est notĩs via, per quæ̃t.
+ceterartam quoque fiuararuam rectilincarnom aawulos mncemícmas, quot recris mequellas: sinc.»tPx¬
+EDITION
+F. C. COMMENTARIVS.
+*
+Per datum punctum, & a dato pūcto lineā ducere.
+Per datum punctum datæ rectæ lineæ parallelam rectam lineam ducere. ] Videtur hoc problema parallelarū ortū tradere. At datum punctū extra rectam lineam ſumere oportet, ita ut à puncto ad ipſam ducta recta linea angulum faciat, alioqui nulla alia pręter iam dictā, duci poterit. differunt autem per datum punctum, & à dato puncto rectam lineam ducere. Quando enim punctum rectae lineae, quae ducitur, principium eſt; ab ipſo fit deductio, vt in illo problemate, [ſuper datam rectam lineam infinitam à puncto, quod in ea non eſt, perpendicularem rectam lineam ducere] Quando autem punctum in recta linea eſt, per ipſum deductio fieri dicitur, vt nunc in parallelis. [per datum punctum datæ rectæ lineę parallelā rectam lineam ducere; ] & quemadmodum non licet ab eodem puncto ſuper datam rectam lineam duas perpendiculares, vel plures ducere, ita neque per idem punctum datae rectae lineae duas, uel plures parallelas ducere. parallelae enim in dicto puncto inter ſe conuenirent. quod eſt abſurdum.
+THEOREMA XXII. ROPOSITIO [correction: PROPOSITIO] XXXII.
+Omnis trianguli vno latere producto exterior angulus duobus interioribus, et oppoſitis eſt æqualis; et trianguli tres interiores anguli duobus rectis æquales ſunt.
+Ex antecedente.
+29. huius.
+Sit triangulum A B C: et vnum ipſius latus B C in D producatur. Dico angulum exteriorem A C D duobus interioribus et oppoſitis C A B A B C æqualem eſſe; et trianguli tres interiores angulos A B C B C A C A B duobus rectis eſſe æquales. Ducatur enim per punctū C ipſi A B rectæ lineę parallela C E. Et quoniam A B ipſi C E parallela eſt, et in ipſas incidit A C, alterni anguli B A C A C E inter ſe ęquales ſunt. Rurſus quoniā A B parallela eſt C E, et in ipſas incidit recta linea B D, exterior angulus E C D interiori et oppoſito A B C eſt æqualis. Oſtenſus autem eſt angulus A C E æqualis angulo B A C. Quare totus A C D exterior angulus æqualis eſt duobus interioribus et oppoſitis B A C A B C. communis apponatur A C B. anguli igitur A C D A C B tribus A B C B C A C A B ęquales ſunt. Sed anguli A C D A C B ſunt ęquales duobus rectis. Ergo et A C B C B A C A B duobus rectis æquales erunt. Omnis igitur trianguli uno latere producto exterior angulus duobus interioribus & oppoſitis eſt ęqualis; et trianguli tres interiores anguli duobus rectis ęquales ſunt. quod demonſtrare oportebat.
+F. C. COMMENTARIVS.
+Quantum deficiebat in ſextodecimo, & ſeptimodecimo theoremate, tantum in hoc addit, vt notat Proclus. non ſolum enim ex hoc diſcimus, trianguli exteriorem angulum vtroque interiore & oppoſito maiorem eſſe, ſed & quanto maiorem. nam cum vtriſque ſit aequalis, maior quàm alteruter reliquo eſt. nec trianguli duos quoſlibet angulos duobus rectis minores eſſe ſolum ex hoc cognoſcimus, ſed quanto etiam minores: reliquo enim trium. illa igitur quodam modo magis indefinita fuerunt theoremata, hoc vero ſcientiae terminum vtriſque attulit. eius theorematis, triangulum ſcilicet interiores angulos duobus rectis aequales habere, inuētionem ad Pythagoricos refert Eudemus, quod ipſi aliter demonſtrarunt, vt Proclus tradit. qui etiam huius theorematis duo oſtendit conuerſa, ex quibus apparere poteſt, quomodo vni duo conuertantur. Cum igitur ex hoc conſtet, trianguli tres interiores angulos duobus rectis eſſe aequales, aperta eſt nobis via, per quā ceterarum quoque figurarum rectilinearum angulos inueniemus, quot rectis aequales ſint. vt pu
+
+
+SCAN 235 probability
+BASELINE
+"sm qqualtef metletur, atque D Ipsun E. Sed umitas U mamerum D meuitur per
+com ner.
+-ruitatét, qua suntin D. ergo & numerus D’ipsumnE per vnitates, quæ funtin D me
+titur: ac propterea numerus D seipsuni multiplicans secit Es rursus quonlam vt vni
+2. com. not.
+CdD numerem, itaestEad h, vnitas Cipsam D namerum æqualiter meul¬
+zo. diffi.
+tur, atque Eipsum A. sed vuitas Cipshm D numerum metituf per vmtates, quæ
+sunt in D. quare et Eipsum A ptr unitatos, quæ sunt in D metietur idt D ipsũ
+E multiplicans fecit A.Eadem rutione&F l ipfum moltiplieans fecit G, multipli
+cans veroGipsum B fecit. et quoniam D se spfum mulriplicans feeit E, muhipli¬
+cans vero Ffecit H, erit vt D ad Frita Ead H. & ob eandem caussam ut D’adE, ira
+17.aeptimi.
+Had G. vt igitur Ead H, ita H ad G. rut sus quoniam D verumque IpsoruIR EH
+multiplicans fecit vtrumque A K, eritut Bad H, ita A ad l sed vtll adfi, ita D
+17aaquin
+ad F. & ut igitut DadE, itaΑ adKItursus quoniam vterque DF ipsum H muldi¬
+ixpumi
+plicans vtrumque kL fecit, vt Dan f, ita est Kad L. vrautem D ad F, ita erat A
+adk. & ut igitur A adK, itax ad prattrea cumFvtrumquHG multiplicans
+vtrumque LE fasiat, erte vẽH adG, ila bad B. sed ttHadG, ita DabF. etpo &
+IT. aptimi
+vt D adF, ita Lad B. ostensum autem est & vt DadF, ica & A bd k, &Xad L,4L
+Qua AMLEhueri delneeps'proportiontles sumt. quot igitur inter vtrh¬
+sueipsorum AB, a ulnhrtem C cauunt numeri delnodps proportionales, totidem
+tsnter.AB numeri deinceps prop oHohales cadenc,qued deniõstrare oportebæ.
+-THEOREMA IX. FROPOSITIOIXI.
+.m4
+21
+Inter duos numeros quadratos vnus medius proportionalis ca
+dit: et quallatus ad quadratum duplam propòrtionẽ habet eius,
+quamlatus habet latus..
+—"
+sint quadrati nurcti AB, ecipsius quidem A latuꝯ sit C, ip¬
+sius vero B latus D. Dito inter iplos A Evnum medium propor
+monalem cadene, et A ad B duplam proportionem habere ems,
+quam habet Cad D. aumerus enin! Emultiplicans D faciat E¬
+et quoniam A numerus quadratus est, cuius latus C, numerus C
+" diff¬
+scipsum multiplicans fecit A. cadem ratione et D se ipsum mul¬
+riplicans fecit B.Quoniam igitur Cutrumque ipsorum CD mul
+7 apoimi
+tiplicans vtrumque AE fecit, vt Cad D, ita erit A ad E. Rursus
+quoniam Cmultiplican D ipsum E fecit, et D se ipsum multiplicans fécit B. dub
+numeri CD vnum, & eundem numerum D multiplicantes ipsos EB fecernnt. est
+igitur vt Cad D, itaE ad B. sed ut Cad D, ita erat A ad E. ergo et vt Aad E, itaE
+pumi
+adB.inter numeros igitur AB vnus medius propottionalis E cadit. Dico et A ad
+B duplam habere proportionem eius, quam habet Cad D. Quoniam enĩm tres nu
+DIAL
+meri proportionales funt AEB, habebit A ad B duplam proportionem eius, qui
+habetAAdE. vt autem A adE, ita Cad D.ergo A ad Bduplam proportionen liz
+bet eius, quam Clatus habet ad latus D. quod oportebat demonstrare.
+THEOREMA X. PROPOSITIO. XII.
+Inter duôs numeros cubos duo medij proportionales cadunt,
+et cubus ad cubum triplam habet proportionem eius, quam la¬
+tus habet ad latus.
+1
+sint numeri cubi AB; & ipsius quidem A latus sit C, ipfius vero D lauu D. Dico
+inter ipsos A B duos medios proportionales cadere, et numerum A ad B. triplam
+habere proportionem cius, quam Chabet ud D, numeris enim Cse ipsum multie
+Hlitaas faciat E; multiplicans vero D ipsimmo F. faciat, et Li sa ipsum uiulciphcans fa
+EDITION
+rum æqualiter metietur, atque D ipſum E. Sed vnitas C numerum D metitur per vnitates, quæ ſunt in D. ergo & numerus D ipſum E per vnitates, quæ ſunt in D metitur: ac propterea numerus D ſeipſum multiplicans fecit E. rurſus quoniam vt vnitas C ad D numerum, ita eſt E ad A; vnitas C ipſum D numerum æqualiter metitur, atque E ipſum A. ſed vnitas C ipſum D numerum metitur per vnitates, quæ ſunt in D. quare et E ipſum A per vnitates, quæ ſunt in D metietur: idcirco D ipſum E multiplicans fecit A. Eadem ratione & F ſe ipſum multiplicans fecit G, multiplicans vero G ipſum B fecit. et quoniam D ſe ipſum multiplicans fecit E, multiplicans vero F fecit H; erit vt D ad F, ita E ad H. & ob eandem cauſſam vt D ad F, ita H ad G. vt igitur E ad H, ita H ad G. rurſus quoniam D vtrumque ipſorum E H multiplicans fecit vtrumque A K; erit vt E ad H, ita A ad K. ſed vt E ad H, ita D ad F. & vt igitur D ad F, ita A ad K. Rurſus quoniam vterque D F ipſum H multiplicans vtrumque K L fecit, vt D ad F, ita eſt K ad L. vt autem D ad F, ita erat A ad K. & vt igitur A ad K, ita K ad L. præterea cum F vtrumque H G multiplicans vtrumque L B faciat, erit vt H ad G, ita L ad B. ſed vt H ad G, ita D ad F. ergo & vt D ad F, ita L ad B. oſtenſum autem eſt & vt D ad F, ita & A ad K, & K ad L, & L ad B: quare A K L B numeri deinceps proportionales ſunt. quot igitur inter vtrumque ipſorum A B, & vnitatem C cadunt numeri deinceps proportionales, totidem & inter A B numeri deinceps proportionales cadent, quod demonſtrare oportebat.
+6. com. not.
+9. com. not.
+10. diffi.
+9. com. not.
+17. ſeptimi.
+17. ſeptimi.
+17. ſeptimi.
+17. ſeptimi.
+THEOREMA IX. PROPOSITIO. XI.
+Inter duos numeros quadratos vnus medius proportionalis cadit: et quadratus ad quadratum duplam proportionem habet eius, quam latus habet latus.
+Sint quadrati numeri A B; et ipſius quidem A latus ſit C, ipſius vero B latus D. Dico inter ipſos A B vnum medium proportionalem cadere, et A ad B duplam proportionem habere eius, quam habet C ad D.
+numerus enim C multiplicans D faciat E: et quoniam A numerus quadratus eſt, cuius latus C; numerus C ſeipſum multiplicans fecit A. eadem ratione et D ſeipſum multiplicans fecit B. Quoniam igitur C vtrumque ipſorum C D multiplicans vtrumque A E fecit, vt C ad D, ita erit A ad E. Rurſus quoniam C multiplicans D ipſum E fecit; et D ſe ipſum multiplicans fecit B; duo numeri C D vnum, & eundem numerum D multiplicantes ipſos E B fecerunt. eſt igitur vt C ad D, ita E ad B. ſed vt C ad D, ita erat A ad E. ergo et vt A ad E, ita E ad B. inter numeros igitur A B vnus medius proportionalis E cadit. Dico et A ad B duplam habere proportionem eius, quam habet C ad D. Quoniam enim tres numeri proportionales ſunt A E B, habebit A ad B duplam proportionem eius, quam habet A ad E. vt autem A ad E, ita C ad D. ergo A ad B duplam proportionem habet eius, quam C latus habet ad latus D. quod oportebat demonſtrare.
+18. diffi.
+17. ſeptimi.
+11. ſeptimi.
+Diff. 19.
+THEOREMA X. PROPOSITIO. XII.
+Inter duôs numeros cubos duo medij proportionales cadunt, et cubus ad cubum triplam habet proportionem eius, quam latus habet ad latus.
+Sint numeri cubi A B; & ipſius quidem A latus ſit C, ipſius vero B latus D. Dico inter ipſos A B duos medios proportionales cadere; et numerum A ad B triplam habere proportionem eius, quam C habet ad D. numerus enim C ſe ipſum multiplicans faciat E; multiplicans vero D ipſum F faciat, et D ſe ipſum multiplicans fa
+
+
+SCAN 317 probability
+BASELINE
+merum. ergoAB insi BP longitudine est incommensurahilis, &BA plus potest,
+quàm AF quadrato rectr lineæ BF fibi incommensarabilis longitudine, quareAB
+Br rationales sunt potentia solum commensurabiles, a Al plus potrt, qimAr
+quadrato rectæ lineæ FB sibi longitudine incommensurabilia,
+L'E M M A.
+Si fint dug recte lineæ in proportione aliqua, erit vt recta linea ad
+rectam limeam, ita rectangulum duabus rectis lineis contentum ad quæ
+dratum minoris.
+.
+Sint duæ rectæ linex AB BC in proportione
+aliqua. Dicoyt AB ad BC, ita esse rectangulum
+AB RC ad quadratũ ex RC. describatur enim
+ex BG quadratum BDEC, & compleatur AD pa¬
+rallelogrammũ. manifestum est ut AB ad BC,ita
+esse A D parallelogrammum ad parallelogram¬
+mum BE. atque estA D quidem, quod AB BCcontinetur, est enim BCipsiBD
+æqualis. B E vero est quadratum ex B C. vt igitur AB ad BC; ita rectangulumex
+AB RC ad id, quod ex BC quadratum.quod demonstrarc oportebat.
+"
+PROBLEMA VIII. TROPOSITIO. XXXII.
+Inuenire duas medias potentia solum commensurabiles, quæ
+rationale contineant, ita ut maior plus possit, quàm minor quadra
+to rectæ lineæ sihi longitudine commensurabilis.
+. - Cinaues.
+..7
+"
+Eponaatur enim dax rarlonales
+potentia solum commensurabiles A
+R, ita vt A maior plus possit, quàm
+B minor, quadrato rectę lineę sibi lõ¬
+gitudine commensurabilis. & sit re¬
+ctangulo ex AB aquale quadratum,
+LLARÍE
+quod fit à recta linea C. medinm au
+tent est quòd ex AB. ergo & quadra
+tum ex E medium erit, & ipsa Cmę¬
+dia, at quadrato quod fit ex B ęquale sit rectagulum ex CD. rationale autem quod
+Exantod
+ex B. ergo & rectangului ex CD est rationdle. & quomiam est vt A ad B, ita rectan
+ti lamman
+gulum ex AB ad idiquód es B quadtatum, sed rectangulo qurdem ex Bæquale
+est quadratum ex E; quadrato autem ex B rquale -ectangulum ex CDeerit vt Αid
+B, ita quadratum ex Cad sd, quod ex CD rectangulum. Sed vt quadratum ex Cad
+rforui
+rectangulum es CD,ita tecta linea Cad ipsam D. vu igitur A ad B,ita Caad D.com
+19. huius.
+mensurabilis autem est Aipsi B potentia solum. ergo & Cipfi D potentia solũ est
+24. huim.
+commensur abilis, atque eft E media, media igitur & D. & quoniam est vt AadB,
+ita Cad D, & A plus potest, quàm B quadrato rectx lineg sibr commensurabilis lõ¬
+H.Auim
+gitudine; & & plus poterit, quàm D quadrato restx lineæ sibi longitudine commen
+surabilis. Ihiente lgitur silt duæ medie potentis solun cõmenftrabiles CD, quæ
+rationale continent, & Cplus potest quàm D quadrato rectæ lineæ sibi commensu
+rabifisdongitudine. Fhlliser autom ostender iaueniri posse duds medias poten¬
+na solum commonsurabiles,& continentes rationale, ita ut maior plus possit, quàm
+minor quadrato rectę lincę sibi incommensurabilis fongitudine, quãdo A plus pos
+sitoquàm E quadrató rectæ lines sbi longitudihitintomimensurabilis.
+"
+EDITION
+merum. ergo AB ipſi BF longitudine eſt incommenſurabilis. & BA plus poteſt, quàm AF quadrato rectæ lineæ BF ſibi incommenſurabilis longitudine. quare AB BF rationales ſunt potentia ſolum commenſurabiles, & AB plus poteſt, quàm AF quadrato rectæ lineæ FB ſibi longitudine incommenſurabilis.
+LEMMA.
+Si ſint duæ rectæ lineæ in proportione aliqua, erit vt recta linea ad rectam lineam, ita rectangulum duabus rectis lineis contentum ad quadratum minoris.
+Sint duæ rectæ lineæ AB BC in proportione aliqua. Dico vt AB ad BC, ita eſſe rectangulum ex AB BC ad quadratum ex BC. deſcribatur enim ex BC quadratum BDEC, & compleatur AD parallelogrammum. manifeſtum eſt vt AB ad BC, ita eſſe AD parallelogrammum ad parallelogrammum BE. atque eſt AD quidem, quod AB BC continetur; eſt enim BC ipſi BD æqualis. BE vero eſt quadratum ex BC. vt igitur AB ad BC, ita rectangulum ex AB BC ad id, quod ex BC quadratum. quod demonſtrare oportebat.
+[illegible]
+PROBLEMA VIII. PROPOSITIO. XXXII.
+Inuenire duas medias potentia ſolum commenſurabiles, quæ rationale contineant, ita ut maior plus poſſit, quàm minor quadrato rectæ lineæ ſibi longitudine commenſurabilis.
+ſolutio
+Exponantur enim duæ rationales potentia ſolum commenſurabiles AB, ita vt A maior plus poſſit, quàm B minor, quadrato rectæ lineæ ſibi longitudine commenſurabilis. & ſit rectangulo ex AB æquale quadratum, quod ſit à recta linea C. medium autem eſt quod ex AB. ergo & quadratum ex C medium erit, & ipſa C media, at quadrato quod ſit ex B æquale ſit rectangulum ex CD. rationale autem quod ex B, ergo & rectangulum ex CD eſt rationale: & quoniam eſt vt A ad B, ita rectangulum ex AB ad id, quod ex B quadratum, ſed rectangulo quidem ex AB æquale eſt quadratum ex C; quadrato autem ex B æquale rectangulum ex CD. erit vt A ad B, ita quadratum ex C ad id, quod ex CD rectangulum. Sed vt quadratum ex C ad rectangulum ex CD, ita recta linea C ad ipſam D: vt igitur A ad B, ita C ad D. commenſurabilis autem eſt A ipſi B potentia ſolum. ergo & C ipſi D potentia ſolum eſt commenſurabilis. atque eſt C media. media igitur & D. & quoniam eſt vt A ad B, ita C ad D, & A plus poteſt, quàm B quadrato rectæ lineæ ſibi commenſurabilis longitudine; & C plus poterit, quàm D quadrato rectæ lineæ ſibi longitudine commenſurabilis. Inuentæ igitur ſunt duæ mediæ potentia ſolum commenſurabiles CD, quæ rationale continent, & C plus poteſt quàm D quadrato rectæ lineæ ſibi commenſurabilis longitudine. ſimiliter autem oſtendetur, inueniri poſſe duas medias potentia ſolum commenſurabiles, & continentes rationale, ita ut maior plus poſſit, quàm minor quadrato rectæ lineæ ſibi incommenſurabilis longitudine, quando A plus poſſit, quàm B quadrato rectæ lineæ ſibi longitudine incommenſurabilis.
+11. huius.
+Ex antecedenti lemma.
+1. corol.
+10. huius.
+24. huius.
+15. huius.
+
+
+SCAN 534 probability
+BASELINE
+Ome lig̃t CF. Quonid̃ igitu FE perpê dioularit elt ad plodi pentagtai,
+crunt anguli AVF BVF CVFrecti; & ob id quadratim ex AF arquale dhobus quatrarir er
+AVVF.& quadraton ex BF pquale duobus ex BP VFAJrU quadrαιεYAF Est acquie
+quadrato ex BF,psi FS sit aequalis. ergo quadr Fqdm F
+simt aequalia, & dempto commimi quadrate ex FV, erit retipum quadratiu er degade
+reliquo ex VB, & recta lmea.AV ipsi VB aequalis. Eadem rarione & recta lues Ch aequaEr
+a tœuj.
+ostendetur ipsis AV VB ergoF est centrum circuli circa pentarumm lescripti. quod demonfira
+re oportebat.
+Perspicuum est eam perpendiculari occurrere, & cum ipsa rectur atigulum con
+-undecimi
+tinere INam cum friangulu FNV sit in vno plano, si resta linod à panlo Hdufia hzOturr¬
+ret per pendiculari, paralsela non esset ipsi NI,q cuim preradleip ieodem pla
+ne ex i5 diffinitinne primi libri. Oeturret autem per prudicul ari in pimstoz. durivirar aguhr
+NPFfIFrECTES Ex 3vndecimi, erit&HEFTECHE.
+H
+Manifestum est ipsas cum eadem perpendiculari rectos angulos continenc] Quo¬
+Omom:a. Hz dt paullit Mi WerιPPLAIE,RIFHAdHM.TedTtTII ld'AMATCa
+1sexu.
+GN.vt igin Fα ad ZF,ita FOad Gure Gz est parallela ipf XV; angalust CEF est pectio¬
+u-quinti.
+nompe iosit recto XV Fiuequalis. & dadem rationt ançulie XEF rostus erit-tM¬
+militer demonsttabitur angalos L2F MAF essortftæs.
+Ex quo perspmue constat pentagonum GHKLM in vno essc plano]er miœ ada
+cimi. nd̃ resta lined Fz tribus rectis lineis se so targentibw 26 EEn ad raffus am st
+stit.Si igitu reliquis icoscedri angulis eodem modo pentapons subtendemut in dato icosaedre do¬
+docaedrum descriptum erit."
+A-
+-1
+De quinque figurarum lateribus, & angulis.
+**341
+73
+Oportet autem scire, si quis interroget nos, quot latera icofae¬
+drum habeat, ita respon dendum esse.Patet icosaedrum contineri
+viginti triangulis, & vnumquodque triangulum ex tribus rectis li
+neis constare. multiplicabimus igitur viglnti triangula per nume
+rum laterum trianguli.fient sexaginta; cuius dimidium triginta, si
+militer autem & in dodet aedro.quoniam enim duodecim penta.
+gona dodecaedrum continent, & vnumquodque pentagonum hã
+bet quinque rectas lineas, multiplicabimus decies quinque, & e¬
+runt sexaginta, cuius rursus dimidium triginta. dimidium autem
+idcirco accipimus, quòd singula latera siue sit triangulum, siue pẽ
+tagonum, siue quadratum, vt in cubo, bis sumuntur. Eadem via, &
+ratione vtentes & in cubo, & in pyramide, & in octaedro latera
+1
+inueniemus. si vero singularum quinque figurarum anguli inue¬
+niendi sint, rursus eadem facientes partiemur per numerum plano
+rum, quæ vnum solidi angulum continent;vt quoniam incosaedri
+angulum continent quinque triangula, partiemur per quinque.
+erunt duodecim anguli in icosaedro, quoniam autem tria penta¬
+gona dodecaedri continent angulum, partiemnr pertria, & habe
+bimus angulos viginti in dodecaedro. similiter in reliquis figuris
+anguli inuenientur.
+7..- I. .224
+EDITION
+3. diff. undecimi.
+47. primi.
+& intelligãtur iunctæ AV BV CV. Quoniam igitur FV perpendicularis eſt ad planũ pentagoni, erunt anguli AVF BVF CVF recti; & ob id quadratum ex AF æquale duobus quadratis ex AV VF: & quadratum ex BF æquale duobus ex BV VF, ſed quadratum ex AF eſt æquale quadrato ex BF, quòd AF ipſi FB ſit æqualis. ergo quadrata ex AV VF quadratis ex BV VF ſunt æqualia, & dempto communi quadrato ex FV, erit reliquum quadratum ex AV æquale reliquo ex VB, & recta linea AV ipſi VB æqualis. Eadem ratione & recta linea CV æqualis oſtendetur ipſis AV VB. ergo V eſt centrum circuli circa pentagonum deſcripti. quod demonſtrare oportebat.
+9. tertij.
+G
+4. undecimi.
+Perſpicuum eſt eam perpendiculari occurrere, & cum ipſa rectum angulum continere] Nam cum triangulum FNV ſit in vno plano, ſi recta linea à puncto H ducta non occurreret perpendiculari, parallela non eſſet ipſi NV, quod non poteſt, ſunt enim parallelæ in eodem plano ex 35 diffinitione primi libri. Occurrat autem perpendiculari in puncto Z: quoniam igitur angulus NVF ſit rectus ex 3. diff. undecimi, erit ex 29 primi & HZF rectus.
+H
+2. ſexti.
+11. quinti.
+Manifeſtum eſt ipſas cum eadem perpendiculari rectos angulos continere] Quoniam enim HZ eſt parallela ipſi NV, erit vt FZ ad ZV, ita FH ad HN: ſed vt FZ ad ZV, ita FG ad GX: vt igitur FZ ad ZV, ita FG ad GX, quare GZ eſt parallela ipſi XV: angulus igitur GZF eſt rectus, nempe ipſi recto XVF æqualis. & eadem ratione angulus KZF rectus erit: ſimiliter demonſtrabitur angulos LZF MZF eſſe rectos.
+I
+K
+Ex quo perſpicue conſtat pentagonum GHKLM in vno eſſe plano] Ex quinta undecimi. nam recta linea FZ tribus rectis lineis ſe ſe tangentibus ZG ZH ZK ad rectos angulos inſiſtit. Si igitur reliquis icoſaëdri angulis eodem modo pentagona ſubtendemus in dato icoſaëdro dodecaëdrum deſcriptum erit.
+A
+De quinque figurarum lateribus, & angulis.
+Oportet autem ſcire, ſi quis interroget nos, quot latera icoſaëdrum habeat, ita reſpondendum eſſe. Patet icoſaëdrium contineri viginti triangulis, & vnumquodque triangulum ex tribus rectis lineis conſtare. multiplicabimus igitur viginti triangula per numerum laterum trianguli. fient ſexaginta; cuius dimidium triginta. ſimiliter autem & in dodecaëdro: quoniam enim duodecim pentagona dodecaëdrum continent, & vnumquodque pentagonum habet quinque rectas lineas, multiplicabimus decies quinque, & erunt ſexaginta, cuius rurſus dimidium triginta. dimidium autem idcirco accipimus, quòd ſingula latera ſiue ſit triangulum, ſiue pentagonum, ſiue quadratum, vt in cubo, bis ſumuntur. Eadem via, & ratione vtentes & in cubo, & in pyramide, & in octaëdro latera inueniemus. ſi vero ſingularum quinque figurarum anguli inueniendi ſint, rurſus eadem facientes partiemur per numerum planorum, quæ vnum ſolidi angulum continent; vt quoniam icoſaëdri angulum continent quinque triangula, partiemur per quinque. erunt duodecim anguli in icoſaëdro. quoniam autem tria pentagona dodecaëdri continent angulum, partiemur per tria, & habebimus angulos viginti in dodecaëdro. ſimiliter in reliquis figuris anguli inuenientur.
+
+
+SCAN 530 low_confidence_challenge
+BASELINE
+trtiidecimi libri.sed & EM est ęquæ¬
+lis. INs erit & reliqua MG reliqua¬
+NF gqualis: atque est KM aequαlirH
+N. trianguli igitur AMG duo laterxo
+MMK Equalia sion duobus lateribus
+FN NH triareddi HNF: & angule¬
+GME rectus est aequalis rette FNH¬
+ergo et basis Xo bast FH est aequalis.
+ruarsus. quoniam duo latera FX XH g¬
+quælia siut duobu HX,
+Er basis FH est acqualis basi GE, eria
+anR FKH aequalir agulω GHX¬
+& sut duobus rectis aequales. xter¬
+que igitur ipsortan est rectus, itemg re
+dti, qui ipsis OppONERtEr. eTgO HXFG
+rectangulum est. quod oportebũt de¬
+monftrarc.
+PROBLEMA III. PRO.
+POSITIO. III.
+In date cubo odtaedrum describere.
+Slt datus cubus ARCDEFGH: & sumantur
+A
+eentra insistentium quadrarorum KLMN.Dico
+KLMN quadratum esse, ducantur per KLMN
+1
+C parallele PO OX XT TP. Quoaiam igitur P
+O quidem dupla est ipsius Ok, XO autem du¬
+pla ipfius OL, suntque æquales PO OX, erunt
+&RO OLinter se xqualca, quadratum igitur
+ex KL duplum est quadrati ex OL.eadem ratio
+ne & quadratum ex Mi, duplum est quadrati
+r ex LX.ergo quadratum ex KL quadrato ex IM
+est æ quale, nquilaterum igisur est KLMN, & cã
+stat rectangulum esse. sumantur duo quadrara
+H
+RD Ed:iplorũque centraR S & iungantur RE RL EM RNES MN
+r perspicuum est triangula, quæ octaedrum efficiunt æquilattra esse. quod cade
+ratione demonstrabimus.
+.
+F. C. COMMENTARIVJ.
+Et sumãtur centra insistentium quadratorum ] videlicet quadrateme.
+A
+Co,centra autem quadratorum dicit centra circulorum, qui cirta quadrat describetur.
+Ducãtut per KLMN parallelę PO OX XT TPHHloc est ducats TO parallela aheræ
+E
+tri ipsaru D. CH:& OX pgrallela alterutri ipsaiAB HE, & sic mals.
+Quoniam igitur PO quidem dupla est ipsius Ok, XO autem dupla ipfiu Ol
+Contrion enun eas bifariom secat, vt monstrabitur.
+Sit quadratum ABCD, & ducantur diametri ACB
+D conuenientes in puncto E:per́ E ducatur Fo alte
+rutri ipsarum AD BC parallela. Dico FE ipsi EG equa
+lem esse.
+Auguluς ει FAE Est aequalis ogulo GCE, et agulusα
+LE
+EF magulo CEG:ad verticem enim simt. reliquus igitur resiquo
+aequalis, & triangalimm trimngulo sumile. quare MAE AAET,
+ita est cE, ad Eo:& permutando uf AIY ANEC, RA FEAdEG.
+EDITION
+tertijdecimi libri, ſed & BM eſt æqualis AN: erit & reliqua MG reliquæ NF æqualis: atque eſt KM æqualis HN. trianguli igitur KMG duo latera GM MK æqualia ſunt duobus lateribus FN NH trianguli HNF: & angulus GMK rectus eſt æqualis recto FNH. ergo et baſis KG baſi FH eſt æqualis. rurſus. quoniam duo latera FK KH æqualia ſunt duobus lateribus GH HK, & baſis FH eſt æqualis baſi GK; erit angulus FKH æqualis angulo GHK. & ſunt duobus rectis æquales. vterque igitur ipſorum eſt rectus, itemq; recti, qui ipſis opponuntur. ergo HKFG rectangulum eſt. quod oportebat demonſtrare.
+PROBLEMA III. PROPOSITIO. III.
+In dato cubo octaedrum deſcribere.
+A
+Sit datus cubus ABCDEFGH: & ſumantur centra inſiſtentium quadratorum KLMN. Dico
+B
+KLMN quadratum eſſe, ducantur per KLMN
+C
+parallelæ PO OX XT TP. Quoniam igitur PO quidem dupla eſt ipſius OK, XO autem dupla ipſius OL, ſuntque æquales PO OX; erunt
+D
+& KO OL inter ſe æquales. quadratum igitur
+E
+ex KL duplum eſt quadrati ex OL. eadem ratione & quadratum ex ML duplum eſt quadrati
+F
+ex LO. ergo quadratum ex KL quadrato ex LM eſt æquale. æquilaterum igitur eſt KLMN, & cõſtat rectangulum eſſe. ſumantur duo quadrata
+H
+BD FH: ipſorũque centra R S, & iungantur RK RL RM RN SK SL SM SN:
+K
+perſpicuum eſt triangula, quæ octaedrum efficiunt æquilatera eſſe. quod eadem ratione demonſtrabimus.
+F. C. COMMENTARIVS.
+A
+Et ſumãtur centra inſiſtentium quadratorum \] videlicet quadratorum EA FB GC HD; centra autem quadratorum dicit centra circulorum, qui circa quadrata deſcribuntur.
+B
+Ducãtur per KLMN parallelæ PO OX XT TP \] Hoc eſt ducatur PO parallela alterutri ipſarum DA GH: & OX parallela alterutri ipſarum AB HE, & ſic in alijs.
+C
+Quoniam igitur PO quidem dupla eſt ipſius OK, XO autem dupla ipſius OL, \] Centrum enim eas bifariam ſecat, vt monſtrabitur.
+D
+Sit quadratum ABCD, & ducantur diametri AC BD conuenientes in puncto E: perq; E ducatur FG alterutri ipſarum AD BC parallela. Dico FE ipſi EG æqualem eſſe.
+29. primi.
+15. primi.
+Angulus enim FAE eſt æqualis angulo GCE, et angulus AEF angulo CEG: ad verticem enim ſunt. reliquus igitur reliquo æqualis, & triangulum triangulo ſimile. quare vt AE ad EF, ita eſt CE, ad EG: & permutando vt AE ad EC, ita FE ad EG.
+
+
+SCAN 522 high_confidence_control
+BASELINE
+contenta AF OH daobus pentagonis sunt aqualia. & quoniam CH est daplaHc,
+erit contentum AF GH duplum eius, quod AF HC continetur, ergo duo rectan¬
+gula contenta AF HC sont equalia vni, quod continetur AF GH, & eorum quin¬
+tupla. decem igitur rectangula contenta AF HC sunt æqualia quinque, que AFCH
+continentur, hoc est duobus pentagonis. ergo quinque contenta AF HC vni pen¬
+V tagono funt æqualia quinque autem coutenta AF HC suat æqualiz ci, quod con¬
+tinetur AF BH, quontam B H quintupla est ipsius HC, & communis altitudo est
+AF. quod igrtur AF BII contiuetur uni pentagono est pquale.
+Hoc demonstrato nunc exponatur circulus cõ¬
+preheudens & dodecaedti pentagonum, & icosae¬
+dri triangulum in cadem sphgra descriptornm; &
+in cirtulo ABC describantut æquilateri pentagoni
+lateraBA AC: & iungatur BC. sumatur præterea
+cireuli centrum E, & iuncta AE ad F producaturi
+sit́; AE quidem dupla ipsius EG, KC vero ipsius
+CH tripla: & per G ipsi AF ad rectos angulos du¬
+Ocatur DM. ergo DM est latus trianguli æquilateri,
+P & æquilaterum est ADM triangulum. & quoniam
+Qrectangulum quidem contentum AG BH’est equa
+le pentagono, contentum vero AG D æquale triangulo ADM, erit vt rectangulum
+Rcontentum AC BHad rectangulum AGD, ita pentagonum ad triangulum. vt au
+S tem rectangulum contentum AG BII ad restangulum ACD, ita BHad DG. & Mt
+igitur duodecim BH ad viginti DG, ita duodecim pentagona ad viginti triangu¬
+T la hoc est dodecaedri superficies ad superficiem icosaedri. & duodecim quide BH
+sunt decemB C: etenim BH quintupla est ipsis HC, &CipH sextupla:
+idco duodecim BH sunt æquales decem BCtviginti autem DG sunt decem DM¬
+V dupla enim est D M ipsius D G. vt igitur decem EC ad decem DM, hoc est vt BC
+Y adDM, ita dodecedri superficies ad superficiem icosaedri, atque est BC quidem
+cubi latu H vero latus icosnedri. & vtigitur dodemedri superficies ad superfi¬
+ciem icosaedri, i RC ad DM, hoc est cubi latus ad latus icosacdri.
+F.C. COMMENTARIVS.
+A
+Quoniam enim vtraque simul EB BC extrema, ac mediz ratione secta maior
+portio est EBJEx nona tertijdecimi
+Et est vtriusque dimidis EO] Er prima bum.
+Ipfius vero BE dimidia EF] EXyS, quae nos demonstrauimet ad finen pronae balm.
+Erit & ipsius EF extrema, ac media ratione sectæ maibr portio EFJEY I5 quintà
+E
+Est autem & iplus H extrema, se media rarions sectæ maior poruo CA, vt in do
+*
+E
+decaodro ostensum fuit ]In17 tertijdecimi.
+Vt igitur Had CA, ita est CE ad EF. JHoc autem ita esse ad smom buius libri denœ¬
+F
+strabiter.
+Ideoque contentum H FE est equale ei, quou CA EG conunetur ]er 16 serui.
+Et quoniam est vt Had CD, ita quot continetur H EF ad contentum CD FFI
+H
+Ex primi sexti¬
+Ei vero quod H EF comtinetur est oquale contantum GA EC] Quod prarie de
+K
+monstratum fuit.
+Hoc est vt dodecaedri superficles ad superficiem icosaedri, ita H ad CD ] sωε¬
+L
+rius exim demonstratum est vt dodecaedri superficies ad siperficiem icosaedri, ix esse quod can¬
+tinetur C. EGadid, qACD EF daMhειw.
+Contentum autem AD BG est duo triangnla vtABD]Hoc sst camtet.AD BC
+M
+est aequale duobus triangulis. IRD. est enm lr iaguli.ED dupla ex AI primi libri¬
+N. Quinque autem contenta AF HC sunt ęqualia ei, quod continetur AF BH, quo
+niam BH est quintupla ipsius HCiet communis altitudo est AF IE* prima sexii.
+EDITION
+contenta AF GH duobus pentagonis ſunt æqualia. & quoniam GH eſt dupla HC, erit contentum AF GH duplum eius, quod AF HC continetur. ergo duo rectangula contenta AF HC ſunt æqualia vni, quod continetur AF GH, & eorum quintupla, decem igitur rectangula contenta AF HC ſunt æqualia quinque, quæ AF GH continentur, hoc eſt duobus pentagonis. ergo quinque contenta AF HC vni pentagono ſunt æqualia. quinque autem contenta AF HC ſunt æqualia ei, quod continetur AF BH, quoniam BH quintupla eſt ipſius HC, & communis altitudo eſt AF. quod igitur AF BH continetur vni pentagono eſt æquale.
+Hoc demonſtrato nunc exponatur circulus comprehendens & dodecaedri pentagonum, & icoſaedri triangulum in eadem ſphæra deſcriptorum; & in circulo ABC deſcribantur æquilateri pentagoni latera BA AC: & iungatur BC. ſumatur præterea circuli centrum E, & iuncta AE ad F producatur: ſitq; AE quidem dupla ipſius EG; KC vero ipſius CH tripla: & per G ipſi AF ad rectos angulos ducatur DM. ergo DM eſt latus trianguli æquilateri; & æquilaterum eſt ADM triangulum. & quoniam rectangulum quidem contentum AG BH eſt æquale pentagono, contentum vero AGD æquale triangulo ADM; erit vt rectangulum contentum AG BH ad rectangulum AGD, ita pentagonum ad triangulum. vt autem rectangulum contentum AG BH ad rectangulum AGD, ita BH ad DG. & vt igitur duodecim BH ad viginti DG, ita duodecim pentagona ad viginti triangula, hoc eſt dodecaedri ſuperficies ad ſuperficiem icoſaedri. & duodecim quidem BH ſunt decem BC: etenim BH quintupla eſt ipſius HC; & BC ipſius CH ſextupla: ideoq; duodecim BH ſunt æquales decem BC; viginti autem DG ſunt decem DM; dupla enim eſt DM ipſius DG. vt igitur decem BC ad decem DM, hoc eſt vt BC ad DM, ita dodecaedri ſuperficies ad ſuperficiem icoſaedri. atque eſt BC quidem cubi latus, DM vero latus icoſaedri. & vt igitur dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita BC ad DM, hoc eſt cubi latus ad latus icoſaedri.
+N
+O
+P
+Q
+R
+S
+T
+V
+X
+F. C. COMMENTARIVS.
+A
+Quoniam enim vtraque ſimul EB BC extrema, ac media ratione ſecta maior portio eſt EB] Ex nona tertijdecimi.
+B
+Et eſt vtriuſque dimidia EG] Ex prima huius.
+C
+Ipſius vero BE dimidia EF] Ex ijs, quæ nos demonſtrauimus ad finem primæ huius.
+D
+Erit & ipſius EF extrema, ac media ratione ſectæ maior portio EF] Ex 15 quinti.
+E
+Eſt autem & ipſius H extrema, ac media ratione ſectæ maior portio CA, vt in dodecaedro oſtenſum fuit] In 17 tertijdecimi.
+F
+Vt igitur H ad CA, ita eſt GE ad EF.] Hoc autem ita eſſe ad finem huius libri demonſtrabitur.
+G
+Ideoque contentum H FE eſt æquale ei, quod CA EG continetur] Ex 16 ſexti.
+H
+Et quoniam eſt vt H ad CD, ita quod continetur H EF ad contentum CD EF] Ex prima ſexti.
+K
+Ei vero quod H EF continetur eſt æquale contentum CA EG] Quod proxime demonſtratum fuit.
+L
+Hoc eſt vt dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita H ad CD] Superius enim demonſtratum eſt vt dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita eſſe quod continetur CA EG ad id, quod CD EF continetur.
+M
+Contentum autem AD BG eſt duo triangula vt ABD] Hoc eſt contentum AD BG eſt æquale duobus triangulis ABD. eſt enim trianguli ABD duplum ex 41 primi libri.
+N
+Quinque autem contenta AF HC ſunt æqualia ei, quod continetur AF BH, quoniam BH eſt quintupla ipſius HC: & communis altitudo eſt AF] Ex prima ſexti.

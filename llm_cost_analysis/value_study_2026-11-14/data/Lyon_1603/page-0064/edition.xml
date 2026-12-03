@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">C. DIBVADII&#xA;IN&#xA;GEOMETRIAM EVCLIDIS&#xA;prioribus sex Elementorum&#xA;libris comprehensam&#xA;Demonstratio Numeralis.&#xA;&#xA;Ad&#xA;CHRISTIANVM FRIIS&#xA;Cancellarium Regium.&#xA;&#xA;Mathematica non à mole sed&#xA;rationum commoda clarè solum.&#xA;Diuinæ est scientiæ lumen,&#xA;bonitatis opus, animi &amp; mentis.</title>
+            <title type="short">In geometriam Euclidis prioribus sex Elementorum libris comprehensam Demonstratio linealis Numeralis</title>
+            <title type="translated" xml:lang="en">Of C. DYBVAD&#xA;ON&#xA;THE GEOMETRY OF EUCLID,&#xA;contained in the first six books of the Elements,&#xA;A Numerical Demonstration.&#xA;&#xA;Addressed to&#xA;CHRISTIAN FRIIS,&#xA;Royal Chancellor.&#xA;&#xA;Mathematics is not great by bulk but&#xA;by the clarity of well-ordered reasoning.&#xA;It is the light of divine knowledge,&#xA;a work of goodness, of soul and of mind.</title>
+            <editor>Christoffer Dybvad</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Lyon</pubPlace>
+            <date when="1603">1603</date>
+            <publisher>Johannes Janssonius</publisher>
+            <p>Imprint: LVGDVNI BATAVORVM,&#xA;Ex Typographeio Christophori Guyotij.&#xA;Impensis Ioannis Ioannidis Bibliopolae Armenensis.&#xA;CIƆ. IƆ. C. III.</p>
+            <p xml:lang="en">Imprint translation: At Lyon,&#xA;From the press of Christophorus Guyotius.&#xA;At the expense of Ioannes Ioannides, bookseller of Armenia.&#xA;1613.</p>
+            <p>Digital scan: https://www.google.com/books/edition/C_Dibuadij_In_geometriam_Euclidis_priori/BUdYGbg_Vm4C</p>
+            <p>Digital scan: https://gdz.sub.uni-goettingen.de/id/PPN618673253</p>
+            <p>Digital scan: https://archive.org/details/bub_gb_BUdYGbg_Vm4C</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Lyon_1603</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Christophorus Guyotius was the Typographer. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, dotted_lines</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/C_Dibuadij_In_geometriam_Euclidis_priori/BUdYGbg_Vm4C</note>
+            <note type="shelfmark[0].titlePageImg">Lyon_1603_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://gdz.sub.uni-goettingen.de/id/PPN618673253</note>
+            <note type="shelfmark[1].titlePageImg">lyon_1603_tp_vpsa0q.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://archive.org/details/bub_gb_BUdYGbg_Vm4C</note>
+            <note type="shelfmark[2].titlePageImg">lyon_1603_tp_b1nt34.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="64"></pb>
+      <div type="transcription" n="64">
+        <ab xml:id="transcription_anon_blk_page_64_1" type="running-title">
+          <l xml:id="line_page_64_1_1">LIBER IV.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_64_2" type="page-number">
+          <l xml:id="line_page_64_2_1">47</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_64_3" type="diagram">
+          <l xml:id="line_page_64_3_1">circle with centre A; horizontal lines KL and MN, with midpoints O and P; line APN</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_64_4" type="header3">
+          <l xml:id="line_page_64_4_1">Circumſcriptum quintidecanguli latus in numeris ſurdis exhibere.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_64_5" type="paragraph">
+          <l xml:id="line_page_64_5_1">Sit KL inſcripti xv goni latus, MN vero circumſcripti. Si de OL quadrat.m, à quadrato de AL radio auferatur, relinquetur, radice eruta quadrato reliquo, OA. Eſt ergo ut AO ad OL, ita AP ad PN. praxis in numeris ſequitur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_64_6" type="calculation">
+          <l xml:id="line_page_64_6_1">KL    √.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_2"></l>
+          <l xml:id="line_page_64_6_3">      √.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_4">OL    ───────────────────────────────</l>
+          <l xml:id="line_page_64_6_5">                     2</l>
+          <l xml:id="line_page_64_6_6"></l>
+          <l xml:id="line_page_64_6_7">Quadrat. AL.       ¼</l>
+          <l xml:id="line_page_64_6_8"></l>
+          <l xml:id="line_page_64_6_9">                    1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_10">Quadrat. OL        ──────────────────────────────</l>
+          <l xml:id="line_page_64_6_11">                                  4</l>
+          <l xml:id="line_page_64_6_12"></l>
+          <l xml:id="line_page_64_6_13">                    −¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_14">Quadrat. AO        ──────────────────────────────</l>
+          <l xml:id="line_page_64_6_15">                                  4</l>
+          <l xml:id="line_page_64_6_16"></l>
+          <l xml:id="line_page_64_6_17">                    √.−¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_18">AO                  ─────────────────────────────</l>
+          <l xml:id="line_page_64_6_19">                                  2</l>
+          <l xml:id="line_page_64_6_20"></l>
+          <l xml:id="line_page_64_6_21">vt AO.               ad                  OL                 ita AP.</l>
+          <l xml:id="line_page_64_6_22"></l>
+          <l xml:id="line_page_64_6_23">√.−¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄      √.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄</l>
+          <l xml:id="line_page_64_6_24">─────────────────────────────        ───────────────────────────────</l>
+          <l xml:id="line_page_64_6_25">              2                                      2</l>
+          <l xml:id="line_page_64_6_26"></l>
+          <l xml:id="line_page_64_6_27">
+            <gap ana="illegible">[illegible]</gap>
+          </l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

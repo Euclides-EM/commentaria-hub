@@ -1,0 +1,32 @@
+{
+  "local_head": "03525b0048edc953386f0cd784f4063895a997af",
+  "deployed_revision": "Unverified",
+  "files": [
+    {
+      "source_path": "ocrflow/pkg/tei/from_alto.go",
+      "snapshot_path": "implementation_sources/from_alto.go.txt",
+      "sha256": "b7db003bc2233f80e6c863fe49f387a7f74adef193ee0b24658a716c4dcebcbe"
+    },
+    {
+      "source_path": "ocrflow/pkg/tei/build_standoff.go",
+      "snapshot_path": "implementation_sources/build_standoff.go.txt",
+      "sha256": "0a96cd2a6856656c06d5ffd40d5b4363ee69d5b299d0db1926dde98a01c58e75"
+    },
+    {
+      "source_path": "ocrflow/pkg/formatcov/alto2markdown.go",
+      "snapshot_path": "implementation_sources/alto2markdown.go.txt",
+      "sha256": "025c6b15d226ec51abd4652472ee1b868ab5838f111ff147a0d7c68ad1d881bc"
+    },
+    {
+      "source_path": "ocrflow/pkg/transcriptioncorrector/sources.go",
+      "snapshot_path": "implementation_sources/sources.go.txt",
+      "sha256": "0e19cd4ab0080c0d4853f0a405af48090e9c3e303fcc0af4a0a8c118ab72ad37"
+    },
+    {
+      "source_path": "ocrflow/internal/service/annotation_tei.go",
+      "snapshot_path": "implementation_sources/annotation_tei.go.txt",
+      "sha256": "1b109892ba35fa65a14335345fa4b52315d067333670ac70aa46506a0f537f6c"
+    }
+  ],
+  "finding": "Local BuildTEIFromALTO flattens lines and sorts by VPOS then HPOS; live TEI has matching interleaved source-block IDs. ALTOToMarkdown used by corrector preserves blocks. This is an export-order confound, not isolated LLM recognition benefit."
+}

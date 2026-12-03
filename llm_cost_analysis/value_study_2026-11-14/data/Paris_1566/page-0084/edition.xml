@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA GEOMETRICA, LIBRIS XV. AD GERMANAM&#xA;GEOMETRIAE INTELligentiam è diuersis lapsibus temporis iniuria contractis restituta, adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. His accessit decimus sextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus, tum etiam cœptum opusculum de Com-positis regularibus solidis planè peragendum. AVTHORE Francisco Flussate Candalla. AD Carolum IX. Christianissimum Galliarum Regem.</title>
+            <title type="short">Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV</title>
+            <title type="translated" xml:lang="en">THE ELEMENTS OF GEOMETRY BY THE MOST FAMOUS MATHEMATICIAN EUCLID OF MEGARA, IN FIFTEEN BOOKS. RESTORED TO THE TRUE UNDERSTANDING OF GEOMETRY FROM VARIOUS ERRORS CONTRACTED THROUGH THE INJURY OF TIME, WITH ADDITIONS BEYOND THE EXPECTATION OF THE ELDERS, WHICH HAVE HITHERTO BEEN LACKING, OF THE COMPARISONS AND INSCRIPTIONS OF REGULAR SOLIDS. TO THIS IS ADDED A SIXTEENTH BOOK, ON THE COMPARISONS OF REGULAR SOLIDS INSCRIBED WITHIN EACH OTHER, AND ALSO A BEGUN WORK ON THE COMPLETION OF REGULAR COMPOSITE SOLIDS. BY THE AUTHOR Francis Flussate Candalla. TO Charles IX, THE MOST CHRISTIAN KING OF THE FRANKS.</title>
+            <editor>François de Foix-Candale</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Johann Royer</publisher>
+            <p>Imprint: PARISIIS, Apud Iohannem Royerium typographum Regium. Ex iussu &amp; priuilegio Regis. 1566.</p>
+            <p xml:lang="en">Imprint translation: PARIS, At John Royer, Royal Printer. By order &amp; privilege of the King. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb11199175</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">scans show two different editions, although seems like same text</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1566_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb11199175</note>
+            <note type="shelfmark[1].titlePageImg">Paris_1566_tp_alt.png</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].scan">https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="84"></pb>
+      <div type="transcription" n="84">
+        <ab xml:id="transcription_anon_blk_page_84_1" type="running-title">
+          <l xml:id="line_page_84_1_1">LIBER TERTIVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_2" type="page-number">
+          <l xml:id="line_page_84_2_1">30</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_3" type="paragraph">
+          <l xml:id="line_page_84_3_1">(per 47 primi) æquale quadratis DZ ZE, ſed quadratis DZ, ZE æqualia ſunt quadrata DB, BE, cùm ſint vtraque æqualia ei quod ex DE, per 47 primi, quod igitur ſub AD, DG cum quadrato GE (hoc eſt BE ex centro ſibi æquali) æquum erit quadratis DB, BE, commune autem tollatur ex BE quadratũ. Sequetur rectangulum ſub tota AD ſecante &amp; parte DG extrinſecus ſumpta contentum, æquum eſſe ei quod fit ex DB tangente quadrato. Si itaque extra circulum ſumatur ſignum ab eo, &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_84_4_1">Propoſitio trigeſimaſeptima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_5" type="header2">
+          <l xml:id="line_page_84_5_1">Propoſitio trigeſimaſeptima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_6" type="paragraph">
+          <l xml:id="line_page_84_6_1">Si extra circulum ſumatur aliquod in plano ſignũ, &amp; ab eo in circulum duæ incidant rectæ, quarum altera circulũ ſeccet, altera verò incidat. Sit autẽ quod fit ſub tota ſecante &amp; extrinſecus ſumpta eius parte, æquale ei quod fit ex incidente, incidens circulum tanget.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_7" type="paragraph">
+          <l xml:id="line_page_84_7_1">Sumatur extra circulum ABE aliquod ſignum D in eodem plano, à quo duæ procedant ad circulum rectæ, quarum altera ſcilicet DGA circulum ſeccet, altera verò DBA incidat. Sit autẽ quod ſub tota AD &amp; eius parte extrinſecus ſumpta DG rectangulum, æquum ei quod fit ex DB incidente quadrato: Dico ipſam DB incidentem, circulum tangere, ſuſcipiatur (per primam huius) circuli centrum Z. A dato verò ſigno D tangens ducatur DE, per 17 huius, coniunctis ZB, ZD, ZE. Cùm autem rectangulum comprehenſum ſub AD, DG æquum ſit (per hyppotheſim) quadrato quod fit ex DB incidente, &amp; (per præcedentem) æquum ſit quadrato DE tangentis, ipſæ DB, DE erunt æquales. Quia verò bina DB, BZ binis DE, EZ ſunt æquales, baſis autem communis, angulus DBZ angulo DEZ recto æquus erit, per 8 primi. Rectus igitur erit DBZ angulus, &amp; proinde ad extremum diametri BZ rectos efficiens DB incidens, circulum tanget, per coroll. 16 huius. Si itaque extra circulum ſumatur aliquod ſignum, &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_8" type="diagram">
+          <l xml:id="line_page_84_8_1">circle ABE with exterior point D, lines DGA, DB, DE and DZ, centre Z, and radii ZB and ZE</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_9" type="header3">
+          <l xml:id="line_page_84_9_1">Corollarium.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_10" type="paragraph">
+          <l xml:id="line_page_84_10_1">Si à ſigno extra circulum ſumpto, plures rectæ circulum ſecuerint, rectangula comprehenſa ſub ſingulis &amp; earum parte extrinſecus ſumpta, erunt ſibi inuicem æqualia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_84_11" type="paragraph">
+          <l xml:id="line_page_84_11_1">Nam quodlibet eorum, quadrato quod fit à tangente æquum oſtenditur, inſuper à quouis ſigno binæ tangentes, in circulum ductæ ſibi inuicem ſunt æquales. Cùm ſint ſingularum quadrata, æqualia rectangulo ſub tota ſecante, &amp; eius parte extrinſeca ſumpta.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

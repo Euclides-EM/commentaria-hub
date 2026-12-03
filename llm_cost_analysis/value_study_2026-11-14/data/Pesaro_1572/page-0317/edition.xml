@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="317"></pb>
+      <div type="transcription" n="317">
+        <ab xml:id="transcription_anon_blk_page_317_1" type="running-title">
+          <l xml:id="line_page_317_1_1">EVCLID. ELEMENT.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_2" type="page-number">
+          <l xml:id="line_page_317_2_1">146</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_3" type="paragraph">
+          <l xml:id="line_page_317_3_1">merum. ergo AB ipſi BF longitudine eſt incommenſurabilis. &amp; BA plus poteſt, quàm AF quadrato rectæ lineæ BF ſibi incommenſurabilis longitudine. quare AB BF rationales ſunt potentia ſolum commenſurabiles, &amp; AB plus poteſt, quàm AF quadrato rectæ lineæ FB ſibi longitudine incommenſurabilis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_4" type="header3">
+          <l xml:id="line_page_317_4_1">LEMMA.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_5" type="subhead">
+          <l xml:id="line_page_317_5_1">Si ſint duæ rectæ lineæ in proportione aliqua, erit vt recta linea ad rectam lineam, ita rectangulum duabus rectis lineis contentum ad quadratum minoris.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_6" type="paragraph">
+          <l xml:id="line_page_317_6_1">Sint duæ rectæ lineæ AB BC in proportione aliqua. Dico vt AB ad BC, ita eſſe rectangulum ex AB BC ad quadratum ex BC. deſcribatur enim ex BC quadratum BDEC, &amp; compleatur AD parallelogrammum. manifeſtum eſt vt AB ad BC, ita eſſe AD parallelogrammum ad parallelogrammum BE. atque eſt AD quidem, quod AB BC continetur; eſt enim BC ipſi BD æqualis. BE vero eſt quadratum ex BC. vt igitur AB ad BC, ita rectangulum ex AB BC ad id, quod ex BC quadratum. quod demonſtrare oportebat.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_7" type="diagram">
+          <l xml:id="line_page_317_7_1">rectangle labelled A, B, C, D, and E</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_8" type="margin">
+          <l xml:id="line_page_317_8_1">
+            <gap ana="illegible">[illegible]</gap>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_9" type="header2">
+          <l xml:id="line_page_317_9_1">PROBLEMA VIII. PROPOSITIO. XXXII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_10" type="subhead">
+          <l xml:id="line_page_317_10_1">Inuenire duas medias potentia ſolum commenſurabiles, quæ rationale contineant, ita ut maior plus poſſit, quàm minor quadrato rectæ lineæ ſibi longitudine commenſurabilis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_11" type="margin">
+          <l xml:id="line_page_317_11_1">ſolutio</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_12" type="paragraph">
+          <l xml:id="line_page_317_12_1">Exponantur enim duæ rationales potentia ſolum commenſurabiles AB, ita vt A maior plus poſſit, quàm B minor, quadrato rectæ lineæ ſibi longitudine commenſurabilis. &amp; ſit rectangulo ex AB æquale quadratum, quod ſit à recta linea C. medium autem eſt quod ex AB. ergo &amp; quadratum ex C medium erit, &amp; ipſa C media, at quadrato quod ſit ex B æquale ſit rectangulum ex CD. rationale autem quod ex B, ergo &amp; rectangulum ex CD eſt rationale: &amp; quoniam eſt vt A ad B, ita rectangulum ex AB ad id, quod ex B quadratum, ſed rectangulo quidem ex AB æquale eſt quadratum ex C; quadrato autem ex B æquale rectangulum ex CD. erit vt A ad B, ita quadratum ex C ad id, quod ex CD rectangulum. Sed vt quadratum ex C ad rectangulum ex CD, ita recta linea C ad ipſam D: vt igitur A ad B, ita C ad D. commenſurabilis autem eſt A ipſi B potentia ſolum. ergo &amp; C ipſi D potentia ſolum eſt commenſurabilis. atque eſt C media. media igitur &amp; D. &amp; quoniam eſt vt A ad B, ita C ad D, &amp; A plus poteſt, quàm B quadrato rectæ lineæ ſibi commenſurabilis longitudine; &amp; C plus poterit, quàm D quadrato rectæ lineæ ſibi longitudine commenſurabilis. Inuentæ igitur ſunt duæ mediæ potentia ſolum commenſurabiles CD, quæ rationale continent, &amp; C plus poteſt quàm D quadrato rectæ lineæ ſibi commenſurabilis longitudine. ſimiliter autem oſtendetur, inueniri poſſe duas medias potentia ſolum commenſurabiles, &amp; continentes rationale, ita ut maior plus poſſit, quàm minor quadrato rectæ lineæ ſibi incommenſurabilis longitudine, quando A plus poſſit, quàm B quadrato rectæ lineæ ſibi longitudine incommenſurabilis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_13" type="diagram">
+          <l xml:id="line_page_317_13_1">four horizontal lines labelled A, C, B, and D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_14" type="margin">
+          <l xml:id="line_page_317_14_1">11. huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_15" type="margin">
+          <l xml:id="line_page_317_15_1">Ex antecedenti lemma.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_16" type="margin">
+          <l xml:id="line_page_317_16_1">1. corol.</l>
+          <l xml:id="line_page_317_16_2">10. huius.</l>
+          <l xml:id="line_page_317_16_3">24. huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_17" type="margin">
+          <l xml:id="line_page_317_17_1">15. huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_18" type="signature">
+          <l xml:id="line_page_317_18_1">Oo 2</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_317_19" type="catchword">
+          <l xml:id="line_page_317_19_1">F. C.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

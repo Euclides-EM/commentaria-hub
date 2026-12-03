@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">THE ELEMENTS OF GEOMETRIE of the most auncient Philosopher EVCLIDE of Megara. Faithfully (now first) translated into the Englishe toung, by H. Billingsley, Citizen of London. Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age. With a very fruitfull Præface made by M. I. Dee, specifying the chiefe Mathematicall Sciences, what they are, and wherunto commodious: where, also, are disclosed certaine new Secrets Mathematicall and Mechanicall, vntill these our daies, greatly missed.</title>
+            <title type="short">The elements of geometrie of the most ancient philosopher Euclide of Megara</title>
+            <editor>Henry Billingsley</editor>
+            <editor>John Dee</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>London</pubPlace>
+            <date when="1570">1570</date>
+            <publisher>John Daye</publisher>
+            <p>Imprint: Imprinted at London by Iohn Daye.</p>
+            <p>Colophon: AT LONDON Printed by Iohn Daye, dwelling ouer Aldersgate beneath Saint Martins. These Bookes are to be solde at his shop vnder the gate. 1570.</p>
+            <p>Digital scan: https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">London_1570</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">english</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">London_1570_tp.png</note>
+            <note type="shelfmark[0].copyright">Public domain. The Library considers that this work is no longer under copyright protection</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="191"></pb>
+      <div type="transcription" n="191">
+        <ab xml:id="transcription_anon_blk_page_191_1" type="running-title">
+          <l xml:id="line_page_191_1_1">of Euclides Elementes.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_2" type="page-number">
+          <l xml:id="line_page_191_2_1">Fol. 63.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_3" type="paragraph">
+          <l xml:id="line_page_191_3_1">ber 
+            <hi rend="italic">IK</hi>. Now foraſmuch as, 
+            <hi rend="italic">AB</hi> multiplying the number 
+            <hi rend="italic">C</hi> produced the number 
+            <hi rend="italic">F</hi>: therefore the number 
+            <hi rend="italic">C</hi> meaſureth the number 
+            <hi rend="italic">F</hi> by the vnities which are in the number 
+            <hi rend="italic">AB</hi>. And by the ſame reaſon may be proued that the number 
+            <hi rend="italic">C</hi> doth alſo meaſure the number 
+            <hi rend="italic">GH</hi>, by the vnities which are in the number 
+            <hi rend="italic">AD</hi>, and that it doth meaſure the number 
+            <hi rend="italic">HI</hi> by the vnities which are in the nũber 
+            <hi rend="italic">DF</hi> and finally that it meaſureth the number 
+            <hi rend="italic">IK</hi> by the vnities which are in the number 
+            <hi rend="italic">EB</hi>. Wherefore the nũber 
+            <hi rend="italic">C</hi> meaſureth the whole number 
+            <hi rend="italic">GK</hi> by the vnities which are in the number 
+            <hi rend="italic">AB</hi>. But it before meaſured the number 
+            <hi rend="italic">F</hi> by the vnities which are in the number 
+            <hi rend="italic">AB</hi>, wherefore either of theſe numbers 
+            <hi rend="italic">F</hi> and 
+            <hi rend="italic">GK</hi> is equemultiplex to the number 
+            <hi rend="italic">C</hi>. But numbers which are equemultiplices to one &amp; the ſelfe ſame numbers are equall the one to the other (by the 6. definition). Wherefore the number 
+            <hi rend="italic">F</hi> is equall to the number 
+            <hi rend="italic">GK</hi>. But the number 
+            <hi rend="italic">F</hi> is the ſuperficiall number produced of the multiplication of the nũber 
+            <hi rend="italic">C</hi> into the number 
+            <hi rend="italic">AB</hi>: and the number 
+            <hi rend="italic">GK</hi> is compoſed of the ſuperficiall numbers produced of the multiplication of the nũber 
+            <hi rend="italic">C</hi> not deuided into euery one of the numbers 
+            <hi rend="italic">AD</hi>, 
+            <hi rend="italic">DE</hi>, and 
+            <hi rend="italic">EB</hi>. If therefore there be two numbers geuen and the one of them be deuided &amp;c. Which was required to be proued.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_4" type="header2">
+          <l xml:id="line_page_191_4_1">The 2. Theoreme. The 3. Propoſition,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_5" type="paragraph">
+          <l xml:id="line_page_191_5_1">
+            <hi rend="italic">If a right line be deuided by chaunce, the rectangles figures which are comprehended vnder the whole and euery one of the partes, are equall to the ſquare whiche is made of the whole.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_6" type="paragraph">
+          <l xml:id="line_page_191_6_1">
+            <hi rend="italic">
+              <hi rend="dropcap lines=4 style=decorated decoration=interlaced letter on a crosshatched ground">S</hi>Vppoſe that the right line AB be by chaunſe deuided in the point C. Then I ſay that the rectangle figure comprehended vnder AB and BC together with the rectangle comprehended vnder AB and AC is equall vnto the ſquare made of AB. Deſcribe (by the 46. of the firſt) vpon AB a ſquare ADEB: and (by the 31. of the firſt) by the point C draw a line parallel vnto either of theſe lines AD and BE, and let the ſame be CF.
+            </hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_7" type="diagram">
+          <l xml:id="line_page_191_7_1">rectangle ADEB divided by the vertical line CF, labelled A, C, B above and D, F, E below</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_8" type="margin">
+          <l xml:id="line_page_191_8_1">
+            <hi rend="italic">Conſtruction.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_9" type="margin">
+          <l xml:id="line_page_191_9_1">
+            <hi rend="italic">Demonſtratiõ</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_10" type="paragraph">
+          <l xml:id="line_page_191_10_1">
+            <hi rend="italic">Now is the parallelogramme AE equall to the parallelogrammes AF and CE, by the firſt of this booke. But AE is the ſquare made of AB. And AF is the rectangle parallelogramme comprehended vnder the lines BA and AC: for it is comprehended vnder the lines DA and AC: but the line AD is equall vnto the line AB. And like wiſe the parallelogramme CE is equall to that which is contayned vnder the lynes AB and BC: for the line BE is equall vnto the line AB. Wherfore that which is contayned vnder BA and AC together with that which is contayned vnder the lines AB and BC, is equall to the ſquare made of the line AB. If therefore a right line be deuided by chaunce, the rectãgle figures which are comprehended vnder the whole, and euery one of the partes, are equall to the ſquare which is made of the whole: which was required to be demonſtrated.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_11" type="header3">
+          <l xml:id="line_page_191_11_1">An other demonſtration of Campane.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_12" type="signature">
+          <l xml:id="line_page_191_12_1">R iii.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_191_13" type="catchword">
+          <l xml:id="line_page_191_13_1">Sup-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

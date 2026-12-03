@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, &amp; Latinè. Cui accesserunt Scholia, in quibus quæ ad percipi-enda Geometriæ Elementa spectant, breuiter &amp; dilucidè explicantur, authore Cunrado Dasypodio, Scholæ Argentinensis professore.</title>
+            <title type="short">Euclidis quindecim Elementorum Geometriae primum</title>
+            <title type="translated" xml:lang="en">EUCLID&#39;S FIFTEEN ELEMENTS, FROM THE COMMENTARIES OF THEON, the first. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: from Theon&#39;s Commentaries in Greek, &amp; Latin. To which have been added Scholia, in which those things pertaining to the understanding of the Elements of Geometry are briefly &amp; clearly explained, by the author Conrad Dasypodius, professor of the Strasbourg School.</title>
+            <editor>Conrad Dasypodius</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1564">1564</date>
+            <publisher>Christian Mehl</publisher>
+            <p>Imprint: ARGENTORATI EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p xml:lang="en">Imprint translation: ARGENTORATI&#xA;EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p>Digital scan: https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1564</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1</note>
+            <note type="shelfmark[0].scan">https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1564_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1564_tp_ma0avq.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="17"></pb>
+      <div type="transcription" n="17">
+        <ab xml:id="transcription_anon_blk_page_17_1" type="page-number">
+          <l xml:id="line_page_17_1_1">2.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_2" type="running-title">
+          <l xml:id="line_page_17_2_1">ΕΥΚΛΕΙΔΟΥ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_3" type="paragraph">
+          <l xml:id="line_page_17_3_1">Ἀμβλεῖα γωνία ἐστὶν, ἡ μείζων ὀρθῆς.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_4" type="diagram">
+          <l xml:id="line_page_17_4_1">obtuse angle</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_5" type="paragraph">
+          <l xml:id="line_page_17_5_1">Ὀξεῖα δὲ ἡ ἐλάττων ὀρθῆς.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_6" type="diagram">
+          <l xml:id="line_page_17_6_1">acute angle</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_7" type="paragraph">
+          <l xml:id="line_page_17_7_1">Ὅρος ἐστὶν, ὅ τινός ἐστι πέρας.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_8" type="paragraph">
+          <l xml:id="line_page_17_8_1">Σχῆμα ἐστὶ, τὸ ὑπό τινος, ἢ τινῶν ὅρων περιεχόμενον.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_9" type="paragraph">
+          <l xml:id="line_page_17_9_1">Κύκλος ἐστὶ, σχῆμα ἐπίπεδον, ὑπὸ μιᾶς γραμμῆς περιεχόμενον, ἣ καλεῖται περιφέρεια, πρὸς ἣν ἀφ᾽ ἑνὸς σημείου τῶν ἐντὸς τοῦ σχήματος κειμένων, πᾶσαι αἱ προσπίπτουσαι εὐθεῖαι, ἴσαι ἀλλήλαις εἰσί.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_10" type="diagram">
+          <l xml:id="line_page_17_10_1">circle</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_11" type="paragraph">
+          <l xml:id="line_page_17_11_1">Κέντρον δὲ, τοῦ κύκλου τὸ σημεῖον καλεῖται.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_12" type="diagram">
+          <l xml:id="line_page_17_12_1">circular arc with central point</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_13" type="paragraph">
+          <l xml:id="line_page_17_13_1">Διάμετρος δὲ τοῦ κύκλου ἐστὶν, εὐθεῖά τις διὰ τοῦ κέντρου ἠγμένη, καὶ περατουμένη ἐφ᾽ ἑκάτερα μέρη ὑπὸ τῆς τοῦ κύκλου περιφερείας, ἥτις, καὶ δίχα τέμνει τὸν κύκλον.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_14" type="diagram">
+          <l xml:id="line_page_17_14_1">semicircle bounded by a horizontal line</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_15" type="paragraph">
+          <l xml:id="line_page_17_15_1">Ἡμικύκλιον δέ ἐστι, τὸ περιεχόμενον σχῆμα ὑπό τε τῆς διαμέτρου, καὶ τῆς ἀπολαμβανομένης ὑπ᾽ αὐτῆς τῆς τοῦ κύκλου περιφερείας.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_16" type="diagram">
+          <l xml:id="line_page_17_16_1">semicircle</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_17" type="paragraph">
+          <l xml:id="line_page_17_17_1">Τμήματα κύκλου ἐστὶ, τὸ περιεχόμενον ὑπό τε εὐθείας, καὶ κύκλου περιφερείας.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_18" type="diagram">
+          <l xml:id="line_page_17_18_1">major circular segment</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_19" type="diagram">
+          <l xml:id="line_page_17_19_1">minor circular segment</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_20" type="paragraph">
+          <l xml:id="line_page_17_20_1">Εὐθύγραμμα σχήματα ἐστὶ, τὰ ὑπὸ εὐθειῶν περιεχόμενα.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_17_21" type="catchword">
+          <l xml:id="line_page_17_21_1">Τρίπλευ=</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA GEOMETRICA, LIBRIS XV. AD GERMANAM&#xA;GEOMETRIAE INTELligentiam è diuersis lapsibus temporis iniuria contractis restituta, adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. His accessit decimus sextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus, tum etiam cœptum opusculum de Com-positis regularibus solidis planè peragendum. AVTHORE Francisco Flussate Candalla. AD Carolum IX. Christianissimum Galliarum Regem.</title>
+            <title type="short">Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV</title>
+            <title type="translated" xml:lang="en">THE ELEMENTS OF GEOMETRY BY THE MOST FAMOUS MATHEMATICIAN EUCLID OF MEGARA, IN FIFTEEN BOOKS. RESTORED TO THE TRUE UNDERSTANDING OF GEOMETRY FROM VARIOUS ERRORS CONTRACTED THROUGH THE INJURY OF TIME, WITH ADDITIONS BEYOND THE EXPECTATION OF THE ELDERS, WHICH HAVE HITHERTO BEEN LACKING, OF THE COMPARISONS AND INSCRIPTIONS OF REGULAR SOLIDS. TO THIS IS ADDED A SIXTEENTH BOOK, ON THE COMPARISONS OF REGULAR SOLIDS INSCRIBED WITHIN EACH OTHER, AND ALSO A BEGUN WORK ON THE COMPLETION OF REGULAR COMPOSITE SOLIDS. BY THE AUTHOR Francis Flussate Candalla. TO Charles IX, THE MOST CHRISTIAN KING OF THE FRANKS.</title>
+            <editor>François de Foix-Candale</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Johann Royer</publisher>
+            <p>Imprint: PARISIIS, Apud Iohannem Royerium typographum Regium. Ex iussu &amp; priuilegio Regis. 1566.</p>
+            <p xml:lang="en">Imprint translation: PARIS, At John Royer, Royal Printer. By order &amp; privilege of the King. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb11199175</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">scans show two different editions, although seems like same text</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementa_geometrica_libris_15_a/9nWsxqL3RZgC</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1566_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb11199175</note>
+            <note type="shelfmark[1].titlePageImg">Paris_1566_tp_alt.png</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].scan">https://www.google.com/books/edition/Elementa_geometrica/hJdpAAAAcAAJ</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="267"></pb>
+      <div type="transcription" n="267">
+        <ab xml:id="transcription_anon_blk_page_267_1" type="running-title">
+          <l xml:id="line_page_267_1_1">EVCL. ELEMENT. GEO.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_2" type="paragraph">
+          <l xml:id="line_page_267_2_1">
+            <hi rend="italic">ta, ipſam A E ſecabit per incommenſurabiles longitudine A I I E, per ſecũdam partem 18 huius, quare incommenſurabilia erunt (per primam ſexti) A T I K, æqualia quidem quadratis M O R X: &amp; idcirco ipſa M O R X quadrata incommenſurabilia erunt. Rectæ itaque M N N X (eorum latera) potentia incommenſurabiles erunt, efficientes quidem conflatum ex earum quadratis M O R X medium, quod autem bis ſub ipſis rectangulum O X &amp; M R medium, &amp; incommenſurabile inſuper ipſi compoſito ex quadratis, vt oſtenſum eſt. Tota ideo M X recta bina media potens dicitur, per 41 huius, quæ cùm poſſit quadratum S P æquum rectangulo A G ea M X poterit idem rectangulum, A B G D ſub certa A B &amp; ea quæ ex binis nominibus ſexta A D, comprehenſum. Si igitur areola comprehẽdatur ſub certa, &amp; ex binis nominibus ſexta, &amp;c.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_3" type="header3">
+          <l xml:id="line_page_267_3_1">MONITVM.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_4" type="paragraph">
+          <l xml:id="line_page_267_4_1">
+            <hi rend="italic">Reaſſumit hìc Theon lemma non ſuo loco, ſcilicet quadrata inæqualium ſectionum alicuius rectæ maiora eſſe rectangulo bis ſub eis comprehenſo. Nam eodem vſus eſt demonſtrans 39 huius, quo loco ſatis ſupérque monuimus huius demonſtrationem lemmatis, fruſtra igitur illud idem repeteremus, quod corollario ſeptimo ſecundi diximus.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_5" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_267_5_1">Propoſitio ſexageſima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_6" type="header2">
+          <l xml:id="line_page_267_6_1">Propoſitio ſexageſima.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_7" type="paragraph">
+          <l xml:id="line_page_267_7_1">Quod ex ea quę Ex binis nominibus ad Certam comparatum, latitudinem efficit Ex binis nominibus primam.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_8" type="diagram">
+          <l xml:id="line_page_267_8_1">rectangle with D at upper left and E at lower left, points K, M, N along the top edge, T, L, C, Z along the bottom edge; below it a horizontal line A G B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_9" type="paragraph">
+          <l xml:id="line_page_267_9_1">
+            <hi rend="italic">Eſto recta ex binis nominibus A G B, cuius maius nomen ſit A G, minus verò G B. Exponatur autem certa D E, cui (per 45 primi) applicetur æquum quadrato ex A B, ſitq́; D E Z I latitudinem efficiens D I: Dico D I eſſe ex binis nominibus primam. Conſtituatur rurſus ad rectam D E æquum quadrato A G, ſitq́; D E T K. AEquũ verò quadrato G B quod ſit K T L M, per eandem 45 primi. Reliquum igitur M Z ei quod bis ſub A G G B æquum erit, per quartam ſecundi. Cùm totum ex A B æquetur toti D Z, &amp; minus ipſo D L erit M Z, cùm quadrata ex A G G B inæqualibus ſint maiora rectangulo bis ſub ipſis comprehenſo, per coroll. ſeptimæ ſecundi. Cùm autem A G G B nomina ſint certæ potentia commenſurabiles, earum quadrata erunt certa, &amp; commenſurabilia. Quare D T K L rectangula (eis æqualia) certa erũt, &amp; inuicem cõmenſurabilia, &amp; igitur (per primam ſexti) rectæ D K K M longitudine commenſurabiles. Cùm autem certum ſit totum D L, ex certis D T K L compoſitum, &amp; ad certam D E comparatum latitudinem D M certam longitudine ipſi D E certæ commẽſurabilem (per 20 huius) efficiet. Quia verò ſub A G G B medium eſt, per 21 huius, id quod bis ſub ipſis medium erit, per coroll. 23 huius, &amp; proinde M Z (ipſis æquum) medium erit, &amp; ad certam D E comparatum, latitudinem M I certam potentia tantùm ipſi D E commenſurabilem efficiet, per 22 huius. Quia verò binarium D E D M commenſurabilium, altera D E alicui M I longitudine incommenſurabilis eſt, vt modò patuit. Et reliqua igitur D M eidem M I incommenſurabilis erit longitudine, per ſecundum coroll. decimæ huius. Sed cùm certæ ſint D M M I, potentia tantùm commenſurabiles erunt. Tota itaque D I ex binis nominibus erit, per 36 huius. Secetur igitur M I bifariam, ducta N C parallela, ipſis D E I Z, duplum erit M Z ipſius M C, per primam ſexti. Ipſi verò M Z æquum eſt duplum eius quod ſub A G G B. AEquum igitur erit M C ei quod ſub A G G B. Sed quod ſub A G G B medium proportionale eſt, inter quæ ex A G &amp; G B quadrata, per coroll. 25 huius. Igitur M C medium proportionale erit inter D T K L ipſis quadratis æqualia. Quare &amp; M N media inter D K &amp; K M proportionalis erit, per primam ſexti. Quod itaque ſub extremis D K K M, æquum eſt ei quod à media M N, per 17 ſexti. Sunt igitur binæ rectæ D M M I inæquales. Quartæ autem parti eius quod à minore M I æquum (ſcilicet ei quod ex M N) ad maiorem D M comparatum, quod ſcilicet ſub D K K M, defficiens ſpecie quadrata, per coroll. 28 ſexti, &amp; ipſam M N maiorem per commenſurabilia longitudine D K K M diſtribuit. Maior igitur D M plus poteſt minore M I, eò quòd à ſibi longitudine commenſurabili, per 17 huius, fuit autem maius nomen D M propoſitæ certæ D E longitudine commenſu-</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_267_10" type="catchword">
+          <l xml:id="line_page_267_10_1">rabile.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

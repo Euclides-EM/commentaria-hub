@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="530"></pb>
+      <div type="transcription" n="530">
+        <ab xml:id="transcription_anon_blk_page_530_1" type="running-title">
+          <l xml:id="line_page_530_1_1">EVCLID. ELEMENT.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_2" type="page-number">
+          <l xml:id="line_page_530_2_1">851</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_3" type="paragraph">
+          <l xml:id="line_page_530_3_1">tertijdecimi libri, ſed &amp; BM eſt æqualis AN: erit &amp; reliqua MG reliquæ NF æqualis: atque eſt KM æqualis HN. trianguli igitur KMG duo latera GM MK æqualia ſunt duobus lateribus FN NH trianguli HNF: &amp; angulus GMK rectus eſt æqualis recto FNH. ergo et baſis KG baſi FH eſt æqualis. rurſus. quoniam duo latera FK KH æqualia ſunt duobus lateribus GH HK, &amp; baſis FH eſt æqualis baſi GK; erit angulus FKH æqualis angulo GHK. &amp; ſunt duobus rectis æquales. vterque igitur ipſorum eſt rectus, itemq; recti, qui ipſis opponuntur. ergo HKFG rectangulum eſt. quod oportebat demonſtrare.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_4" type="diagram">
+          <l xml:id="line_page_530_4_1"></l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_5" type="header2">
+          <l xml:id="line_page_530_5_1">PROBLEMA III. PROPOSITIO. III.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_6" type="subhead">
+          <l xml:id="line_page_530_6_1">In dato cubo octaedrum deſcribere.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_7" type="margin">
+          <l xml:id="line_page_530_7_1">A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_8" type="paragraph">
+          <l xml:id="line_page_530_8_1">Sit datus cubus ABCDEFGH: &amp; ſumantur centra inſiſtentium quadratorum KLMN. Dico</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_9" type="margin">
+          <l xml:id="line_page_530_9_1">B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_10" type="paragraph">
+          <l xml:id="line_page_530_10_1">KLMN quadratum eſſe, ducantur per KLMN</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_11" type="margin">
+          <l xml:id="line_page_530_11_1">C</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_12" type="paragraph">
+          <l xml:id="line_page_530_12_1">parallelæ PO OX XT TP. Quoniam igitur PO quidem dupla eſt ipſius OK, XO autem dupla ipſius OL, ſuntque æquales PO OX; erunt</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_13" type="margin">
+          <l xml:id="line_page_530_13_1">D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_14" type="paragraph">
+          <l xml:id="line_page_530_14_1">&amp; KO OL inter ſe æquales. quadratum igitur</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_15" type="margin">
+          <l xml:id="line_page_530_15_1">E</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_16" type="paragraph">
+          <l xml:id="line_page_530_16_1">ex KL duplum eſt quadrati ex OL. eadem ratione &amp; quadratum ex ML duplum eſt quadrati</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_17" type="margin">
+          <l xml:id="line_page_530_17_1">F</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_18" type="paragraph">
+          <l xml:id="line_page_530_18_1">ex LO. ergo quadratum ex KL quadrato ex LM eſt æquale. æquilaterum igitur eſt KLMN, &amp; cõſtat rectangulum eſſe. ſumantur duo quadrata</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_19" type="margin">
+          <l xml:id="line_page_530_19_1">H</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_20" type="paragraph">
+          <l xml:id="line_page_530_20_1">BD FH: ipſorũque centra R S, &amp; iungantur RK RL RM RN SK SL SM SN:</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_21" type="margin">
+          <l xml:id="line_page_530_21_1">K</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_22" type="paragraph">
+          <l xml:id="line_page_530_22_1">perſpicuum eſt triangula, quæ octaedrum efficiunt æquilatera eſſe. quod eadem ratione demonſtrabimus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_23" type="diagram">
+          <l xml:id="line_page_530_23_1"></l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_24" type="header3">
+          <l xml:id="line_page_530_24_1">F. C. COMMENTARIVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_25" type="margin">
+          <l xml:id="line_page_530_25_1">A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_26" type="paragraph">
+          <l xml:id="line_page_530_26_1">Et ſumãtur centra inſiſtentium quadratorum \] videlicet quadratorum EA FB GC HD; centra autem quadratorum dicit centra circulorum, qui circa quadrata deſcribuntur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_27" type="margin">
+          <l xml:id="line_page_530_27_1">B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_28" type="paragraph">
+          <l xml:id="line_page_530_28_1">Ducãtur per KLMN parallelæ PO OX XT TP \] Hoc eſt ducatur PO parallela alterutri ipſarum DA GH: &amp; OX parallela alterutri ipſarum AB HE, &amp; ſic in alijs.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_29" type="margin">
+          <l xml:id="line_page_530_29_1">C</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_30" type="paragraph">
+          <l xml:id="line_page_530_30_1">Quoniam igitur PO quidem dupla eſt ipſius OK, XO autem dupla ipſius OL, \] Centrum enim eas bifariam ſecat, vt monſtrabitur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_31" type="margin">
+          <l xml:id="line_page_530_31_1">D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_32" type="paragraph">
+          <l xml:id="line_page_530_32_1">Sit quadratum ABCD, &amp; ducantur diametri AC BD conuenientes in puncto E: perq; E ducatur FG alterutri ipſarum AD BC parallela. Dico FE ipſi EG æqualem eſſe.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_33" type="diagram">
+          <l xml:id="line_page_530_33_1"></l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_34" type="margin">
+          <l xml:id="line_page_530_34_1">29. primi.  </l>
+          <l xml:id="line_page_530_34_2">15. primi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_35" type="paragraph">
+          <l xml:id="line_page_530_35_1">Angulus enim FAE eſt æqualis angulo GCE, et angulus AEF angulo CEG: ad verticem enim ſunt. reliquus igitur reliquo æqualis, &amp; triangulum triangulo ſimile. quare vt AE ad EF, ita eſt CE, ad EG: &amp; permutando vt AE ad EC, ita FE ad EG.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_530_36" type="catchword">
+          <l xml:id="line_page_530_36_1">atque</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

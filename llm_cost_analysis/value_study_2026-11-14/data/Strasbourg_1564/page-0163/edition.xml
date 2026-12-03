@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, &amp; Latinè. Cui accesserunt Scholia, in quibus quæ ad percipi-enda Geometriæ Elementa spectant, breuiter &amp; dilucidè explicantur, authore Cunrado Dasypodio, Scholæ Argentinensis professore.</title>
+            <title type="short">Euclidis quindecim Elementorum Geometriae primum</title>
+            <title type="translated" xml:lang="en">EUCLID&#39;S FIFTEEN ELEMENTS, FROM THE COMMENTARIES OF THEON, the first. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: from Theon&#39;s Commentaries in Greek, &amp; Latin. To which have been added Scholia, in which those things pertaining to the understanding of the Elements of Geometry are briefly &amp; clearly explained, by the author Conrad Dasypodius, professor of the Strasbourg School.</title>
+            <editor>Conrad Dasypodius</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1564">1564</date>
+            <publisher>Christian Mehl</publisher>
+            <p>Imprint: ARGENTORATI EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p xml:lang="en">Imprint translation: ARGENTORATI&#xA;EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p>Digital scan: https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1564</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1</note>
+            <note type="shelfmark[0].scan">https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1564_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1564_tp_ma0avq.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="163"></pb>
+      <div type="transcription" n="163">
+        <ab xml:id="transcription_anon_blk_page_163_1" type="running-title">
+          <l xml:id="line_page_163_1_1">ΕΥΚΛΕΙΔΟΥ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_163_2" type="page-number">
+          <l xml:id="line_page_163_2_1">138.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_163_3" type="paragraph">
+          <l xml:id="line_page_163_3_1">νον ἀναγράψαι. (Κατασκευὴ.) Ἠχθω τῇ αβ εὐθείᾳ, ἀπὸ τοῦ πρὸς αὐτῇ σημείου τοῦ α, πρὸς ὀρθὰς ἡ αγ, καὶ κείσθω τῇ αβ ἴση, ἡ αδ, καὶ διὰ μὲν τοῦ δ σημείου, τῇ αβ παράλληλος ἤχθω, ἡ δε, διὰ δὲ τοῦ β σημείου τῇ αδ παράλληλος ἤχθω, ἡ βε.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_163_4" type="diagram">
+          <l xml:id="line_page_163_4_1">square αδεβ with αδ extended to γ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_163_5" type="paragraph">
+          <l xml:id="line_page_163_5_1">(Ἀπόδειξις.) Παραλληλόγραμμον ἄρα ἐστὶ τὸ αδεβ, ἴση ἄρα ἐστὶν ἡ μὲν αβ τῇ δε, ἡ δὲ αδ, τῇ βε. ἀλλὰ καὶ ἡ αβ, τῇ αδ ἐστὶν ἴση. αἱ τέσσαρες ἄρα αἱ βα, αδ, δε, βε, ἴσαι ἀλλήλαις εἰσὶν, ἰσόπλευρον ἄρα ἐστὶ τὸ αδεβ παραλληλόγραμμον. (Διορισμὸς δεύτερος.) Λέγω δὴ ὅτι καὶ ὀρθογώνιον. (Ἀπόδειξις.) Ἐπεὶ γὰρ εἰς παραλλήλους τὰς αβ, δε εὐθεῖα ἐνέπεσεν ἡ αδ, αἱ ἄρα ὑπὸ βαδ, αδε γωνίαι, δυσὶν ὀρθαῖς ἴσαι εἰσίν. ὀρθὴ δὲ ἡ ὑπὸ βαδ, ὀρθὴ ἄρα καὶ ἡ ὑπὸ αδε. τῶν δὲ παραλληλογράμμων χωρίων αἱ ἀπ’ ἐναντίον πλευραί τε καὶ γωνίαι, ἴσαι ἀλλήλαις εἰσίν. ὀρθὴ ἄρα καὶ ἑκατέρα τῶν ἀπεναντίων τῶν ὑ-</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_163_6" type="catchword">
+          <l xml:id="line_page_163_6_1">πὸ</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

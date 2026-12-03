@@ -1,0 +1,5 @@
+Plan,Facsimile_pages,Selected_fraction_assumption,Selected_pages,Evidence_status,Review_cost,Fable_low_USD,Fable_typical_USD,Fable_high_USD,OpenAI_low_USD,OpenAI_typical_USD,OpenAI_high_USD
+Audit existing outputs,500,0,0,"Illustrative scope, not validated confidence-policy savings",Unpriced; staff time not measured,0,0,0,0,0,0
+Targeted: 25% scenario,500,0.25,125,"Illustrative scope, not validated confidence-policy savings",Unpriced; staff time not measured,18.374633377897712,47.607004660916786,123.34542116692077,8.179610429322219,15.679294642857142,30.05525539654577
+Targeted: 50% scenario,500,0.5,250,"Illustrative scope, not validated confidence-policy savings",Unpriced; staff time not measured,36.749266755795425,95.21400932183357,246.69084233384154,16.359220858644438,31.358589285714285,60.11051079309154
+Full correction,500,1,500,"Illustrative scope, not validated confidence-policy savings",Unpriced; staff time not measured,73.49853351159085,190.42801864366714,493.3816846676831,32.718441717288876,62.71717857142857,120.22102158618308

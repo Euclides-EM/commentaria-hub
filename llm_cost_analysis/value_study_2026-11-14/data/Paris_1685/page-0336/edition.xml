@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LES&#xA;ELEMENS&#xA;DE&#xA;GEOMETRIE&#xA;OU&#xA;DE LA MESURE&#xA;DU CORPS.&#xA;Qui comprennent tout ce qu’Euclide, en a enseigné: Les plus belles propositions d’Archimede &amp; l’Analyse.&#xA;Par le R. P. BERNARD LAMY,&#xA;Prêtre de l’Oratoire.</title>
+            <title type="short">Les elemens de geometrie</title>
+            <title type="translated" xml:lang="en">THE&#xA;ELEMENTS&#xA;OF&#xA;GEOMETRY&#xA;OR&#xA;OF THE MEASUREMENT&#xA;OF THE BODY.&#xA;Which include all that Euclid has taught: The most beautiful propositions of Archimedes &amp; the Analysis.&#xA;By R. P. BERNARD LAMY,&#xA;Priest of the Oratory.</title>
+            <editor>Bernard Lamy</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1685">1685</date>
+            <publisher>André Pralard</publisher>
+            <p>Imprint: A PARIS ;&#xA;Chez ANDRE PRALARD, ruë S. Jacques,&#xA;à l’Occasion.&#xA;M. DC. LXXXV.&#xA;AVEC PRIVILEGE DU ROY.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS;&#xA;At ANDRE PRALARD&#39;s, St. Jacques Street,&#xA;at the Occasion.&#xA;M. DC. LXXXV.&#xA;WITH THE KING&#39;S PRIVILEGE.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1685</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, axiomatics_16, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1685_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</note>
+            <note type="shelfmark[1].titlePageImg">paris_1685_tp_b24cd2.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="336"></pb>
+      <div type="transcription" n="336">
+        <ab xml:id="transcription_anon_blk_page_336_1" type="page-number">
+          <l xml:id="line_page_336_1_1">308</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_336_2" type="running-title">
+          <l xml:id="line_page_336_2_1">ELEMENS DE GEOMETRIE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_336_3" type="paragraph">
+          <l xml:id="line_page_336_3_1">Si j&#39;avois donc cette equation xx + xd ∝ bb en ſupoſant y − ½ d ∝ x &amp; y + ½ d ∝ x + d ie trãsformeray l&#39;equation precedente en celle-cy yy − ¼ dd ∝ bb, ou yy ∝ bb + ¼ dd, laquelle formule eſt bien plus aiſée à reſoudre ; car la racine inconnüe ne ſe trouve que dans un des membres ; ainſi ajoûtant ¼ dd qui eſt tout connu avec bb auſſi connu, on a une ſomme préciſement égale au quarré de y, ainſi y ſera connu. Cette equation yy ∝ bb + ¼ dd ſe peut reſoudre avec le compas, &amp; la regle comme le Problême 2e du chapitre precedent. Je prens AB ∝ d &amp; CB ou CA ∝ ½ d, ſur B j&#39;éleve une perpendiculaire BD ∝ b : de C comme centre &amp; de l&#39;intervalle CD je décris un cercle ; je dis</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_336_4" type="diagram">
+          <l xml:id="line_page_336_4_1">dotted semicircle over a horizontal dotted line with points labelled E, A, C, B and F, and a vertical line from B to D at the top of the arc</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_336_5" type="paragraph">
+          <l xml:id="line_page_336_5_1">que EC ou CF ∝ y, que EB ∝ y + ½ d &amp; BE ∝ y − ½ d, que ∷ y + ½ d, b, y − ½ d, qu&#39;ainſi yy − ¼ dd ∝ bb &amp; par conſequent yy ∝ bb + ¼ dd. Ce qui eſt evident, car le triangle BCD eſt droit, partant le quarré de y eſt égal aux quarrez de b &amp; de ½ d. Or quand on connoit y ou EC, on connoit EA dont la difference avec EC eſt la ½ d ou AC ou CB.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>
