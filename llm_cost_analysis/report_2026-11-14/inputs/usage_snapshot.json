@@ -1,0 +1,944 @@
+{
+  "headers": [
+    "Edition",
+    "Facsimile pages",
+    "OpenAI model",
+    "OpenAI pages count",
+    "OpenAI Estimated cost",
+    "OpenAI $/facsimile page",
+    "Fable model",
+    "Fable pages count",
+    "Fable Estimated cost",
+    "Fable $/facsimile page",
+    "Analysis date"
+  ],
+  "rows": [
+    [
+      "Antwerp_1654",
+      417,
+      "GPT-5.6 Sol",
+      null,
+      2.955729,
+      0.007088,
+      "Fable",
+      null,
+      73.72,
+      0.176787,
+      "2026-11-14"
+    ],
+    [
+      "Basel_1537",
+      599,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Basel_1562",
+      213,
+      "GPT-5.6 Sol",
+      174,
+      33.668085,
+      0.158066,
+      "Fable",
+      39,
+      14.3,
+      0.067136,
+      "2026-11-14"
+    ],
+    [
+      "Glasgow_1756",
+      431,
+      "GPT-5.6 Sol",
+      323,
+      35.45574,
+      0.082264,
+      "Fable",
+      108,
+      23.054672,
+      0.053491,
+      "2026-11-14"
+    ],
+    [
+      "Kiel_and_Leipzig_1699",
+      413,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "London_1570",
+      1098,
+      "GPT-5.6 Sol",
+      null,
+      36.80373,
+      0.033519,
+      "Fable",
+      null,
+      259.51,
+      0.236348,
+      "2026-11-14"
+    ],
+    [
+      "Lyon_1557",
+      203,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      79,
+      26.574715,
+      0.13091,
+      "2026-11-14"
+    ],
+    [
+      "Lyon_1603",
+      89,
+      "GPT-5.6 Sol",
+      89,
+      16.999226,
+      0.191003,
+      null,
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Lyon_1672",
+      449,
+      "GPT-5.6 Sol",
+      null,
+      7.600247,
+      0.016927,
+      "Fable",
+      null,
+      197.06,
+      0.438886,
+      "2026-11-14"
+    ],
+    [
+      "Nuremberg_1821",
+      72,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      null,
+      21.876591,
+      0.303842,
+      "2026-11-14"
+    ],
+    [
+      "Oxford_1703",
+      719,
+      "GPT-5.6 Sol",
+      null,
+      180.998526,
+      0.251736,
+      "Fable",
+      null,
+      48.45,
+      0.067385,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1566",
+      441,
+      "GPT-5.6 Sol",
+      null,
+      47.698803,
+      0.108161,
+      "Fable",
+      null,
+      107.55,
+      0.243878,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1615",
+      651,
+      "GPT-5.6 Sol",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1634",
+      1086,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1639",
+      482,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1667",
+      396,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      388,
+      46.74245,
+      0.118036,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1685",
+      388,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      388,
+      128.22,
+      0.330464,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1794",
+      419,
+      "GPT-5.6 Sol",
+      null,
+      5.38537,
+      0.012853,
+      null,
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1814_vol1",
+      577,
+      "GPT-5.6 Sol",
+      null,
+      39.841485,
+      0.069049,
+      null,
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1814_vol2",
+      576,
+      "GPT-5.6 Sol",
+      95,
+      10.436346,
+      0.018119,
+      "Fable",
+      481,
+      267.01,
+      0.463559,
+      "2026-11-14"
+    ],
+    [
+      "Paris_1814_vol3",
+      658,
+      "GPT-5.6 Sol",
+      null,
+      26.638289,
+      0.040484,
+      "Fable",
+      null,
+      157.95,
+      0.240046,
+      "2026-11-14"
+    ],
+    [
+      "Pesaro_1572",
+      544,
+      "GPT-5.6 Sol",
+      null,
+      54.131105,
+      0.099506,
+      "Fable",
+      null,
+      137.2,
+      0.252206,
+      "2026-11-14"
+    ],
+    [
+      "Rome_1574_vol1",
+      753,
+      "GPT-5.6 Sol",
+      19,
+      2.941086,
+      0.003906,
+      "Fable",
+      734,
+      0.115292,
+      0.000153,
+      "2026-11-14"
+    ],
+    [
+      "Seville_1576",
+      252,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      252,
+      83.87,
+      0.332817,
+      "2026-11-14"
+    ],
+    [
+      "Strasbourg_1564",
+      221,
+      "GPT-5.6 Sol",
+      221,
+      24.707498,
+      0.111799,
+      null,
+      null,
+      null,
+      null,
+      "2026-11-14"
+    ],
+    [
+      "Strasbourg_1566",
+      221,
+      "GPT-5.6 Sol",
+      161,
+      38.295816,
+      0.173284,
+      "Fable",
+      60,
+      57.0,
+      0.257919,
+      "2026-11-14"
+    ],
+    [
+      "The_Hague_1758",
+      410,
+      "GPT-5.6 Sol",
+      28,
+      3.512162,
+      0.008566,
+      "Fable",
+      382,
+      90.53,
+      0.220805,
+      "2026-11-14"
+    ],
+    [
+      "Venice_1482",
+      284,
+      null,
+      null,
+      null,
+      null,
+      "Fable",
+      284,
+      312.29,
+      1.099613,
+      "2026-11-14"
+    ]
+  ],
+  "audit": [
+    {
+      "edition": "Antwerp_1654",
+      "pages": 417,
+      "dataset": "ds_9ni7al",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9ni7al/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 37.0,
+          "input": 1078204.0,
+          "cached": 673152.0,
+          "output": 53313.0
+        },
+        "f": {
+          "requests": 376.0,
+          "input": 1508.0,
+          "cached": 6677114.0,
+          "output": 434684.0,
+          "cost": 73.72
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Basel_1537",
+      "pages": 599,
+      "dataset": "ds_yp3x8a",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Basel_1562",
+      "pages": 213,
+      "dataset": "ds_emvd28",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_emvd28/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 174.0,
+          "input": 16423825.0,
+          "cached": 13554432.0,
+          "output": 838437.0
+        },
+        "f": {
+          "requests": 39.0,
+          "input": 170.0,
+          "cached": 844396.0,
+          "output": 126374.0,
+          "cost": 14.3
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Glasgow_1756",
+      "pages": 431,
+      "dataset": "ds_ii8nbl",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ii8nbl/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 401.0,
+          "input": 13162647.0,
+          "cached": 9313280.0,
+          "output": 816648.0
+        },
+        "f": {
+          "requests": 108.0,
+          "input": 432.0,
+          "cached": 1939980.0,
+          "output": 106875.0,
+          "cost": 23.054672
+        }
+      },
+      "notes": []
+    },
+    {
+      "edition": "Kiel_and_Leipzig_1699",
+      "pages": 413,
+      "dataset": "ds_l2ztyi",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_l2ztyi/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "London_1570",
+      "pages": 1098,
+      "dataset": "ds_9lpdf8",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9lpdf8/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 267.0,
+          "input": 12776948.0,
+          "cached": 9661184.0,
+          "output": 1023810.0
+        },
+        "f": {
+          "requests": 656.0,
+          "input": 2786.0,
+          "cached": 14816611.0,
+          "output": 1715991.0,
+          "cost": 259.51
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Lyon_1557",
+      "pages": 203,
+      "dataset": "ds_wqmfll",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_wqmfll/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Fable cost is a partial log, not full-edition expenditure.",
+        "Fable page count 79 covers only the logged second run; its output path now mentions Rome_1574_vol2, conflicting with the section heading. Retained under Lyon_1557 as in the original report."
+      ]
+    },
+    {
+      "edition": "Lyon_1603",
+      "pages": 89,
+      "dataset": "ds_69jfii",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 89.0,
+          "input": 9011177.0,
+          "cached": 7577856.0,
+          "output": 411740.0
+        },
+        "f": {}
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Lyon_1672",
+      "pages": 449,
+      "dataset": "ds_71gygq",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_71gygq/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 108.0,
+          "input": 2562295.0,
+          "cached": 1486848.0,
+          "output": 135186.0
+        },
+        "f": {
+          "requests": 790.0,
+          "input": 3172.0,
+          "cached": 16059312.0,
+          "output": 618653.0,
+          "cost": 197.06
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Nuremberg_1821",
+      "pages": 72,
+      "dataset": "ds_tjokpg",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_tjokpg/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {
+          "input": 340.0,
+          "output": 165781.0,
+          "cost": 21.876591
+        }
+      },
+      "notes": [
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Oxford_1703",
+      "pages": 719,
+      "dataset": "ds_ej5frn",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 627.0,
+          "input": 90964375.0,
+          "cached": 77983104.0,
+          "output": 4894010.0
+        },
+        "f": {
+          "requests": 57.0,
+          "input": 270.0,
+          "cached": 1828701.0,
+          "output": 496574.0,
+          "cost": 48.45
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Paris_1566",
+      "pages": 441,
+      "dataset": "ds_sfmbfc",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_sfmbfc/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 246.0,
+          "input": 23798002.0,
+          "cached": 19914368.0,
+          "output": 1209926.0
+        },
+        "f": {
+          "requests": 234.0,
+          "input": 1020.0,
+          "cached": 5293561.0,
+          "output": 1137298.0,
+          "cost": 107.55
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Paris_1615",
+      "pages": 651,
+      "dataset": "ds_57vh5j",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_57vh5j/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Paris_1634",
+      "pages": 1086,
+      "dataset": "ds_w5j2g1",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_w5j2g1/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Paris_1639",
+      "pages": 482,
+      "dataset": "ds_lysuca",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_lysuca/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Paris_1667",
+      "pages": 396,
+      "dataset": "ds_j0l55w",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_j0l55w/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {}
+      },
+      "notes": [
+        "Provider inferred as Fable from cache-creation accounting, consistent with original report."
+      ]
+    },
+    {
+      "edition": "Paris_1685",
+      "pages": 388,
+      "dataset": "ds_fa95xr",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fa95xr/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {
+          "requests": 388.0,
+          "input": 1578.0,
+          "cached": 9173575.0,
+          "output": 467560.0,
+          "cost": 128.22
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "Paris_1794",
+      "pages": 419,
+      "dataset": "ds_fcnxho",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 90.0,
+          "input": 2204507.0,
+          "cached": 1490816.0,
+          "output": 96714.0
+        },
+        "f": {}
+      },
+      "notes": [
+        "OpenAI token log is partial.",
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Paris_1814_vol1",
+      "pages": 577,
+      "dataset": "ds_mz3oph",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 380.0,
+          "input": 11477083.0,
+          "cached": 7553152.0,
+          "output": 1056225.0
+        },
+        "f": {}
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Paris_1814_vol2",
+      "pages": 576,
+      "dataset": "ds_a2q3yy",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_a2q3yy/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 95.0,
+          "input": 4402575.0,
+          "cached": 3435904.0,
+          "output": 259765.0
+        },
+        "f": {
+          "requests": 481.0,
+          "input": 2082.0,
+          "cached": 13182590.0,
+          "output": 1782861.0,
+          "cost": 267.01
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "Paris_1814_vol3",
+      "pages": 658,
+      "dataset": "ds_9s7hg3",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9s7hg3/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 217.0,
+          "input": 10714810.0,
+          "cached": 8366592.0,
+          "output": 694939.0
+        },
+        "f": {
+          "requests": 272.0,
+          "input": 1232.0,
+          "cached": 8616382.0,
+          "output": 995247.0,
+          "cost": 157.95
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Pesaro_1572",
+      "pages": 544,
+      "dataset": "ds_g17zx1",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_g17zx1/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 237.0,
+          "input": 34277269.0,
+          "cached": 30052992.0,
+          "output": 1260640.0
+        },
+        "f": {
+          "requests": 248.0,
+          "input": 1106.0,
+          "cached": 6172118.0,
+          "output": 1181982.0,
+          "cost": 137.2
+        }
+      },
+      "notes": [
+        "Unique OpenAI pages unknown; request counts are not treated as unique pages.",
+        "Unique Fable pages unknown; request counts are not treated as unique pages."
+      ]
+    },
+    {
+      "edition": "Rome_1574_vol1",
+      "pages": 753,
+      "dataset": "ds_0m73by",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_0m73by/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 19.0,
+          "input": 1536835.0,
+          "cached": 1285504.0,
+          "output": 71078.0
+        },
+        "f": {
+          "input": 2.0,
+          "output": 92.0,
+          "cost": 0.115292
+        }
+      },
+      "notes": [
+        "Fable cost is a partial log, not full-edition expenditure.",
+        "GPT-5.6 Sol assumed for Codex Sol/unnamed Codex, consistent with original estimate."
+      ]
+    },
+    {
+      "edition": "Seville_1576",
+      "pages": 252,
+      "dataset": "ds_uwclpr",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {
+          "requests": 252.0,
+          "input": 1042.0,
+          "cached": 5261731.0,
+          "output": 495351.0,
+          "cost": 83.87
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "Strasbourg_1564",
+      "pages": 221,
+      "dataset": "ds_ypncw4",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 221.0,
+          "input": 10125986.0,
+          "cached": 7866496.0,
+          "output": 626147.0
+        },
+        "f": {}
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "Strasbourg_1566",
+      "pages": 221,
+      "dataset": "ds_ilx0l7",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ilx0l7/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 161.0,
+          "input": 19726257.0,
+          "cached": 16990720.0,
+          "output": 1027869.0
+        },
+        "f": {
+          "requests": 60.0,
+          "input": 276.0,
+          "cached": 1766220.0,
+          "output": 630561.0,
+          "cost": 57.0
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "The_Hague_1758",
+      "pages": 410,
+      "dataset": "ds_9m13nh",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9m13nh/images?uniqueOnly=true",
+      "usage": {
+        "o": {
+          "requests": 28.0,
+          "input": 1675677.0,
+          "cached": 1338624.0,
+          "output": 81425.0
+        },
+        "f": {
+          "requests": 382.0,
+          "input": 1536.0,
+          "cached": 6908995.0,
+          "output": 493701.0,
+          "cost": 90.53
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    },
+    {
+      "edition": "Venice_1482",
+      "pages": 284,
+      "dataset": "ds_6vegrr",
+      "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images?uniqueOnly=true",
+      "usage": {
+        "o": {},
+        "f": {
+          "requests": 284.0,
+          "input": 1422.0,
+          "cached": 8850210.0,
+          "output": 3882069.0,
+          "cost": 312.29
+        }
+      },
+      "notes": [
+        "Page counts inferred from requests that reconcile to total facsimile pages."
+      ]
+    }
+  ]
+}

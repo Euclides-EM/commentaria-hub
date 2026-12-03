@@ -1,0 +1,674 @@
+[
+  {
+    "edition": "Antwerp_1654",
+    "dataset_id": "ds_9ni7al",
+    "page": 104,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9ni7al/images/104?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Antwerp_1654_0104.jpg"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "dataset_id": "ds_9ni7al",
+    "page": 208,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9ni7al/images/208?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Antwerp_1654_0208.jpg"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "dataset_id": "ds_9ni7al",
+    "page": 313,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9ni7al/images/313?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Antwerp_1654_0313.jpg"
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 150,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/150?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1537_0150.jpg"
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 300,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/300?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1537_0300.jpg"
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 449,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/449?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1537_0449.jpg"
+  },
+  {
+    "edition": "Basel_1562",
+    "dataset_id": "ds_emvd28",
+    "page": 53,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_emvd28/images/53?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1562_0053.jpg"
+  },
+  {
+    "edition": "Basel_1562",
+    "dataset_id": "ds_emvd28",
+    "page": 106,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_emvd28/images/106?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1562_0106.jpg"
+  },
+  {
+    "edition": "Basel_1562",
+    "dataset_id": "ds_emvd28",
+    "page": 160,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_emvd28/images/160?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Basel_1562_0160.jpg"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "dataset_id": "ds_ii8nbl",
+    "page": 108,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ii8nbl/images/108?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Glasgow_1756_0108.jpg"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "dataset_id": "ds_ii8nbl",
+    "page": 216,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ii8nbl/images/216?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Glasgow_1756_0216.jpg"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "dataset_id": "ds_ii8nbl",
+    "page": 323,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ii8nbl/images/323?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Glasgow_1756_0323.jpg"
+  },
+  {
+    "edition": "Kiel_and_Leipzig_1699",
+    "dataset_id": "ds_l2ztyi",
+    "page": 103,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_l2ztyi/images/103?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Kiel_and_Leipzig_1699_0103.jpg"
+  },
+  {
+    "edition": "Kiel_and_Leipzig_1699",
+    "dataset_id": "ds_l2ztyi",
+    "page": 206,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_l2ztyi/images/206?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Kiel_and_Leipzig_1699_0206.jpg"
+  },
+  {
+    "edition": "Kiel_and_Leipzig_1699",
+    "dataset_id": "ds_l2ztyi",
+    "page": 310,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_l2ztyi/images/310?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Kiel_and_Leipzig_1699_0310.jpg"
+  },
+  {
+    "edition": "London_1570",
+    "dataset_id": "ds_9lpdf8",
+    "page": 274,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9lpdf8/images/274?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/London_1570_0274.jpg"
+  },
+  {
+    "edition": "London_1570",
+    "dataset_id": "ds_9lpdf8",
+    "page": 549,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9lpdf8/images/549?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/London_1570_0549.jpg"
+  },
+  {
+    "edition": "London_1570",
+    "dataset_id": "ds_9lpdf8",
+    "page": 824,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9lpdf8/images/824?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/London_1570_0824.jpg"
+  },
+  {
+    "edition": "Lyon_1557",
+    "dataset_id": "ds_wqmfll",
+    "page": 51,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_wqmfll/images/51?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1557_0051.jpg"
+  },
+  {
+    "edition": "Lyon_1557",
+    "dataset_id": "ds_wqmfll",
+    "page": 102,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_wqmfll/images/102?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1557_0102.jpg"
+  },
+  {
+    "edition": "Lyon_1557",
+    "dataset_id": "ds_wqmfll",
+    "page": 152,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_wqmfll/images/152?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1557_0152.jpg"
+  },
+  {
+    "edition": "Lyon_1603",
+    "dataset_id": "ds_69jfii",
+    "page": 22,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/22?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1603_0022.jpg"
+  },
+  {
+    "edition": "Lyon_1603",
+    "dataset_id": "ds_69jfii",
+    "page": 44,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/44?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1603_0044.jpg"
+  },
+  {
+    "edition": "Lyon_1603",
+    "dataset_id": "ds_69jfii",
+    "page": 67,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/67?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1603_0067.jpg"
+  },
+  {
+    "edition": "Lyon_1672",
+    "dataset_id": "ds_71gygq",
+    "page": 112,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_71gygq/images/112?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1672_0112.jpg"
+  },
+  {
+    "edition": "Lyon_1672",
+    "dataset_id": "ds_71gygq",
+    "page": 224,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_71gygq/images/224?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1672_0224.jpg"
+  },
+  {
+    "edition": "Lyon_1672",
+    "dataset_id": "ds_71gygq",
+    "page": 337,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_71gygq/images/337?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Lyon_1672_0337.jpg"
+  },
+  {
+    "edition": "Nuremberg_1821",
+    "dataset_id": "ds_tjokpg",
+    "page": 18,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_tjokpg/images/18?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Nuremberg_1821_0018.jpg"
+  },
+  {
+    "edition": "Nuremberg_1821",
+    "dataset_id": "ds_tjokpg",
+    "page": 36,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_tjokpg/images/36?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Nuremberg_1821_0036.jpg"
+  },
+  {
+    "edition": "Nuremberg_1821",
+    "dataset_id": "ds_tjokpg",
+    "page": 54,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_tjokpg/images/54?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Nuremberg_1821_0054.jpg"
+  },
+  {
+    "edition": "Oxford_1703",
+    "dataset_id": "ds_ej5frn",
+    "page": 180,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/images/180?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Oxford_1703_0180.jpg"
+  },
+  {
+    "edition": "Oxford_1703",
+    "dataset_id": "ds_ej5frn",
+    "page": 360,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/images/360?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Oxford_1703_0360.jpg"
+  },
+  {
+    "edition": "Oxford_1703",
+    "dataset_id": "ds_ej5frn",
+    "page": 539,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/images/539?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Oxford_1703_0539.jpg"
+  },
+  {
+    "edition": "Paris_1566",
+    "dataset_id": "ds_sfmbfc",
+    "page": 110,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_sfmbfc/images/110?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1566_0110.jpg"
+  },
+  {
+    "edition": "Paris_1566",
+    "dataset_id": "ds_sfmbfc",
+    "page": 220,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_sfmbfc/images/220?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1566_0220.jpg"
+  },
+  {
+    "edition": "Paris_1566",
+    "dataset_id": "ds_sfmbfc",
+    "page": 331,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_sfmbfc/images/331?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1566_0331.jpg"
+  },
+  {
+    "edition": "Paris_1615",
+    "dataset_id": "ds_57vh5j",
+    "page": 163,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_57vh5j/images/163?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1615_0163.jpg"
+  },
+  {
+    "edition": "Paris_1615",
+    "dataset_id": "ds_57vh5j",
+    "page": 326,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_57vh5j/images/326?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1615_0326.jpg"
+  },
+  {
+    "edition": "Paris_1615",
+    "dataset_id": "ds_57vh5j",
+    "page": 488,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_57vh5j/images/488?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1615_0488.jpg"
+  },
+  {
+    "edition": "Paris_1634",
+    "dataset_id": "ds_w5j2g1",
+    "page": 272,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_w5j2g1/images/272?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1634_0272.jpg"
+  },
+  {
+    "edition": "Paris_1634",
+    "dataset_id": "ds_w5j2g1",
+    "page": 543,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_w5j2g1/images/543?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1634_0543.jpg"
+  },
+  {
+    "edition": "Paris_1634",
+    "dataset_id": "ds_w5j2g1",
+    "page": 814,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_w5j2g1/images/814?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1634_0814.jpg"
+  },
+  {
+    "edition": "Paris_1639",
+    "dataset_id": "ds_lysuca",
+    "page": 120,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_lysuca/images/120?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1639_0120.jpg"
+  },
+  {
+    "edition": "Paris_1639",
+    "dataset_id": "ds_lysuca",
+    "page": 241,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_lysuca/images/241?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1639_0241.jpg"
+  },
+  {
+    "edition": "Paris_1639",
+    "dataset_id": "ds_lysuca",
+    "page": 362,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_lysuca/images/362?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1639_0362.jpg"
+  },
+  {
+    "edition": "Paris_1667",
+    "dataset_id": "ds_j0l55w",
+    "page": 99,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_j0l55w/images/99?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1667_0099.jpg"
+  },
+  {
+    "edition": "Paris_1667",
+    "dataset_id": "ds_j0l55w",
+    "page": 198,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_j0l55w/images/198?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1667_0198.jpg"
+  },
+  {
+    "edition": "Paris_1667",
+    "dataset_id": "ds_j0l55w",
+    "page": 297,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_j0l55w/images/297?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1667_0297.jpg"
+  },
+  {
+    "edition": "Paris_1685",
+    "dataset_id": "ds_fa95xr",
+    "page": 97,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fa95xr/images/97?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1685_0097.jpg"
+  },
+  {
+    "edition": "Paris_1685",
+    "dataset_id": "ds_fa95xr",
+    "page": 194,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fa95xr/images/194?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1685_0194.jpg"
+  },
+  {
+    "edition": "Paris_1685",
+    "dataset_id": "ds_fa95xr",
+    "page": 291,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fa95xr/images/291?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1685_0291.jpg"
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 105,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/105?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1794_0105.jpg"
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 210,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/210?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1794_0210.jpg"
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 314,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/314?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1794_0314.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 144,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/144?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol1_0144.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 288,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/288?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol1_0288.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 433,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/433?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol1_0433.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol2",
+    "dataset_id": "ds_a2q3yy",
+    "page": 144,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_a2q3yy/images/144?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol2_0144.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol2",
+    "dataset_id": "ds_a2q3yy",
+    "page": 288,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_a2q3yy/images/288?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol2_0288.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol2",
+    "dataset_id": "ds_a2q3yy",
+    "page": 432,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_a2q3yy/images/432?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol2_0432.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol3",
+    "dataset_id": "ds_9s7hg3",
+    "page": 164,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9s7hg3/images/164?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol3_0164.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol3",
+    "dataset_id": "ds_9s7hg3",
+    "page": 329,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9s7hg3/images/329?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol3_0329.jpg"
+  },
+  {
+    "edition": "Paris_1814_vol3",
+    "dataset_id": "ds_9s7hg3",
+    "page": 494,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9s7hg3/images/494?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Paris_1814_vol3_0494.jpg"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "dataset_id": "ds_g17zx1",
+    "page": 136,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_g17zx1/images/136?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Pesaro_1572_0136.jpg"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "dataset_id": "ds_g17zx1",
+    "page": 272,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_g17zx1/images/272?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Pesaro_1572_0272.jpg"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "dataset_id": "ds_g17zx1",
+    "page": 408,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_g17zx1/images/408?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Pesaro_1572_0408.jpg"
+  },
+  {
+    "edition": "Rome_1574_vol1",
+    "dataset_id": "ds_0m73by",
+    "page": 188,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_0m73by/images/188?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Rome_1574_vol1_0188.jpg"
+  },
+  {
+    "edition": "Rome_1574_vol1",
+    "dataset_id": "ds_0m73by",
+    "page": 376,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_0m73by/images/376?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Rome_1574_vol1_0376.jpg"
+  },
+  {
+    "edition": "Rome_1574_vol1",
+    "dataset_id": "ds_0m73by",
+    "page": 565,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_0m73by/images/565?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Rome_1574_vol1_0565.jpg"
+  },
+  {
+    "edition": "Seville_1576",
+    "dataset_id": "ds_uwclpr",
+    "page": 63,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/63?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Seville_1576_0063.jpg"
+  },
+  {
+    "edition": "Seville_1576",
+    "dataset_id": "ds_uwclpr",
+    "page": 126,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/126?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Seville_1576_0126.jpg"
+  },
+  {
+    "edition": "Seville_1576",
+    "dataset_id": "ds_uwclpr",
+    "page": 189,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/189?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Seville_1576_0189.jpg"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 55,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/55?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1564_0055.jpg"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 110,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/110?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1564_0110.jpg"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 166,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/166?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1564_0166.jpg"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "dataset_id": "ds_ilx0l7",
+    "page": 55,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ilx0l7/images/55?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1566_0055.jpg"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "dataset_id": "ds_ilx0l7",
+    "page": 110,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ilx0l7/images/110?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1566_0110.jpg"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "dataset_id": "ds_ilx0l7",
+    "page": 166,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ilx0l7/images/166?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Strasbourg_1566_0166.jpg"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "dataset_id": "ds_9m13nh",
+    "page": 102,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9m13nh/images/102?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/The_Hague_1758_0102.jpg"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "dataset_id": "ds_9m13nh",
+    "page": 205,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9m13nh/images/205?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/The_Hague_1758_0205.jpg"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "dataset_id": "ds_9m13nh",
+    "page": 308,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9m13nh/images/308?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/The_Hague_1758_0308.jpg"
+  },
+  {
+    "edition": "Venice_1482",
+    "dataset_id": "ds_6vegrr",
+    "page": 71,
+    "fraction": 0.25,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/71?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Venice_1482_0071.jpg"
+  },
+  {
+    "edition": "Venice_1482",
+    "dataset_id": "ds_6vegrr",
+    "page": 142,
+    "fraction": 0.5,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/142?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Venice_1482_0142.jpg"
+  },
+  {
+    "edition": "Venice_1482",
+    "dataset_id": "ds_6vegrr",
+    "page": 213,
+    "fraction": 0.75,
+    "url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/213?variant=preview",
+    "path": "/Users/mia/dev/personal/elements-dh/llm_cost_analysis/report_2026-11-14/scan_samples/Venice_1482_0213.jpg"
+  }
+]
