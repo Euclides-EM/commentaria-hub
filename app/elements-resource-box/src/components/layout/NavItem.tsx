@@ -3,6 +3,7 @@ import styled from "@emotion/styled";
 import { FaExternalLinkAlt } from "react-icons/fa";
 import { css } from "@emotion/react";
 import {
+  ABOUT_ROUTE,
   CATALOGUE_ROUTE,
   GALLERY_ROUTE,
   HOME_ROUTE,
@@ -206,9 +207,16 @@ export const NavItems = ({ mobile }: { mobile: boolean }) => {
           to={MAP_ROUTE}
           active={location.pathname === MAP_ROUTE}
           mobile={mobile}
-          hideSeparator
         >
           Map
+        </NavItem>
+        <NavItem
+          to={ABOUT_ROUTE}
+          active={location.pathname === ABOUT_ROUTE}
+          mobile={mobile}
+          hideSeparator
+        >
+          About
         </NavItem>
         <DevNavItem mobile={mobile} hideSeparator>
           <ActionsMenu
