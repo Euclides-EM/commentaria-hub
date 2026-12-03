@@ -28,7 +28,7 @@ func TestEditionCSVUpsertShelfmarksPersistsAvailabilityMetadata(t *testing.T) {
 		}},
 	}
 
-	if err := NewEditionCSV(metadataDir, nil).upsertShelfmarks(edition); err != nil {
+	if err := NewEditionCSV(metadataDir, "", nil).upsertShelfmarks(edition); err != nil {
 		t.Fatal(err)
 	}
 	_, rows, err := storecsv.LoadCSVRecords(path)
@@ -65,7 +65,7 @@ func TestEditionCSVUpsertShelfmarkKeepsEditionCacheWarm(t *testing.T) {
 		}
 	}
 
-	store := NewEditionCSV(metadataDir, nil)
+	store := NewEditionCSV(metadataDir, "", nil)
 	if err := store.WarmCache(); err != nil {
 		t.Fatal(err)
 	}
@@ -117,7 +117,7 @@ func TestEditionCSVUpsertShelfmarkClearsImages(t *testing.T) {
 		}
 	}
 
-	store := NewEditionCSV(metadataDir, nil)
+	store := NewEditionCSV(metadataDir, "", nil)
 	if err := store.WarmCache(); err != nil {
 		t.Fatal(err)
 	}
