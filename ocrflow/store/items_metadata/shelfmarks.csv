@@ -416,8 +416,7 @@ Cambridge_1703,,https://www.google.com/books/edition/Elementa_geometri%C3%A6_pla
 Rome_1574,,https://www.google.com/books/edition/Euclidis_Elementorum_libri_XV/9E2xEit4CKkC,Rome_1574_tp.jpeg,,,,unknown,none,,shm_9812e526537a,none
 Rome_1574,2,https://www.google.fr/books/edition/Euclidis_Posteriores_libri_sex_a_X_ad_XV/tJloAAAAcAAJ,,,,,unknown,none,,shm_84b6fcff5fb7,none
 Rome_1574,1,https://babel.hathitrust.org/cgi/pt?id=ucm.5316864701,,,,,no commercial use https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google,none,,shm_02b91deccda5,none
-Rome_1574,1,https://dlc.mpg.de/image/1860505074/5/,,,,,Public Domain,none,,shm_559a86acf307,none
-Rome_1574,1,https://dlc.mpg.de/!metadata/868386588/5/-/,rome_1574_tp_wv9gqt.jpg,,,,Public Domain,none,,shm_3487897b7b2f,none
+Rome_1574,1,https://dlc.mpg.de/image/1860505074/5/,,,,,Public Domain Mark 1.0,none,Contains both volumes 1 and 2,shm_559a86acf307,none
 Cologne_1607,,https://www.google.com/books/edition/Antonii_Possevini_Mantvani_Societatis_Ie/yqWtNTuCDvgC,Cologne_1607_tp.png,,,,,,,,
 Cologne_1627,,https://www.google.com/books/edition/Elementa/vns-AAAAcAAJ,Cologne_1627_tp.png,,,,,,,,
 Lyon_1660,,,,,,,,,,,
@@ -587,7 +586,7 @@ Paris_1634,5,https://www.google.com/books/edition/Cursus_mathematicus_nova_brevi
 Paris_1634,1,https://diglib.hab.de/drucke/27-9-geom/start.htm,,,,,Public domain,none,,shm_78d8c519557a,none
 Paris_1634,6,https://www.google.com/books/edition/Supplementum_Cursus_mathematici_continen/5_dsTRSiW68C,,,,,,none,,shm_6c9d83029aaa,none
 Paris_1634,6,https://gallica.bnf.fr/ark:/12148/bpt6k87020213?rk=64378;0,,,,,Public domain,none,,shm_9f45c3638e60,none
-Alcala_1637,,https://www.google.com/books/edition/Elementos_geometricos_de_Euclides_philos/9GH8RqDkKmsC,Alcala_1637_tp.png,,,,,,,,
+Alcala_1637,,https://www.google.com/books/edition/Elementos_geometricos_de_Euclides_philos/9GH8RqDkKmsC,Alcala_1637_tp.png,,,,,none,,shm_01d1c9b3a6d7,none
 Hamburg_1638,,https://www.google.com/books/edition/Euklides_zes_eerste_boekken_van_de_begin/iYrka6yi4XQC,Hamburg_1638_tp.png,,,,,,,,
 Paris_1639,,https://www.google.com/books/edition/Les_six_premiers_livres_des_%C3%A9l%C3%A9ments_d/q5qYhOGvzP4C,Paris_1639_tp.jpeg,,,,unknown,none,,shm_c32074f2046f,none
 Paris_1639,1,https://gallica.bnf.fr/ark:/12148/bpt6k8720488k?rk=107296;4,,,,,Public domain,none,,shm_c9e25ee155d2,none
@@ -862,8 +861,8 @@ Valencia_1673,1,https://books.google.com/books?id=BfjEu-2mhHsC,,,,,,,,,
 Valencia_1673,1,https://books.google.com/books?id=TdL1lYO2z6cC,,,,,,,,,
 Florence_1674,,https://www.google.com/books/edition/Qvinto_libro_degli_Elementi_d_Evclide/WvhJAAAAMAAJ,Florence_1674_tp.png,,,,,,,,
 London_1678a,,https://www.google.co.il/books/edition/Euclidis_Elementa_geometrica/Hqt6VuakZkoC,London_1678a_tp.png,London_1678a_frontispiece.png,,,,none,,shm_d3b045df91b3,none
-Rome_1679,,https://www.google.com/books/edition/Euclides_restitutus_denu%C3%B2_limatus_siue/8n07S9c7y6wC,Rome_1679_tp.png,,,,,,,,
-Rome_1679,1,http://books.google.com/books?vid=IBNR:CR000422315,,,,,,,,,
+Rome_1679,,https://www.google.com/books/edition/Euclides_restitutus_denu%C3%B2_limatus_siue/8n07S9c7y6wC,Rome_1679_tp.png,,,,,none,,shm_f4d4e601064f,none
+Rome_1679,1,http://books.google.com/books?vid=IBNR:CR000422315,,,,,,none,,shm_e0650698fcbc,none
 The_Hague_1683,,https://www.google.co.il/books/edition/Nouveaux_%C3%A9l%C3%A9ments_de_g%C3%A9om%C3%A9trie/-mgVAAAAQAAJ,the_hague_1683_tp_lr8nny.png,,,,,none,,shm_0eba1473427f,none
 Paris_1689,1,https://www.google.com/books/edition/Nouveaux_%C3%A9l%C3%A9mens_des_math%C3%A9matiques_ou/jh9evFRNYsEC,Paris_1689_tp.png,,,,,none,,shm_906a4d7ff5e4,none
 Venice_1491,,https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up,Venice_1491_tp.jpeg,,,,,,,,
@@ -1466,7 +1465,7 @@ LQNZBJ,1,https://www.google.com/books/edition/Deux_liures_d_Autolyce_l_vn_de_la_
 7Y5IWJ,1,https://www.google.com/books/edition/L_arithmetique/P845AAAAcAAJ,7Y5IWJ_tp_1.png,,,,,,,,
 EN496R,1,https://gallica.bnf.fr/ark:/12148/bpt6k62793184,EN496R_tp_1.jpeg,,,,,,,,
 RH6KEE,1,https://www.google.com/books/edition/La_castram%C3%A9tation_descrite_selon_l_ordo/k_FKY70BnGsC,RH6KEE_tp_1.png,,,,,,,,
-1QQS64,1,https://gallica.bnf.fr/ark:/12148/bpt6k10432175,1QQS64_tp_1.jpeg,,,,,,,,
+1QQS64,1,https://gallica.bnf.fr/ark:/12148/bpt6k10432175,1QQS64_tp_1.jpeg,,,,,none,,shm_9251983416b3,none
 N000JX,1,https://books.google.com/books?id=mHuuR9GTpVoC,,,,,,,,,
 N000JX,1,http://bdh-rd.bne.es/viewer.vm?id=0000079001&page=1,,,,,,,,,
 N000JX,1,https://books.google.com/books?id=Vw7LmBrKluIC,,,,,,,,,
@@ -1587,9 +1586,9 @@ JZ3MT9,1,https://babel.hathitrust.org/cgi/pt?id=ucm.5320258006,,,,,,,,,
 NYJL4C,1,https://archive.org/details/rabdologiaseunu00napi/page/n3/mode/2up,nyjl4c_tp_dgxpt3.png,,,,,,,,
 OGXS5A,1,https://books.google.fr/books?id=VukHAQAAIAAJ,ogxs5a_tp_heuahs.png,,,,,,,,
 4C287U,1,https://books.google.co.uk/books?id=Kh8PAAAAQAAJ&newbks=1&newbks_redir=0&dq=Tables%20des%20sinus%2C%20tangentes%20et%20secantes%2C%20selon%20le%20raid%20de%20100000%20parties.%20Avec%20un%20traict%C3%A9%20succinct%20de%20la%20trigonometrie%20tant%20des%20,4c287u_tp_aavh3a.png,,,,,,,,
-5ZF83O,1,https://search.proquest.com/docview/2090364692,,,,,,,,,
+5ZF83O,1,https://search.proquest.com/docview/2090364692,5zf83o_tp_msb2yg.jpg,,,,ProQuest,none,,shm_76e99b8e9c2c,none
 WNYVAP,1,https://search.proquest.com/docview/2090303459,,,,,,,,,
-136K7I,1,https://search.proquest.com/docview/2090351232,,,,,,,,,
+136K7I,1,https://search.proquest.com/docview/2090351232,136k7i_tp_n64j9d.jpg,,,,ProQuest,none,,shm_65b824fea307,none
 WOQG2Q,1,https://www.google.co.il/books/edition/Fortification_ou_Architecture_militaire/flNZn8Vh1EsC,woqg2q_tp_1kw8dr.png,,,,,,,,
 MMJVXG,1,https://www.google.co.il/books/edition/L_arithmique_de_Simon_Stevin_de_Bruges/SMVbAAAAQAAJ,mmjvxg_tp_3r1fkj.png,,,,,,,,
 9D1KT8,1,https://archive.org/details/bub_gb_vSAYyWVBK9YC,9d1kt8_tp_sdvam9.png,,,,Public Domain,,,,
@@ -1793,7 +1792,7 @@ JAXZ32,1,http://digi.ub.uni-heidelberg.de/diglit/drwFronsperger1564,jaxz32_tp_1p
 6O1M8T,1,http://nbn-resolving.de/urn:nbn:de:gbv:3:1-108212,6o1m8t_tp_x64oyd.png,,,,,,,,
 6O1M8T,1,http://data.onb.ac.at/ABO/+Z221192500,,,,,,,,,
 0MWU9Z,1,http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb10144831-6,0mwu9z_tp_p0a0c7.png,,,,,,,,
-JOKTJ5,1,http://resolver.staatsbibliothek-berlin.de/SBB00018A1000000000,joktj5_tp_0u2xis.png,,,,,,,,
+JOKTJ5,1,http://resolver.staatsbibliothek-berlin.de/SBB00018A1000000000,joktj5_tp_0u2xis.png,,,,,none,,shm_9303f11a28e3,none
 FDN0SH,3,http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00087037-2,fdn0sh_tp_hamyak.png,,,,,,,,
 FDN0SH,2,https://www.digitale-sammlungen.de/en/view/bsb00087036,,,,,,,,,
 RQDAGU,1,http://www.mdz-nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb11202694-9,rqdagu_tp_32t3bb.png,,,,,,,,
@@ -1875,7 +1874,7 @@ JBU149,1,https://books.google.nl/books?id=z2NhAAAAcAAJ,jbu149_tp_pq4gox.png,,,,,
 VDXMMX,1,http://books.google.com/books?vid=IBNN:BNA01001462217,,,,,,,,,
 T09SZ3,1,https://search.proquest.com/docview/2230617723,,,,,,,,,
 T09SZ3,1,https://search.proquest.com/docview/2090355407,,,,,,,,,
-IZ7AER,1,http://digital.slub-dresden.de/ppn27260884X,,,,,,,,,
+IZ7AER,1,http://digital.slub-dresden.de/ppn27260884X,,,,,,none,,shm_0848d9b3f9bf,none
 PCZHG5,1,https://search.proquest.com/docview/2090315457,,,,,,,,,
 CHUVGJ,1,http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10164604-6,,,,,,,,,
 CHUVGJ,1,https://search.proquest.com/docview/2090355427,,,,,,,,,
@@ -1918,7 +1917,7 @@ FF0SVB,1,https://app.transkribus.org/sites/noscemus/doc/833197?colId=88639,,,,,C
 VDXMMX,1,https://app.transkribus.org/sites/noscemus/doc/921412?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Cavalieri, Bonaventura - Geometria indivisibilibus continuorum promota. Bologna 1653.pdf",,
 T09SZ3,1,https://app.transkribus.org/sites/noscemus/doc/897958?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Descartes, René et al. - Geometria a Renato des Cartes edita Amsterdam 1659–1661.pdf",,
 Venice_1482,1,https://app.transkribus.org/sites/noscemus/doc/911544?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Euclides & Campanus, Johannes - Elementa. Venice 1482.pdf",shm_9dcab010f183,none
-IZ7AER,1,https://app.transkribus.org/sites/noscemus/doc/918652?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Faulhaber Johannes & Remmelin, Johann - Mathematici tractatus duo. Frankfurt am Main 1610.pdf",,
+IZ7AER,1,https://app.transkribus.org/sites/noscemus/doc/918652?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Faulhaber Johannes & Remmelin, Johann - Mathematici tractatus duo. Frankfurt am Main 1610.pdf",shm_79b971190816,none
 PCZHG5,1,https://app.transkribus.org/sites/noscemus/doc/899969?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Finé, Oronce - Quadratura circuli ... Paris 1544.pdf",,
 CHUVGJ,1,https://app.transkribus.org/sites/noscemus/doc/901016?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Maurolico, Francesco - Arithmeticorum libri II. Venice 1575.pdf",,
 M5BOCD,1,https://app.transkribus.org/sites/noscemus/doc/608636?colId=88639,,,,,CC BY 4.0 (NOSCEMUS),external,"Transkribus: Mizauld, Antoine - De mundi sphaera. Paris 1552.pdf",,
@@ -1979,3 +1978,5 @@ Rome_1589,1,https://www.digitale-sammlungen.de/en/view/bsb11770102,,,,,https://r
 Arnhem_1605,1,https://www.e-rara.ch/doi/10.3931/e-rara-16309,,,,,Public Domain Mark,none,,shm_8f0ab5a87a0b,none
 Arnhem_1605a,1,https://www.e-rara.ch/doi/10.3931/e-rara-16310,,,,,Public Domain Mark,none,,shm_5e721f2c742c,none
 H5LJ0J,1,https://books.google.fr/books?id=Iqqo_NcuUZUC,h5lj0j_tp_di7r7a.png,,,,,none,,shm_ca8986bd6b98,none
+Frankfurt_1607,1,https://dlc.mpg.de/!metadata/868386588/5/-/,,,,,https://dlc.mpg.de/!metadata/868386588/5/-/,none,,shm_1c04ab655379,none
+70Q8M8,1,https://archive.org/details/OEXV810_3_P2/page/n9/mode/2up,,,,,Public Domain,none,,shm_d9a01212d976,none

@@ -7,7 +7,6 @@ import { BsBoundingBoxCircles } from "react-icons/bs";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { NavItems } from "./NavItem";
 import { Row } from "../common.ts";
-import { inEuclidesMode } from "../../utils/mode.ts";
 import { useNavigateWithQuery } from "../../utils/navigationUtils";
 
 const NavContainer = styled.nav`
@@ -84,9 +83,7 @@ export function MobileNavigation() {
         <Row gap={4}>
           <TitleContainer>
             <SiteTitle onClick={() => navigateWithQuery(HOME_ROUTE)}>
-              {inEuclidesMode()
-                ? "Commentaria in Euclidem"
-                : "Euclid's Elements: A Resource Box"}
+              Commentaria in Euclidem
             </SiteTitle>
             <StyledBoxIcon onClick={() => navigateWithQuery(HOME_ROUTE)} />
           </TitleContainer>
