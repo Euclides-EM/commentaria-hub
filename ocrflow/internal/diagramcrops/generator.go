@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/config"
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/futils"
 )
 
 type volumeInfo struct {
@@ -77,6 +78,53 @@ func GenerateFromPaths(diagramsPath, diagramsLocalDir, itemsMetadataDir string, 
 	}
 
 	return g.generateAllDiagramData(directories)
+}
+
+// DeleteEditionData removes an edition's diagram metadata JSON and, when
+// diagramsPath resolves to a local directory, any diagram crop directories for
+// the edition (including <key>_volN).
+func DeleteEditionData(diagramsPath, diagramsLocalDir, key string) error {
+	key = strings.TrimSpace(key)
+	if key == "" || key == "." || key == ".." || strings.ContainsAny(key, "/\\") {
+		return fmt.Errorf("invalid edition key for diagram cleanup: %q", key)
+	}
+	if diagramsLocalDir != "" {
+		metaPath, err := futils.SafeJoin(diagramsLocalDir, key+".json")
+		if err != nil {
+			return fmt.Errorf("resolve diagram metadata path for %s: %w", key, err)
+		}
+		if err := os.Remove(metaPath); err != nil && !os.IsNotExist(err) {
+			return fmt.Errorf("delete diagram metadata %s: %w", metaPath, err)
+		}
+	}
+
+	diagramsSourceDir, err := localDiagramsSourceDir(diagramsPath)
+	if err != nil {
+		return err
+	}
+	if diagramsSourceDir == "" {
+		return nil
+	}
+	entries, err := os.ReadDir(diagramsSourceDir)
+	if err != nil {
+		if os.IsNotExist(err) {
+			return nil
+		}
+		return fmt.Errorf("read diagram source dir %s: %w", diagramsSourceDir, err)
+	}
+	for _, entry := range entries {
+		if !entry.IsDir() || BaseKey(entry.Name()) != key {
+			continue
+		}
+		dirPath, err := futils.SafeJoin(diagramsSourceDir, entry.Name())
+		if err != nil {
+			return fmt.Errorf("resolve diagram directory %s: %w", entry.Name(), err)
+		}
+		if err := os.RemoveAll(dirPath); err != nil {
+			return fmt.Errorf("delete diagram directory %s: %w", dirPath, err)
+		}
+	}
+	return nil
 }
 
 func localDiagramsSourceDir(pathOrURL string) (string, error) {

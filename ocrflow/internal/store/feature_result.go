@@ -1010,3 +1010,43 @@ func cloneResultWithAnnotationID(res *feature.Result, annotationID string) *feat
 
 	return &clone
 }
+
+// DeleteByEditionID removes all edition-scoped feature results and values for editionID.
+func (s *FeatureResultSql) DeleteByEditionID(editionID string) error {
+	if strings.TrimSpace(editionID) == "" {
+		return nil
+	}
+	tx, err := s.db.Begin()
+	if err != nil {
+		return fmt.Errorf("delete edition feature results: begin: %w", err)
+	}
+	defer func() { _ = tx.Rollback() }()
+
+	if _, err := tx.Exec(`DELETE FROM edition_feature_result_values WHERE edition_id = ?`, editionID); err != nil {
+		return fmt.Errorf("delete edition feature result values: %w", err)
+	}
+	if _, err := tx.Exec(`DELETE FROM edition_feature_results WHERE edition_id = ?`, editionID); err != nil {
+		return fmt.Errorf("delete edition feature results: %w", err)
+	}
+	return tx.Commit()
+}
+
+// DeleteByDatasetPageKey removes all dataset-scoped feature results and values for (datasetID, pageKey).
+func (s *FeatureResultSql) DeleteByDatasetPageKey(datasetID, pageKey string) error {
+	if strings.TrimSpace(datasetID) == "" || strings.TrimSpace(pageKey) == "" {
+		return nil
+	}
+	tx, err := s.db.Begin()
+	if err != nil {
+		return fmt.Errorf("delete dataset page feature results: begin: %w", err)
+	}
+	defer func() { _ = tx.Rollback() }()
+
+	if _, err := tx.Exec(`DELETE FROM feature_result_values WHERE dataset_id = ? AND page_key = ?`, datasetID, pageKey); err != nil {
+		return fmt.Errorf("delete dataset page feature result values: %w", err)
+	}
+	if _, err := tx.Exec(`DELETE FROM feature_results WHERE dataset_id = ? AND page_key = ?`, datasetID, pageKey); err != nil {
+		return fmt.Errorf("delete dataset page feature results: %w", err)
+	}
+	return tx.Commit()
+}

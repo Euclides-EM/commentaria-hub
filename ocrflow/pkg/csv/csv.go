@@ -84,6 +84,13 @@ func UpsertRowWithOptions(csvPath, keyField, key string, row map[string]string, 
 
 // DeleteRows removes all rows where keyField == key.
 func DeleteRows(csvPath, keyField, key string) error {
+	return DeleteRowsFunc(csvPath, func(r map[string]string) bool {
+		return r[keyField] == key
+	})
+}
+
+// DeleteRowsFunc removes all rows for which shouldDelete returns true.
+func DeleteRowsFunc(csvPath string, shouldDelete func(row map[string]string) bool) error {
 	header, rows, err := LoadCSVRecords(csvPath)
 	if err != nil {
 		if os.IsNotExist(err) {
@@ -91,11 +98,14 @@ func DeleteRows(csvPath, keyField, key string) error {
 		}
 		return err
 	}
-	var kept []map[string]string
+	kept := make([]map[string]string, 0, len(rows))
 	for _, r := range rows {
-		if r[keyField] != key {
+		if !shouldDelete(r) {
 			kept = append(kept, r)
 		}
+	}
+	if len(kept) == len(rows) {
+		return nil
 	}
 	return SaveCSVRecords(csvPath, header, kept)
 }

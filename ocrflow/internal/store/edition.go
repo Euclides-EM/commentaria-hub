@@ -13,6 +13,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/diagramcrops"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/model"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/cache"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/csv"
@@ -43,6 +44,11 @@ const (
 	relVisualElements   = "visual_elements.csv"
 	relVisualElementsEx = "visual_elements_examples.csv"
 	relLocators         = "locators.csv"
+	relTitlePage        = "title_page.csv"
+	relFrontispiece     = "frontispiece.csv"
+	relDottedLines      = "dotted_lines.csv"
+	relMentions         = "mentions.csv"
+	relConnections      = "connections.csv"
 	relDiagramDirs      = "diagram-directories.json"
 )
 
@@ -586,23 +592,211 @@ func (s *EditionCSV) DeleteEdition(key string) error {
 	if !s.cacheStore.IsWarm() {
 		return cacheWarmupError
 	}
+	locatorKeys, err := s.unreferencedLocatorKeysForEdition(key)
+	if err != nil {
+		return fmt.Errorf("error collecting locators for edition %s: %w", key, err)
+	}
+
 	for _, rel := range []string{
 		relItemsManuscript, relItemsPrint, relMDManuscript, relMDPrint,
 		relReviews, relShelfmarks, relTranscriptions, relTranslations,
 		relCorpuses, relBibliography, relVisualElements,
-		relVisualElementsEx, relLocators,
+		relVisualElementsEx, relTitlePage, relFrontispiece,
+		relDottedLines, relMentions,
 	} {
 		if err := csv.DeleteRows(s.csvPath(rel), "key", key); err != nil {
 			return fmt.Errorf("error deleting edition from %s: %w", rel, err)
 		}
 	}
-	// cluster_items uses item_key for edition membership
-	if err := csv.DeleteRows(s.csvPath(relClusterItems), "item_key", key); err != nil {
-		return fmt.Errorf("error deleting edition from cluster items: %w", err)
+	if err := csv.DeleteRowsFunc(s.csvPath(relConnections), func(r map[string]string) bool {
+		return r["key1"] == key || r["key2"] == key
+	}); err != nil {
+		return fmt.Errorf("error deleting edition from %s: %w", relConnections, err)
+	}
+	if err := csv.DeleteRowsFunc(s.csvPath(relLocators), func(r map[string]string) bool {
+		if r["key"] == key {
+			return true
+		}
+		_, unreferenced := locatorKeys[r["key"]]
+		return unreferenced
+	}); err != nil {
+		return fmt.Errorf("error deleting edition from %s: %w", relLocators, err)
+	}
+	affectedOtherItems, err := s.deleteEditionClusters(key)
+	if err != nil {
+		return err
+	}
+	if err := s.removeEditionFromDiagramDirectories(key); err != nil {
+		return fmt.Errorf("error deleting edition from %s: %w", relDiagramDirs, err)
+	}
+	for _, otherKey := range affectedOtherItems {
+		if _, cached := s.cacheStore.Get(otherKey); !cached {
+			continue
+		}
+		if reloaded, err := s.loadEditionByKey(otherKey); err == nil && reloaded != nil {
+			s.cacheStore.Set(otherKey, reloaded)
+		}
 	}
 	s.cacheStore.Delete(key)
-	s.onDelete(key)
+	if s.onDelete != nil {
+		s.onDelete(key)
+	}
 	return nil
+}
+
+// OtherEditionReferencedImageBasenames returns image basenames referenced in
+// shelfmarks or visual element examples by editions other than excludeKey.
+func (s *EditionCSV) OtherEditionReferencedImageBasenames(excludeKey string) (map[string]struct{}, error) {
+	referenced := make(map[string]struct{})
+	shRows, err := s.loadCSVRecordsOptional(relShelfmarks)
+	if err != nil {
+		return nil, err
+	}
+	for _, r := range shRows {
+		if r["key"] == excludeKey {
+			continue
+		}
+		for _, col := range []string{"title_page_img", "frontispiece_img"} {
+			if base := futils.SafeBase(r[col]); base != "" && base != ".." {
+				referenced[base] = struct{}{}
+			}
+		}
+	}
+	exRows, err := s.loadCSVRecordsOptional(relVisualElementsEx)
+	if err != nil {
+		return nil, err
+	}
+	for _, r := range exRows {
+		if r["key"] == excludeKey {
+			continue
+		}
+		if base := futils.SafeBase(r["path"]); base != "" && base != ".." {
+			referenced[base] = struct{}{}
+		}
+	}
+	return referenced, nil
+}
+
+func (s *EditionCSV) unreferencedLocatorKeysForEdition(key string) (map[string]struct{}, error) {
+	candidateKeys := make(map[string]struct{})
+	otherKeys := make(map[string]struct{})
+	for _, rel := range []string{relVisualElements, relVisualElementsEx} {
+		rows, err := s.loadCSVRecordsOptional(rel)
+		if err != nil {
+			return nil, err
+		}
+		for _, r := range rows {
+			locKey := strings.TrimSpace(r["locator_key"])
+			if locKey == "" {
+				continue
+			}
+			if r["key"] == key {
+				candidateKeys[locKey] = struct{}{}
+			} else {
+				otherKeys[locKey] = struct{}{}
+			}
+		}
+	}
+	for k := range otherKeys {
+		delete(candidateKeys, k)
+	}
+	return candidateKeys, nil
+}
+
+func (s *EditionCSV) deleteEditionClusters(key string) ([]string, error) {
+	ciRows, err := s.loadCSVRecordsOptional(relClusterItems)
+	if err != nil {
+		return nil, fmt.Errorf("error loading cluster items: %w", err)
+	}
+	if len(ciRows) == 0 {
+		return nil, nil
+	}
+
+	affectedClusters := make(map[string]struct{})
+	for _, r := range ciRows {
+		if r["item_key"] == key && r["cluster_key"] != "" {
+			affectedClusters[r["cluster_key"]] = struct{}{}
+		}
+	}
+	if len(affectedClusters) == 0 {
+		return nil, nil
+	}
+
+	remainingCounts := make(map[string]int, len(affectedClusters))
+	seenOther := make(map[string]struct{})
+	var affectedOtherItems []string
+	for _, r := range ciRows {
+		ck := r["cluster_key"]
+		if _, ok := affectedClusters[ck]; !ok || r["item_key"] == key {
+			continue
+		}
+		remainingCounts[ck]++
+		if itemKey := r["item_key"]; itemKey != "" {
+			if _, ok := seenOther[itemKey]; !ok {
+				seenOther[itemKey] = struct{}{}
+				affectedOtherItems = append(affectedOtherItems, itemKey)
+			}
+		}
+	}
+
+	clustersToDrop := make(map[string]struct{})
+	for ck := range affectedClusters {
+		if remainingCounts[ck] < 2 {
+			clustersToDrop[ck] = struct{}{}
+		}
+	}
+
+	if err := csv.DeleteRowsFunc(s.csvPath(relClusterItems), func(r map[string]string) bool {
+		if r["item_key"] == key {
+			return true
+		}
+		_, drop := clustersToDrop[r["cluster_key"]]
+		return drop
+	}); err != nil {
+		return nil, fmt.Errorf("error deleting edition from cluster items: %w", err)
+	}
+
+	if len(clustersToDrop) > 0 {
+		if err := csv.DeleteRowsFunc(s.csvPath(relClusters), func(r map[string]string) bool {
+			_, drop := clustersToDrop[r["key"]]
+			return drop
+		}); err != nil {
+			return nil, fmt.Errorf("error deleting empty clusters: %w", err)
+		}
+	}
+
+	return affectedOtherItems, nil
+}
+
+func (s *EditionCSV) removeEditionFromDiagramDirectories(key string) error {
+	path := s.csvPath(relDiagramDirs)
+	data, err := os.ReadFile(path)
+	if err != nil {
+		if os.IsNotExist(err) {
+			return nil
+		}
+		return err
+	}
+	var keys []string
+	if err := json.Unmarshal(data, &keys); err != nil {
+		return err
+	}
+	kept := make([]string, 0, len(keys))
+	for _, k := range keys {
+		if diagramcrops.BaseKey(strings.TrimSpace(k)) == key {
+			continue
+		}
+		kept = append(kept, k)
+	}
+	if len(kept) == len(keys) {
+		return nil
+	}
+	b, err := json.MarshalIndent(kept, "", "  ")
+	if err != nil {
+		return err
+	}
+	b = append(b, '\n')
+	return os.WriteFile(path, b, 0o644)
 }
 
 func (s *EditionCSV) GetEditionByID(key string) (*model.Edition, error) {

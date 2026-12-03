@@ -4,10 +4,16 @@ import (
 	"errors"
 	"fmt"
 	"maps"
+	"os"
+	"path/filepath"
 	"strings"
 
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/diagramcrops"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/model"
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/model/titlepage"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/store"
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/internal/store/filesys"
+	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/futils"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/idgen"
 	"github.com/Euclides-EM/commentaria-hub/ocrflow/pkg/search"
 	"github.com/samber/lo"
@@ -37,9 +43,14 @@ type editionFeatureFilter struct {
 }
 
 type Edition struct {
-	editionStore       *store.EditionCSV
-	facsimileStore     *store.FacsimileSQL
-	featureResultStore *store.FeatureResultSql
+	editionStore           *store.EditionCSV
+	facsimileStore         *store.FacsimileSQL
+	featureResultStore     *store.FeatureResultSql
+	facsimileSvc           *Facsimile
+	datasetSvc             *Dataset
+	annotationSvc          *Annotation
+	fileSysMgt             *filesys.Manager
+	facsimilesDiagramsPath string
 }
 
 func NewEditionService(editionStore *store.EditionCSV, facsimileStore *store.FacsimileSQL, featureResultStore *store.FeatureResultSql) *Edition {
@@ -48,6 +59,16 @@ func NewEditionService(editionStore *store.EditionCSV, facsimileStore *store.Fac
 		facsimileStore:     facsimileStore,
 		featureResultStore: featureResultStore,
 	}
+}
+
+// SetCleanupDeps configures optional services and paths needed for full data
+// cleanup when deleting an edition.
+func (e *Edition) SetCleanupDeps(facsimileSvc *Facsimile, datasetSvc *Dataset, annotationSvc *Annotation, fileSysMgt *filesys.Manager, facsimilesDiagramsPath string) {
+	e.facsimileSvc = facsimileSvc
+	e.datasetSvc = datasetSvc
+	e.annotationSvc = annotationSvc
+	e.fileSysMgt = fileSysMgt
+	e.facsimilesDiagramsPath = strings.TrimSpace(facsimilesDiagramsPath)
 }
 
 // SearchEditions applies API search filters, including edition feature-backed fields.
@@ -176,6 +197,9 @@ func (e *Edition) ListEditions(filter func(e any) bool, orderBy func(e1, e2 any)
 }
 
 func (e *Edition) addSubjectCategories(editions []*model.Edition) error {
+	if e.featureResultStore == nil {
+		return nil
+	}
 	keys := lo.Map(editions, func(edition *model.Edition, _ int) string { return edition.Key })
 	valuesByEdition, err := e.featureResultStore.ListEditionFeatureValues(subjectCategoriesFeatureID, keys)
 	if err != nil {
@@ -279,19 +303,215 @@ func (e *Edition) DeleteEdition(key string) error {
 	if existing == nil {
 		return fmt.Errorf("%w: edition with key %s does not exist", ErrEditionNotFound, key)
 	}
-	// Delete associated facsimiles
-	facs, err := e.facsimileStore.ListFacsimiles([]string{key})
+
+	editionImageNames := collectEditionImageBasenames(existing)
+	otherEditionImageNames, err := e.editionStore.OtherEditionReferencedImageBasenames(key)
 	if err != nil {
-		return fmt.Errorf("failed to list facsimiles for edition %s: %w", key, err)
+		return fmt.Errorf("failed to check image references for other editions: %w", err)
 	}
-	for _, fac := range facs {
-		if err := e.facsimileStore.DeleteFacsimile(fac.ID); err != nil {
-			return fmt.Errorf("failed to delete facsimile %s for edition %s: %w", fac.ID, key, err)
+
+	// Delete associated datasets and facsimiles (including local PDFs and dataset files).
+	var facs []*model.Facsimile
+	if e.facsimileStore != nil {
+		facs, err = e.facsimileStore.ListFacsimiles([]string{key})
+		if err != nil {
+			return fmt.Errorf("failed to list facsimiles for edition %s: %w", key, err)
 		}
 	}
-	// Delete edition
+	facIDs := make(map[string]struct{}, len(facs))
+	for _, fac := range facs {
+		if fac != nil && fac.ID != "" {
+			facIDs[fac.ID] = struct{}{}
+		}
+	}
+	if e.datasetSvc != nil {
+		datasets, err := e.datasetSvc.List(nil, nil)
+		if err != nil {
+			return fmt.Errorf("failed to list datasets for edition %s: %w", key, err)
+		}
+		for _, ds := range datasets {
+			if ds == nil || ds.ID == titlepage.DatasetID {
+				continue
+			}
+			_, linkedByFacsimile := facIDs[ds.FacsimileID]
+			if ds.EditionID != key && !linkedByFacsimile {
+				continue
+			}
+			if err := e.datasetSvc.Delete(ds.ID); err != nil {
+				return fmt.Errorf("failed to delete dataset %s for edition %s: %w", ds.ID, key, err)
+			}
+		}
+	}
+	for _, fac := range facs {
+		if fac == nil {
+			continue
+		}
+		if e.facsimileSvc != nil {
+			if err := e.facsimileSvc.DeleteFacsimile(fac.ID); err != nil {
+				return fmt.Errorf("failed to delete facsimile %s for edition %s: %w", fac.ID, key, err)
+			}
+		} else if e.facsimileStore != nil {
+			if err := e.facsimileStore.DeleteFacsimile(fac.ID); err != nil {
+				return fmt.Errorf("failed to delete facsimile %s for edition %s: %w", fac.ID, key, err)
+			}
+		}
+	}
+
+	if e.fileSysMgt != nil {
+		if err := e.deleteEditionTPSImages(key, editionImageNames, otherEditionImageNames); err != nil {
+			return fmt.Errorf("failed to delete TPS images for edition %s: %w", key, err)
+		}
+	}
+
+	var diagramsLocalDir string
+	if e.fileSysMgt != nil {
+		diagramsLocalDir = filepath.Dir(e.fileSysMgt.DiagramCropsMetadataFile(key))
+	}
+	if diagramsLocalDir != "" || e.facsimilesDiagramsPath != "" {
+		if err := diagramcrops.DeleteEditionData(e.facsimilesDiagramsPath, diagramsLocalDir, key); err != nil {
+			return fmt.Errorf("failed to delete diagram data for edition %s: %w", key, err)
+		}
+	}
+
+	if e.featureResultStore != nil {
+		if err := e.featureResultStore.DeleteByEditionID(key); err != nil {
+			return fmt.Errorf("failed to delete edition feature results for %s: %w", key, err)
+		}
+		if err := e.featureResultStore.DeleteByDatasetPageKey(titlepage.DatasetID, key); err != nil {
+			return fmt.Errorf("failed to delete TPS feature results for %s: %w", key, err)
+		}
+	}
+
+	if e.annotationSvc != nil {
+		if err := e.removeEditionFromTPSAnnotations(key); err != nil {
+			return fmt.Errorf("failed to update TPS annotations for deleted edition %s: %w", key, err)
+		}
+	}
+
+	// Delete edition CSV entries and cache
 	if err := e.editionStore.DeleteEdition(key); err != nil {
 		return fmt.Errorf("failed to delete edition %s: %w", key, err)
+	}
+	return nil
+}
+
+func collectEditionImageBasenames(ed *model.Edition) map[string]struct{} {
+	names := make(map[string]struct{})
+	if ed == nil {
+		return names
+	}
+	for _, sh := range ed.Shelfmarks {
+		for _, img := range []string{sh.TitlePageImg, sh.FrontispieceImg} {
+			if base := futils.SafeBase(img); base != "" && base != ".." {
+				names[base] = struct{}{}
+			}
+		}
+	}
+	for _, ve := range ed.VisualElements {
+		for _, ex := range ve.Examples {
+			if base := futils.SafeBase(ex.Img); base != "" && base != ".." {
+				names[base] = struct{}{}
+			}
+		}
+	}
+	return names
+}
+
+func (e *Edition) deleteEditionTPSImages(key string, editionImages, otherEditionImages map[string]struct{}) error {
+	tpsImgsDir := e.fileSysMgt.DatasetImagesDirByID(titlepage.DatasetID)
+	entries, err := os.ReadDir(tpsImgsDir)
+	if err != nil {
+		if os.IsNotExist(err) {
+			return nil
+		}
+		return fmt.Errorf("read TPS images dir %s: %w", tpsImgsDir, err)
+	}
+
+	candidates := make(map[string]struct{}, len(editionImages))
+	for name := range editionImages {
+		if _, shared := otherEditionImages[name]; !shared {
+			candidates[name] = struct{}{}
+		}
+	}
+	for _, entry := range entries {
+		if entry.IsDir() || !futils.IsImageFile(entry.Name()) {
+			continue
+		}
+		if _, shared := otherEditionImages[entry.Name()]; shared {
+			continue
+		}
+		if tpsImageMatchesEditionKey(entry.Name(), key) {
+			candidates[entry.Name()] = struct{}{}
+		}
+	}
+
+	for name := range candidates {
+		imgPath, err := futils.SafeJoin(tpsImgsDir, name)
+		if err != nil {
+			return fmt.Errorf("resolve TPS image path %s: %w", name, err)
+		}
+		if err := os.Remove(imgPath); err != nil && !os.IsNotExist(err) {
+			return fmt.Errorf("delete TPS image %s: %w", imgPath, err)
+		}
+		for _, variant := range []model.ImageVariant{model.ImageVariantPreview, model.ImageVariantThumb} {
+			variantPath := e.fileSysMgt.DatasetImageVariantPathByID(titlepage.DatasetID, string(variant), name)
+			if err := os.Remove(variantPath); err != nil && !os.IsNotExist(err) {
+				return fmt.Errorf("delete TPS image variant %s: %w", variantPath, err)
+			}
+		}
+	}
+	return nil
+}
+
+func tpsImageMatchesEditionKey(filename, editionKey string) bool {
+	if editionKey == "" {
+		return false
+	}
+	stem := strings.TrimSuffix(filename, filepath.Ext(filename))
+	lowerStem := strings.ToLower(stem)
+	lowerKey := strings.ToLower(editionKey)
+	if !strings.HasPrefix(lowerStem, lowerKey+"_") {
+		return false
+	}
+	rest := lowerStem[len(lowerKey)+1:]
+	for _, kind := range []string{"tp", "frontispiece", "front"} {
+		if rest == kind || strings.HasPrefix(rest, kind+"_") {
+			return true
+		}
+	}
+	return false
+}
+
+func (e *Edition) removeEditionFromTPSAnnotations(key string) error {
+	anns, err := e.annotationSvc.ListAnnotations(titlepage.DatasetID)
+	if err != nil {
+		return err
+	}
+	for _, ann := range anns {
+		if ann == nil || strings.TrimSpace(ann.Pages) == "" {
+			continue
+		}
+		parts := strings.Split(ann.Pages, ",")
+		kept := make([]string, 0, len(parts))
+		changed := false
+		for _, p := range parts {
+			trimmed := strings.TrimSpace(p)
+			if trimmed == "" {
+				continue
+			}
+			if trimmed == key {
+				changed = true
+				continue
+			}
+			kept = append(kept, trimmed)
+		}
+		if !changed {
+			continue
+		}
+		ann.Pages = strings.Join(kept, ",")
+		if _, err := e.annotationSvc.Update(titlepage.DatasetID, ann.ID, ann); err != nil {
+			return err
+		}
 	}
 	return nil
 }
