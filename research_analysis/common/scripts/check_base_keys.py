@@ -49,32 +49,35 @@ def main() -> None:
         key_file(ANALYSIS / "dotted_lines/data/dotted_lines_keys.txt"),
         csv_keys(ANALYSIS / "dotted_lines/data/classifications.csv", "edition_key"),
     )
-    title_rows = ANALYSIS / "title_pages/data/analysis_ready/title_page_corpus.csv"
-    errors += compare("title pages", key_file(TITLE_BASE / "title_page_keys.txt"), csv_keys(title_rows, "title_page_key"))
-    errors += compare(
-        "title-page representatives",
-        key_file(TITLE_BASE / "title_page_representative_keys.txt"),
-        csv_keys(title_rows, "classification_key"),
-    )
-    errors += compare(
-        "Elements representatives",
-        key_file(TITLE_BASE / "title_page_elements_representative_keys.txt"),
-        csv_keys(ANALYSIS / "title_pages/data/analysis_ready/elements_modes.csv", "classification_key"),
-    )
-    errors += compare(
-        "Elements print geography",
-        key_file(TITLE_BASE / "title_page_elements_print_geography_keys.txt"),
-        csv_keys(ROOT / "ocrflow/store/items_metadata/metadata_elements_print.csv", "key"),
-        allow_new=True,
-    )
+    if TITLE_BASE.is_dir():
+        title_rows = ANALYSIS / "title_pages/data/analysis_ready/title_page_corpus.csv"
+        errors += compare("title pages", key_file(TITLE_BASE / "title_page_keys.txt"), csv_keys(title_rows, "title_page_key"))
+        errors += compare(
+            "title-page representatives",
+            key_file(TITLE_BASE / "title_page_representative_keys.txt"),
+            csv_keys(title_rows, "classification_key"),
+        )
+        errors += compare(
+            "Elements representatives",
+            key_file(TITLE_BASE / "title_page_elements_representative_keys.txt"),
+            csv_keys(ANALYSIS / "title_pages/data/analysis_ready/elements_modes.csv", "classification_key"),
+        )
+        errors += compare(
+            "Elements print geography",
+            key_file(TITLE_BASE / "title_page_elements_print_geography_keys.txt"),
+            csv_keys(ROOT / "ocrflow/store/items_metadata/metadata_elements_print.csv", "key"),
+            allow_new=True,
+        )
 
-    checksum_path = TITLE_BASE / "metadata_checksums.sha256"
-    for line in checksum_path.read_text(encoding="utf-8").splitlines():
-        expected, relative = line.split("  ", 1)
-        path = ROOT / relative
-        actual = hashlib.sha256(path.read_bytes()).hexdigest()
-        if actual != expected:
-            print(f"metadata changed: {relative}")
+        checksum_path = TITLE_BASE / "metadata_checksums.sha256"
+        for line in checksum_path.read_text(encoding="utf-8").splitlines():
+            expected, relative = line.split("  ", 1)
+            path = ROOT / relative
+            actual = hashlib.sha256(path.read_bytes()).hexdigest()
+            if actual != expected:
+                print(f"metadata changed: {relative}")
+    else:
+        print("Title-page research moved to euclid-title-pages-research; run its scripts/check_base_keys.py separately.")
 
     if errors:
         raise SystemExit("\n".join(errors))
