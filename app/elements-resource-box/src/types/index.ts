@@ -91,4 +91,5 @@ export const STUDY_CORPUSES: Record<string, string> = {
   tps_experiment_reviewed: "Title Pages (Experiment, Reviewed)",
   tp_nov_26_elements: "Title Pages (November 2026, Elements)",
   tp_nov_26_other: "Title Pages (November 2026, Other Mathematics)",
+  requires_facsimile_lookup: "Requires Facsimile Lookup",
 };
