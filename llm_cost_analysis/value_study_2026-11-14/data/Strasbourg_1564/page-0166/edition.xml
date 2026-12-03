@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, &amp; Latinè. Cui accesserunt Scholia, in quibus quæ ad percipi-enda Geometriæ Elementa spectant, breuiter &amp; dilucidè explicantur, authore Cunrado Dasypodio, Scholæ Argentinensis professore.</title>
+            <title type="short">Euclidis quindecim Elementorum Geometriae primum</title>
+            <title type="translated" xml:lang="en">EUCLID&#39;S FIFTEEN ELEMENTS, FROM THE COMMENTARIES OF THEON, the first. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: from Theon&#39;s Commentaries in Greek, &amp; Latin. To which have been added Scholia, in which those things pertaining to the understanding of the Elements of Geometry are briefly &amp; clearly explained, by the author Conrad Dasypodius, professor of the Strasbourg School.</title>
+            <editor>Conrad Dasypodius</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1564">1564</date>
+            <publisher>Christian Mehl</publisher>
+            <p>Imprint: ARGENTORATI EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p xml:lang="en">Imprint translation: ARGENTORATI&#xA;EXCVdebat Christianus Mylius, M. D. LXIIII.</p>
+            <p>Digital scan: https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1564</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1</note>
+            <note type="shelfmark[0].scan">https://www.google.nl/books/edition/Eukleidu_T%C5%8Dn_Pente_Kai_Deka_Stoichei%C5%8Dn/-rs7AAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1564_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.digitale-sammlungen.de/en/view/bsb00035129?page=6,7</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1564_tp_ma0avq.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="166"></pb>
+      <div type="transcription" n="166">
+        <ab xml:id="transcription_anon_blk_page_166_1" type="running-title">
+          <l xml:id="line_page_166_1_1">LIBER I.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_2" type="page-number">
+          <l xml:id="line_page_166_2_1">141.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_3" type="paragraph">
+          <l xml:id="line_page_166_3_1">oppoſitorum αβε, εδα eſt rectus: ideoq́; αδεβ parallelogrammon, eſt rectangulum, ſed &amp; æquilaterum eſſe fuit demonſtratum. (Concluſio.) Quare αδεβ figura, eſt quadratũ: &amp; eſt deſcriptum à linea recta data αβ. id quod erat faciendum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_4" type="header2">
+          <l xml:id="line_page_166_4_1">Propoſitio quadrageſima ſeptima. Theorema.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_5" type="paragraph">
+          <l xml:id="line_page_166_5_1">
+            <hi rend="dropcap lines=2 style=plain">I</hi>N triangulis rectangulis, quadratum lateris angulum rectum ſubtendentis, eſt æquale quadratis laterum, rectum angulum continentium.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_6" type="paragraph">
+          <l xml:id="line_page_166_6_1">(Explicatio dati.) Sit triangulus rectangulus αβγ, habens angulum βαγ rectum. (Explicatio quæſiti.) dico quod quadratum lateris βγ, ſit æquale quadratis laterum βα, αγ. (Delineatio.) Deſcribatur à linea βγ, quadratum βδεγ: &amp; à linea βα quadratum βη. Præterea à linea αγ quadratum γθ. Ducatur etiam per punctum α, alterutri linearum βδ, γε æquidistans recta linea αλ. demiq́; ducantur duæ lineæ rectæ αδ, ζγ. (De-</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_7" type="signature">
+          <l xml:id="line_page_166_7_1">L 4</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_166_8" type="catchword">
+          <l xml:id="line_page_166_8_1">mon-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

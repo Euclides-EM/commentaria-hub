@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ&#xA;ΤΑ ΣΩΖΟΜΕΝΑ.&#xA;&#xA;EUCLIDIS&#xA;QUAE SUPERSUNT&#xA;OMNIA.&#xA;&#xA;Ex Recensione DAVIDIS GREGORII M. D.&#xA;Astronomiae Professoris Saviliani, &amp; R. S. S.</title>
+            <title type="short">Eukleidou Ta Swzomena, Euclidis quae supersunt omnia</title>
+            <title type="translated" xml:lang="en">OF EUCLID&#xA;THE SURVIVING WORKS.&#xA;&#xA;OF EUCLID&#xA;ALL THAT SURVIVES.&#xA;&#xA;From the edition of DAVID GREGORY, M.D.&#xA;Savilian Professor of Astronomy, &amp; Fellow of the Royal Society.</title>
+            <editor>David Gregory</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Oxford</pubPlace>
+            <date when="1703">1703</date>
+            <p>Imprint: OXONIAE,&#xA;E THEATRO SHELDONIANO, An. Dom. MDCCIII.</p>
+            <p xml:lang="en">Imprint translation: OXFORD,&#xA;From the Sheldonian Theatre, A.D. 1703.</p>
+            <p>Frontispiece: Aristippus Philosophus Socraticus, naufragio cum ejectus ad Rhodiensium&#xA;litus animadvertisset Geometrica schemata descripta, exclamavisse ad&#xA;comites ita dicitur. Bene speremus, Hominum enim vestigia video.&#xA;Vitruvius Architect. lib. 6. Praef.&#xA;&#xA;Joh. Meyssens figuravit, Paul. Pontius sculpsit.</p>
+            <p xml:lang="en">Frontispiece translation: Aristippus, the Socratic philosopher, when shipwrecked and cast ashore on the coast of the Rhodians,&#xA;is said to have noticed geometrical diagrams drawn there, and exclaimed to his companions:&#xA;“Let us take heart, for I see the traces of men.”&#xA;— Vitruvius, *Architecture*, Book 6, Preface&#xA;&#xA;Drawn by Johannes Meyssens, engraved by Paulus Pontius.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10209645</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Oxford_1703</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Printed at &#34;Theatro Sheldoniano&#34;. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin, greek</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="additionalContent">Optica | Catoptrica | Introductio harmonica | Sectio canonis | Phaenomena | Data | De Divisionibus | De levi et ponderoso</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Oxford_1703_tp.png</note>
+            <note type="shelfmark[0].frontispieceImg">Oxford_1703_frontispiece.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10209645</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="310"></pb>
+      <div type="transcription" n="310">
+        <ab xml:id="transcription_anon_blk_page_310_1" type="running-title">
+          <l xml:id="line_page_310_1_1">LIBER DECIMUS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_2" type="page-number">
+          <l xml:id="line_page_310_2_1">285</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_3" type="paragraph">
+          <l xml:id="line_page_310_3_1">[ex hyp.] utraque rectarum linearum rationalis eſt; quod igitur bis continetur ſub AΔ, ΔB excedit id quod bis ſub AΓ, ΓB continetur rationali, quod fieri non poteſt, ambo enim media ſunt, medium autem [per 27. 10.] medium non ſuperat rationali; ergo rectæ lineæ AB altera non congruit rationalis, potentia ſolum commenſurabilis exiſtens toti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_4" type="paragraph">
+          <l xml:id="line_page_310_4_1">Igitur apotoma una tantum congruit rationalis, potentia ſolum commenſurabilis exiſtens toti. quod erat demonſtrandum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_5" type="paragraph">
+          <l xml:id="line_page_310_5_1">ῥητῷ· καὶ τὸ δὶς ἴσον τῶν ΑΔ, ΔΒ τὸ δὶς ἴσον τῶν ΑΓ, ΓΒ ὑπερέχει ῥητῷ, ὅπερ ἐστὶν ἀδύνατον, μέσα γὰρ ἀμφότερα, μέσον δὲ μέσον οὐχ ὑπερέχει ῥητῷ· τῇ ἄρα ΑΒ ἑτέρα οὐ προσαρμόσει ῥητή, δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_6" type="paragraph">
+          <l xml:id="line_page_310_6_1">Μία ἄρα μόνον τῇ ἀποτομῇ προσαρμόζει ῥητὴ, δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_7" type="header2">
+          <l xml:id="line_page_310_7_1">PROP. LXXXI. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_8" type="subhead">
+          <l xml:id="line_page_310_8_1">Mediæ apotomæ primæ una tantum congruit recta linea media, potentia ſolum commenſurabilis exiſtens toti, &amp; cum tota rationale continens.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_9" type="paragraph">
+          <l xml:id="line_page_310_9_1">
+            <hi rend="dropcap lines=3 style=plain">S</hi>IT enim media apotome prima AB, &amp; ipſi AB congruat BΓ: ergo [per 75. 10.] AΓ, ΓB mediæ ſunt potentia ſolum commenſurabiles, quæ rationale continent, nempe quod fit ſub AΓ, ΓB: dico ipſi AB alteram non congruere mediam, quæ potentia ſolum ſit commenſurabilis toti, &amp; cum tota medium contineat.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_10" type="paragraph">
+          <l xml:id="line_page_310_10_1">Si enim fieri poteſt, congruat ΔB: ergo [per 75. 10.] AΔ, ΔB mediæ ſunt potentia ſolum commenſurabiles, quæ rationale continent, nempe quod fit ſub AΔ, ΔB.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_11" type="diagram">
+          <l xml:id="line_page_310_11_1">horizontal line segment labelled A, B, Γ and Δ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_12" type="paragraph">
+          <l xml:id="line_page_310_12_1">&amp; quoniam quo exceſſu quadrata ex AΔ, ΔB excedunt id quod bis continetur ſub AΔ, ΔB, eodem &amp; quadrata ex AΓ, ΓB excedunt quod bis ſub AΓ, ΓB continetur; (excedunt enim [per 7. 2.] eodem quadrato ex AB;) &amp; permutando quo exceſſu quadrata ex AΔ, ΔB excedunt quadrata ex AΓ, ΓB, eodem &amp; quod bis continetur ſub AΔ, ΔB excedit id quod bis ſub AΓ, ΓB continetur. ſed quod bis continetur ſub AΔ, ΔB excedit id quod bis ſub AΓ, ΓB continetur rationali; ambo enim rationalia ſunt: ergo &amp; quadrata ex AΔ, ΔB excedunt quadrata ex AΓ, ΓB rationali, quod fieri non poteſt; ambo enim [ex hyp.] ſunt media, medium autem [per 27.10.] medium non ſuperat rationali.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_13" type="paragraph">
+          <l xml:id="line_page_310_13_1">Quare mediæ apotomæ primæ una tantum congruit recta linea media, quæ potentia ſolum toti ſit commenſurabilis, &amp; cum tota rationale contineat. quod erat demonſtrandum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_14" type="header2">
+          <l xml:id="line_page_310_14_1">ΠΡΟΤΑΣΙΣ παʹ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_15" type="subhead">
+          <l xml:id="line_page_310_15_1">Τῇ μέσῃ ἀποτομῇ πρώτῃ μόνον μία προσαρμόζει εὐθεῖα μέση, δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης ῥητὸν περιέχουσα.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_16" type="paragraph">
+          <l xml:id="line_page_310_16_1">
+            <hi rend="dropcap lines=3 style=plain">Ε</hi>Στω γὰρ μέση ἀποτομὴ πρώτη ἡ ΑΒ, ᾗ τῇ ΑΒ προσαρμοζέσθω ἡ ΒΓ· αἱ ἄρα ΑΓ, ΓΒ μέσαι εἰσὶ δυνάμει μόνον σύμμετροι, ῥητὸν περιέχουσαι τὸ ὑπὸ τῶν ΑΓ, ΓΒ· λέγω ὅτι τῇ ΑΒ ἑτέρα οὐ προσαρμόσει μέση δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης ῥητὸν περιέχουσα.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_17" type="paragraph">
+          <l xml:id="line_page_310_17_1">Εἰ γὰρ δυνατόν, προσαρμοζέσθω καὶ ἡ ΔΒ· αἱ ἄρα ΑΔ, ΔΒ μέσαι εἰσὶ δυνάμει μόνον σύμμετροι, ῥητὸν περιέχουσαι τὸ ὑπὸ τῶν ΑΔ, ΔΒ. καὶ ἐπεὶ ᾧ ὑπερέχει τὰ ἀπὸ τῶν ΑΔ, ΔΒ τὸ δὶς ἴσον τῶν ΑΔ, ΔΒ, τούτῳ ὑπερέχει καὶ τὰ ἀπὸ τῶν ΑΓ, ΓΒ τὸ δὶς ἴσον τῶν ΑΓ, ΓΒ· τῷ γὰρ αὐτῷ πάλιν ὑπερέχει τῷ ἀπὸ τῆς ΑΒ· ἐναλλὰξ ἄρα ᾧ ὑπερέχει τὰ ἀπὸ τῶν ΑΔ, ΔΒ τῶν ἀπὸ τῶν ΑΓ, ΓΒ, τούτῳ ὑπερέχει καὶ τὸ δὶς ἴσον τῶν ΑΔ, ΔΒ τοῦ δὶς ἴσου τῶν ΑΓ, ΓΒ. τὸ δὲ δὶς ἴσον τῶν ΑΔ, ΔΒ τὸ δὶς ἴσον τῶν ΑΓ, ΓΒ ὑπερέχει ῥητῷ, ῥητὰ γὰρ ἀμφότερα· καὶ τὰ ἀπὸ τῶν ΑΔ, ΔΒ ἄρα τῶν ἀπὸ τῶν ΑΓ, ΓΒ ὑπερέχει ῥητῷ, ὅπερ ἐστὶν ἀδύνατον, μέσα γὰρ ἀμφότερα, μέσον δὲ μέσον οὐχ ὑπερέχει ῥητῷ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_18" type="paragraph">
+          <l xml:id="line_page_310_18_1">Τῇ ἄρα μέσῃ ἀποτομῇ πρώτῃ μία μόνον προσαρμόζει εὐθεῖα μέση, δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης ῥητὸν περιέχουσα. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_19" type="header2">
+          <l xml:id="line_page_310_19_1">PROP. LXXXII. THEOR.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_20" type="subhead">
+          <l xml:id="line_page_310_20_1">Mediæ apotomæ ſecundæ una tantum congruit recta linea, potentia ſolum commenſurabilis exiſtens toti, &amp; cum tota medium continens.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_21" type="paragraph">
+          <l xml:id="line_page_310_21_1">
+            <hi rend="dropcap lines=3 style=plain">S</hi>IT media apotome ſecunda AB, &amp; ipſi AB congruat BΓ: ergo [per 76. 10.] AΓ, ΓB mediæ ſunt potentia ſolum commenſurabiles, mediumque continentes ſub AΓ, ΓB: dico ipſi AB alteram non congruere mediam quæ poten-
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_22" type="header2">
+          <l xml:id="line_page_310_22_1">ΠΡΟΤΑΣΙΣ πβʹ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_23" type="subhead">
+          <l xml:id="line_page_310_23_1">Τῇ μέσῃ ἀποτομῇ δευτέρᾳ μία μόνον προσαρμόζει εὐθεῖα μέση, δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης μέσον περιέχουσα.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_24" type="paragraph">
+          <l xml:id="line_page_310_24_1">
+            <hi rend="dropcap lines=3 style=plain">Ε</hi>Στω μέση ἀποτομὴ δευτέρα ἡ ΑΒ, καὶ τῇ ΑΒ προσαρμοζέσθω ἡ ΒΓ· αἱ ἄρα ΑΓ, ΓΒ μέσαι εἰσὶ δυνάμει μόνον σύμμετροι μέσον περιέχουσαι τὸ ὑπὸ τῶν ΑΓ, ΓΒ· λέγω ὅτι τῇ ΑΒ ἑτέρα οὐ προσαρμόσει εὐθεῖα μέση δυνάμει μόνον
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_25" type="signature">
+          <l xml:id="line_page_310_25_1">P p</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_310_26" type="catchword">
+          <l xml:id="line_page_310_26_1">tia</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EUCLIDIS&#xA;ELEMENTORUM  &#xA;&#xA;LIBRI PRIORES SEX,  &#xA;ITEM  &#xA;UNDECIMUS ET DUODECIMUS,  &#xA;&#xA;EX VERSIONE LATINA  &#xA;FEDERICI COMMANDINI;  &#xA;&#xA;Sublatis iis quibus olim Libri hi a THEONE, aliisve, Vitiati sunt,  &#xA;Et quibusdam EUCLIDIS Demonstrationibus Restitutis,  &#xA;&#xA;A ROBERTO SIMSON, M.D.  &#xA;In Academia Glasguensi Matheseos Professore.</title>
+            <title type="short">Euclidis Elementorum libri priores sex item undecimus et duodecimus ex versione latina Federici Commandini</title>
+            <title type="translated" xml:lang="en">EUCLID’S&#xA;ELEMENTS&#xA;&#xA;THE FIRST SIX BOOKS,&#xA;TOGETHER WITH&#xA;THE ELEVENTH AND TWELFTH,&#xA;&#xA;From the Latin version of&#xA;FEDERICO COMMANDINO;&#xA;&#xA;With those corruptions removed with which these Books were once vitiated by THEON and others,&#xA;And with some of Euclid’s demonstrations restored,&#xA;&#xA;By ROBERT SIMSON, M.D.&#xA;Professor of Mathematics in the University of Glasgow.</title>
+            <editor>Robert Simson</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Glasgow</pubPlace>
+            <date when="1756">1756</date>
+            <publisher>Robert Foulis; Andrew Foulis</publisher>
+            <p>Imprint: GLASGUAE,  &#xA;IN AEDIBUS ACADEMICIS  &#xA;EXCUDEBANT ROBERTUS ET ANDREAS FOULIS  &#xA;ACADEMIAE TYPOGRAPHI  &#xA;M.DCC.LVI.</p>
+            <p xml:lang="en">Imprint translation: GLASGOW,  &#xA;At the Academic Press,  &#xA;Printed by Robert and Andrew Foulis,  &#xA;Printers to the University.  &#xA;1756.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/554627701/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Glasgow_1756</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Public domain facsimile is missing these pages: Printed pages 166–167 of Book V are missing from the scan, should be between pages 180 and 181 of the facsimile.</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Glasgow_1756_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</note>
+            <note type="shelfmark[1].copyright">Public Domain by Google Digitalised https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/554627701/5/-/</note>
+            <note type="shelfmark[2].titlePageImg">glasgow_1756_tp_7nfb3d.jpg</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="139"></pb>
+      <div type="transcription" n="139">
+        <ab xml:id="transcription_anon_blk_page_139_1" type="page-number">
+          <l xml:id="line_page_139_1_1">124</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_2" type="running-title">
+          <l xml:id="line_page_139_2_1">EUCLIDIS ELEMENTORUM</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_3" type="paragraph">
+          <l xml:id="line_page_139_3_1">ex FB eſt aequale; reliquum igitur quadratum ex CK reliquo ex BK aequale erit; aequalis igitur eſt BK ipſi CK. et quoniam FB eſt aequalis FC, communis autem FK, duae BF, FK duabus CF, FK aequales ſunt; et baſis BK eſt aequalis baſi KC; angulus igitur BFK angulo KFC eſt aequalisᵉ,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_4" type="margin">
+          <l xml:id="line_page_139_4_1">e. 8. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_5" type="paragraph">
+          <l xml:id="line_page_139_5_1">angulus vero BKF angulo FKC. duplus igitur eſt BFC anguli KFC, et BKC duplus ipſius FKC. eadem ratione et angulus CFD ipſius CFL eſt duplus, CLD vero duplus anguli CLF.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_6" type="paragraph">
+          <l xml:id="line_page_139_6_1">et quoniam circumferentia BC circumferentiae CD eſt aequalis, erit et angulus BFC aequalis ipſi CFDᶠ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_7" type="margin">
+          <l xml:id="line_page_139_7_1">f. 27. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_8" type="paragraph">
+          <l xml:id="line_page_139_8_1">atque eſt BFC quidem anguli KFC duplus, CFD vero duplus ipſius CFL; aequalis igitur eſt angulus KFC ipſi CFL; eſt autem et rectus FCK recto FCL aequalis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_9" type="diagram">
+          <l xml:id="line_page_139_9_1">a circle inſcribed within a pentagon labelled G, H, K, L, M, with points A, B, C, D, E on the circle, centre F, and lines FB, FK, FC, FL, FD</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_10" type="paragraph">
+          <l xml:id="line_page_139_10_1">itaque duo triangula ſunt FKC, FLC duos angulos duobus angulis aequales habentia, alterum alteri, et unum latus uni lateri aequale ipſis commune FC quod aequalibus adjacet angulis; ergo et reliqua latera reliquis lateribus aequalia habebunt, et reliquum angulum reliquo angulo aequalemᵍ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_11" type="margin">
+          <l xml:id="line_page_139_11_1">g. 26. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_12" type="paragraph">
+          <l xml:id="line_page_139_12_1">recta igitur linea KC eſt aequalis ipſi CL, angulus vero FKC angulo FLC. et quoniam KC eſt aequalis CL, erit KL ipſius KC dupla. eadem ratione et HK ipſius BK dupla oſtendetur. et quoniam BK oſtenſa eſt aequalis ipſi KC, atque eſt KL quidem dupla KC, HK vero ipſius BK dupla, erit HK ipſi KL aequalis. ſimiliter et unaquaeque ipſarum GH, GM, ML oſtendetur aequalis utrique HK, KL. aequilaterum igitur eſt GHKLM pentagonum. Dico et aequiangulum eſſe. Quoniam enim angulus FKC eſt aequalis ipſi FLC, et oſtenſus eſt angulus HKL duplus ipſius FKC, ipſius vero FLC duplus KLM, erit et HKL ipſi KLM aequalis. ſimiliter oſtendetur et unuſquiſque ipſorum KHG, HGM, GML utrique HKL, KLM aequalis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_139_13" type="catchword">
+          <l xml:id="line_page_139_13_1">quinque</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

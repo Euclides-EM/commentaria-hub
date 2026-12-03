@@ -1,0 +1,331 @@
+[
+  {
+    "edition": "Oxford_1703",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ej5frn",
+    "facsimile_pages": 719,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_skdyji",
+    "annotation_candidates": [
+      {
+        "id": "ann_skdyji",
+        "name": "OCR-Catmus",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-719",
+        "models": [
+          "mod_catmus-print-large_9nk030",
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      },
+      {
+        "id": "ann_bzfzp2",
+        "name": "OCR-GRC",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-719",
+        "models": [
+          "mod_model_grc_savile_72rw3y"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ypncw4",
+    "facsimile_pages": 221,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_h834dx",
+    "annotation_candidates": [
+      {
+        "id": "ann_h834dx",
+        "name": "OCR-LAT",
+        "ocred_flag": false,
+        "ground_truth": false,
+        "pages": "1-221",
+        "models": [
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "stratum": "Greek + Latin",
+    "dataset_id": "ds_ilx0l7",
+    "facsimile_pages": 221,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_fsoleq",
+    "annotation_candidates": [
+      {
+        "id": "ann_fsoleq",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-221",
+        "models": [
+          "mod_gallicorpora_ajuste_7uzwyb"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "stratum": "Latin, 1650+",
+    "dataset_id": "ds_9ni7al",
+    "facsimile_pages": 417,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_fy0hyh",
+    "annotation_candidates": [
+      {
+        "id": "ann_fy0hyh",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-417",
+        "models": [
+          "mod_mod_1598_1615_finetuned_gallicorpor_12042026_hqhhq4"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "stratum": "Latin, 1650+",
+    "dataset_id": "ds_ii8nbl",
+    "facsimile_pages": 431,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_ab8glk",
+    "annotation_candidates": [
+      {
+        "id": "ann_ab8glk",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-431",
+        "models": [
+          "mod_mod_1598_1615_finetuned_gallicorpor_12042026_hqhhq4"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Venice_1482",
+    "stratum": "Latin, before 1650; spreads",
+    "dataset_id": "ds_6vegrr",
+    "facsimile_pages": 284,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_3pg8ot",
+    "annotation_candidates": [
+      {
+        "id": "ann_3pg8ot",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-284",
+        "models": [
+          "mod_gallicorpor_qmsesc"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "stratum": "Latin, before 1650",
+    "dataset_id": "ds_g17zx1",
+    "facsimile_pages": 544,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_uomk97",
+    "annotation_candidates": [
+      {
+        "id": "ann_uomk97",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-544",
+        "models": [
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Lyon_1603",
+    "stratum": "Latin, before 1650",
+    "dataset_id": "ds_69jfii",
+    "facsimile_pages": 89,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_d0ffde",
+    "annotation_candidates": [
+      {
+        "id": "ann_d0ffde",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-89",
+        "models": [
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "stratum": "French",
+    "dataset_id": "ds_9m13nh",
+    "facsimile_pages": 410,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_6jfdp6",
+    "annotation_candidates": [
+      {
+        "id": "ann_6jfdp6",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-410",
+        "models": [
+          "mod_mod_1598_1615_finetuned_gallicorpor_12042026_hqhhq4"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Paris_1685",
+    "stratum": "French",
+    "dataset_id": "ds_fa95xr",
+    "facsimile_pages": 388,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_i31qou",
+    "annotation_candidates": [
+      {
+        "id": "ann_i31qou",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-388",
+        "models": [
+          "mod_gallicorpor_qmsesc"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "London_1570",
+    "stratum": "English",
+    "dataset_id": "ds_9lpdf8",
+    "facsimile_pages": 1098,
+    "probability_sample_pages": 4,
+    "deliberate_difficult_pages": 2,
+    "annotation_selection": "Audit all OCR candidates; choose language-appropriate baseline before inspecting differences",
+    "provenance_status": "Not audited beyond Oxford feasibility example",
+    "primary_annotation": "ann_ea4io3",
+    "annotation_candidates": [
+      {
+        "id": "ann_ea4io3",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-1098",
+        "models": [
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Seville_1576",
+    "stratum": "Spanish (replacement for unpaired Basel_1562)",
+    "dataset_id": "ds_uwclpr",
+    "facsimile_pages": 252,
+    "primary_annotation": "ann_mz29ot",
+    "annotation_candidates": [
+      {
+        "id": "ann_mz29ot",
+        "name": "OCR-CATMuS-PrintLg",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-252",
+        "models": [
+          "mod_catmus-print-large_9nk030"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  },
+  {
+    "edition": "Paris_1566",
+    "stratum": "Latin, before 1650 (replacement for empty Strasbourg_1564 baseline)",
+    "dataset_id": "ds_sfmbfc",
+    "facsimile_pages": 441,
+    "primary_annotation": "ann_25xpax",
+    "annotation_candidates": [
+      {
+        "id": "ann_25xpax",
+        "name": "OCR",
+        "ocred_flag": true,
+        "ground_truth": false,
+        "pages": "1-441",
+        "models": [
+          "mod_mod_1598_1615_finetuned_gallicorpor_12042026_hqhhq4"
+        ],
+        "llm_rules": []
+      }
+    ],
+    "raw_llm_attribution": "Unverified; compare current edition workflow, not isolated LLM effect"
+  }
+]

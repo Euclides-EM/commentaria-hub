@@ -1,0 +1,53 @@
+[
+  {
+    "id": "H",
+    "edition": "Lyon_1603",
+    "page": 31,
+    "provider": "OpenAI",
+    "artifact": "../data/Lyon_1603/openai_499f64030/page-0031.md",
+    "crop": "cards/H_scan.png",
+    "claim": "The AI reads the printed line between 2 and 8037225 as 4018612 ½",
+    "category": "Intermediate mathematical value fidelity",
+    "parent_challenge": "Q02",
+    "judgment": "Wrong",
+    "judgment_source": "User reply in chat, 2026-11-16",
+    "judgment_scope": "This intermediate printed line only",
+    "substantive": true,
+    "crop_sha256": "aef35ebb1867d46c342d09b983964a0763550304c9e06982915d756d1ae35ec7",
+    "artifact_sha256": "481665bd6a8e0900c27e5a84bb45b8d0d6ed8744818e6ec2c4c12e6a88c7a646"
+  },
+  {
+    "id": "I",
+    "edition": "Venice_1482",
+    "page": 187,
+    "provider": "Fable",
+    "artifact": "../data/Venice_1482/fable_f0a68e97e/page-0187.md",
+    "crop": "cards/I_scan.png",
+    "claim": "The rectangle description is before the Proposition 103 heading, after the preceding proposition ending, with no explicit proposition link",
+    "category": "Diagram/proof association",
+    "parent_challenge": "Q13",
+    "judgment": "Wrong—important association lost",
+    "judgment_scope": "Material acceptability of this object placement only",
+    "substantive": true,
+    "crop_sha256": "5a1a22527cb1b186be0b966914c3481d0a7a60317c7ba3406a7eca2456c2ab70",
+    "artifact_sha256": "23a48292fd5255197a1847b290b21a7f840bed8cfee78f737027b86d420d994e",
+    "judgment_source": "User reply in chat, 2026-11-16"
+  },
+  {
+    "id": "J",
+    "edition": "Lyon_1603",
+    "page": 69,
+    "provider": "OpenAI",
+    "artifact": "../data/Lyon_1603/openai_499f64030/page-0069.md",
+    "crop": "cards/J_scan.png",
+    "claim": "Bottom two rows: G14 A35 C7 E21; H10 B25 D5 F15",
+    "category": "Numerical table relationships",
+    "parent_challenge": "Q03",
+    "judgment": "Right",
+    "judgment_scope": "Only the bottom two rows, not the faint first row or entire page",
+    "substantive": false,
+    "crop_sha256": "1ce3a18dff25e33f37fc78db0b87882919cfe4abcd87fb5a1c9fc87db5cede94",
+    "artifact_sha256": "de27c79fcf6409e8cd5894594db22c02caeac9513393433b9b84ebc46f57e084",
+    "judgment_source": "User reply in chat, 2026-11-16"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "edition": "Oxford_1703",
+    "local_edition_history": "7af0adc0c 2026-10-17 Oxford_1703 transcriptions\n39b8251e3 2026-08-27 Add PAGE XML transcription support\nda116bf0a 2026-02-23 More transcriptions"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "local_edition_history": "e16046700 2026-10-28 Strasbourg_1564 transcription"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "local_edition_history": "0b56df1b3 2026-10-24 Transcription for Strasbourg_1566"
+  },
+  {
+    "edition": "Antwerp_1654",
+    "local_edition_history": "49d40abe5 2026-10-17 Curated books header\n93422602e 2026-10-17 Antwerp_1654 curation\n21b73edc5 2026-10-17 Working on curation\nca663ec44 2026-10-15 Curated numbered_items out"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "local_edition_history": "49d40abe5 2026-10-17 Curated books header\nfdd2e617c 2026-10-17 Glasgow_1756 curation\n21b73edc5 2026-10-17 Working on curation\ned2b02772 2026-10-15 Transcriptions curation"
+  },
+  {
+    "edition": "Venice_1482",
+    "local_edition_history": "2c6229c03 2026-10-22 Add Paris_1685\n6d966993d 2026-10-17 Venice_1482 curation\n21b73edc5 2026-10-17 Working on curation\n28cbaab60 2026-10-15 Venice_1842 curated"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "local_edition_history": "99664f48e 2026-10-11 Clear round-01 mds\n0c4bb29da 2026-10-11 Pesaro_1572 transcriptions\n39b8251e3 2026-08-27 Add PAGE XML transcription support\n6026325d0 2026-02-22 fix file location"
+  },
+  {
+    "edition": "Lyon_1603",
+    "local_edition_history": "49d40abe5 2026-10-17 Curated books header\n21b73edc5 2026-10-17 Working on curation\ne509cf861 2026-10-15 Curated Lyon_1603\n4961b8364 2026-10-05 Clear irrelevant transcription files"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "local_edition_history": "49d40abe5 2026-10-17 Curated books header\n9e18ae664 2026-10-17 The_Hague_1758 curation\n21b73edc5 2026-10-17 Working on curation\ned2b02772 2026-10-15 Transcriptions curation"
+  },
+  {
+    "edition": "Paris_1685",
+    "local_edition_history": "2c6229c03 2026-10-22 Add Paris_1685"
+  },
+  {
+    "edition": "London_1570",
+    "local_edition_history": "99664f48e 2026-10-11 Clear round-01 mds\ne22fd8d3a 2026-10-11 London_1570 transcription"
+  },
+  {
+    "edition": "Seville_1576",
+    "local_edition_history": "49d40abe5 2026-10-17 Curated books header\n21b73edc5 2026-10-17 Working on curation\n8a676fc74 2026-10-15 Seville_1576 curation\n4961b8364 2026-10-05 Clear irrelevant transcription files"
+  }
+]

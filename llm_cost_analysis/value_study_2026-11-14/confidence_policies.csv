@@ -1,0 +1,6 @@
+Policy,Threshold,Scored_probes,Selected_probe_pages,Equal_edition_selected_fraction,Primary_selected,Primary_total,Large_change_primary_pages,Large_change_pages_selected,Measured_benefit_recall,Note
+Mean confidence < 0.90,0.9,190,3,0.01597222222222222,2,48,29,2,,Change capture is not benefit recall; confidence is not calibrated.
+Mean confidence < 0.95,0.95,190,6,0.03159722222222222,2,48,29,2,,Change capture is not benefit recall; confidence is not calibrated.
+Mean confidence < 0.97,0.97,190,45,0.2378472222222222,12,48,29,7,,Change capture is not benefit recall; confidence is not calibrated.
+Mean confidence < 0.98,0.98,190,106,0.5597222222222222,25,48,29,16,,Change capture is not benefit recall; confidence is not calibrated.
+Mean confidence < 0.99,0.99,190,171,0.9006944444444445,47,48,29,28,,Change capture is not benefit recall; confidence is not calibrated.

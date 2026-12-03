@@ -1,0 +1,327 @@
+
+SCAN 16 probability
+BASELINE
+re dodoras, dutiqueel tto, uente deridie l
+e ee pre eere
+Priusquam vero Theo¬
+ema hoc demõstremus,
+dvertendum, quadrati
+atere in aliquẽ numerum
+bis ducto, produclĩ aquart
+eo, quod ex euusdem late¬
+ris quadrati cñ eodem nu¬
+mero multiplicatione ori¬
+1ur. Otsi Zin 8 bis du¬
+eas perinde ent acsi 4en8
+mukiplices. Triangulo
+inque ABC circulus
+inscribatur, è cuius cen¬
+tro O, in fingula trian¬
+guli larera, perpendicu¬
+Jares OD, OE, OF, de¬
+mirtantur, quæ æquales
+erunt, cum eiusdem cir¬
+cul radij fint Ab codem
+Centro in singulos an¬
+gulos lineæ GA, OB,
+OC, cadant. Exdimi¬
+Jesso onn A noCl lorone porroapnos el
+a
+C e eo cB.
+M e Pee.
+2 Ce heer ee e (edgmdire
+oe es
+ude eee M pere l Ponde (e..
+rimi¬
+u d fen eei e enre
+mue ol Ae Cen e uns.
+a, a P E E Pu ade L
+cund.
+Pdee A, et nunaade. El enon ereceraud.
+EDITION
+LEMMA II.
+Collectio dimidiorum dati trianguli laterum, ſingulis lateribus ablatis, ex reſiduis & collecto nati producti latus, aream æquat.
+Priuſquam vero Theorema hoc demonſtremus, advertendum, quadrati latere in aliquẽ numerum bis ducto, productũ æquari eo, quod ex eiuſdem lateris quadrati cũ eodem numero multiplicatione oritur. Vt ſi 2 in 8 bis ducas, perinde erit ac ſi 4 cũ 8 multiplices. Triangulo itaque ABC circulus inſcribatur, è cuius centro O, in ſingula trianguli latera, perpendiculares OD, OE, OF, demittantur, quæ æquales erunt, cum eiuſdem circuli radij ſint. Ab eodem Centro in ſingulos angulos lineæ OA, OB, OC, cadant. Ex dimidio ergo datorum AB, BC, CA laterum & perpendicularium aliquo ut OF rectangulum factũ, trianguli areæ æquale erit, per lemma præcedens. Sunt autem AF, AD; BD, BE; CE, CF, inter ſe æquales. Si ergo CA protrahatur in G ita ut AG ſit BD æqualis; & CB in H, donec BH fiat AD æqualis, erit CG ſive CH dimidio trianguli lateri æquale. Rectangulum ſub CG & OF radio cõprehenſum (hoc eſt area trianguli) inter eorundẽ laterũ quadrata, mediũ eſt proportionale, eo quod quadratũ de CG in eadẽ altitudine eſt cum rectangulo, & rectangulum eandem habet altitudinem cũ quadrato radij. Puncto G ad CG perpendicularis GL erigatur, cum CO protracta in L puncto coiens, & altera perpendicularis HL puncto H excitetur, quæ GL æqualis erit [ſingulæ enim, anguli GCH, dimidij ſubtendunt.] Notetur AG ab A verſus B in K, ita ut AK ſit AG æqualis, & connectantur LA, LB, LK. Evidens eſt quadratum de LA, æquale quadratis de AG, GL, quadratũ de LB tantum excedere, quantũ quadra-
+4. Quarti. 12. Primi.
+4. Primi.
+4. Primi. 19. Primi.
+13 Secundi.
+
+
+SCAN 34 probability
+BASELINE
+ROP. VI.
+Æquibisecto io numero in» & addatur
+quicumque numerus ut 2. Evidens est 2
+qui nascitur extoto numero compefio
+12 in appositum 2 vna cum 2s quaerato
+dimidij, æqualem esse a9 hujuis numer
+qui ex dimidios & adiecto conflatur.
+PROP. VII.
+Vtgunque quocunque numero at te diciso m
+o & 4. Ergo 1co quadratus totlus, & yo qua¬
+dratus partis, æquales sunt numcro , qui
+bis fit ex toto 10 in partem ó, una cun 1o qua¬
+drato alterius partis a, ut liquet. Sic &
+quadratus numerus totius ie, & te quadratus
+partis 4, æquantur numero so, qui bis ex tote lo mpartein
+cum 30 quadrato alterius partis ó, fit.
+Ex hoc Theoremate Surdorum Subductio manarit, cuius lice
+Canon.
+Quadratorum summæ, producti quadratorum latere bis
+detracto, reliqui latus satisfacit optato. Sa V. V20
+Binomium à binomio V. V 321— 8 à aufcrenelou, nelinauttur
+V. V 1476 8 — V.2170 — V 4650»00 v uod vere cum
+canone proposit, convenit, V. V 4784s(equitur.
+1476" 6) VAnS485
+45 V.V4781.— 63
+Reliquam quæ¬
+-
+fitum.
+V a7S4
+EDITION
+PROP. VI.
+Æquibiſecto 10 numero in 5 & 5 addatur quicunque numerus ut 2. Evidens eſt 24, qui naſcitur ex toto numero compoſito 12 in appoſitum 2 vna cum 25 quadrato dimidij, æqualem eſſe 49 huius numeri 7 qui ex dimidio 5 & adiecto conſlatur.
+PROP. VII.
+Vtcunque quocunque numero ut 10 diviſo in 6 & 4. Ergo 100 quadratus totius, & 36 quadratus partis, æquales ſunt numero 120, qui bis fit ex toto 10 in partem 6, una cum 16 quadrato alterius partis 4, ut liquet. Sic & 100 quadratus numerus totius 10, & 16 quadratus partis 4, æquantur numero 80, qui bis ex toto 10 in partem 4 cum 36 quadrato alterius partis 6, fit.
+Ex hoc Theoremate Surdorum Subductio manauit, cuius hic eſt Canon.
+Quadratorum ſummæ, producti quadratorum latere bis detracto, reliqui latus ſatisfacit optato. Sit V. V 420 − 20 binomium à binomio V. V 321 ⁹⁄₁₆ − 8 ³⁄₄ auferendum, relinquetur V. V 1476 ⁹⁄₁₆ − 28 ³⁄₄ − V. 2170 − V 4630500 vel, quod vere cum canone propoſito convenit, V. V 4784 ¹⁄₁₆ − 63 ³⁄₄: praxis ſequitur.
+105 1 ³⁄₄ V 321 ⁹⁄₁₆ − 8 ³⁄₄ 1476 ⁹⁄₁₆ − 6 ³⁄₄ V 4784 ¹⁄₁₆ − 63 ³⁄₄
+2 V 420 − 20 ─────
+───── ──────────── 45 ⁹⁄₁₆ V. V 4784 ¹⁄₁₆ − 63 ³⁄₄
+3 ³⁄₄
+───── 3 ³⁄₄ V 1476 ⁹⁄₁₆ − 28 ³⁄₄ 105
+14 ¹⁄₁₆ } 35 − V 9453 ───
+105 ──────────── V 4784 ¹⁄₁₆ Reliquum quæ-
+─── ſitum.
+
+
+SCAN 64 probability
+BASELINE
+Circumscriptum quintidecanguli
+latus in numeris surdis exhibere,
+Sit KL inscripti XV goni latus,
+MN vero circumscripti. Si de OL
+quadratim, à quadrato de A L radio
+anferatur, relinquetur, radice eruta
+quadrato reliquo, OA. Est ergo ut
+AO ad OL, ita AP ad PN. pra¬
+xis in numeris fequitur.
+V.12-V4
+3— V.12 - V33
+OL V.1
+Quadrat. AL.
+V. - V.11-VE
+Quadrat. OL
+I
+V2
+Quadrat. AO
+★V.14
+1
+AO V.2:
+— V. ★ V.11-V
+EDITION
+Circumſcriptum quintidecanguli latus in numeris ſurdis exhibere.
+Sit KL inſcripti xv goni latus, MN vero circumſcripti. Si de OL quadrat.m, à quadrato de AL radio auferatur, relinquetur, radice eruta quadrato reliquo, OA. Eſt ergo ut AO ad OL, ita AP ad PN. praxis in numeris ſequitur.
+KL √.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄
+√.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄
+OL ───────────────────────────────
+2
+Quadrat. AL. ¼
+1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄
+Quadrat. OL ──────────────────────────────
+4
+−¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄
+Quadrat. AO ──────────────────────────────
+4
+√.−¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄
+AO ─────────────────────────────
+2
+vt AO. ad OL ita AP.
+√.−¾ + √⁵⁄₁₆ + √.1⅞ + √⁴⁵⁄₆₄ √.1¾ − √⁵⁄₁₆ − √.1⅞ − √⁴⁵⁄₆₄
+───────────────────────────── ───────────────────────────────
+2 2
+[illegible]
+
+
+SCAN 75 probability
+BASELINE
+EVCLIDIS
+E LEMENTORVM
+SEXTVS.
+P ROP. I.
+Triangulorum ABC, ACD, altitudo AC,
+sit 13 O basis BC7 O5 (D æqualis CD.
+Quia BCad CD basin rationem habet æ¬
+qualitatis, ctiam triangulum ABC ad ACD
+candem æqualitatis rationem habebit, ex sen¬
+tentia propositionis. Sed triangulum ABC
+1. Lemm..
+Est 48 O7 (D) 5 (. Tantum Étiam ACD
+triangulum. Inter ABCergo & AC D triangula, ratio est
+æqualitatis, ut & inter bases BC, CD.
+Retentis ijsdem numeris altitudinis & basium, si quis demonstra¬
+tionem in surdis, verbis demonstrationis in lineis applicare voluerit
+arcam singulorum triangulorum, inveniet, si hunc ad modlum calculum
+eorum instituat. Quia EC dimidia rectæ BC est, quadratis altitu¬
+dinis & basis ÈC, & vicißim altitudinis, & basis BC compositis,
+radice eruta, erit EAVIS3 l BA V225. calculus non diffici¬
+lis, lateribus cognitis.
+Triangulum ABC.
+V225
+20
+56
+I
+V 56a
+10
+–F1055
+7064
+45 6
+15
+483 area ABC,
+24! area AEC
+areæ AFC
+areæ ADC
+xqualis.
+æqualis.
+EDITION
+EVCLIDIS ELEMENTORVM SEXTVS.
+PROP. I.
+1. Lemma.
+Triangulorum ABC, ACD, altitudo AC, ſit 13 ⊙ baſis BC 7 ⊙ 5 ① æqualis CD. Quia BC ad CD baſin rationem habet æqualitatis, etiam triangulum ABC ad ACD eandem æqualitatis rationem habebit, ex ſententia propoſitionis. Sed triangulum ABC Eſt 48 ⊙ 7 ① 5 ②. Tantum Etiam ACD triangulum. Inter ABC ergo & ACD triangula, ratio eſt æqualitatis, ut & inter baſes BC, CD.
+Retentis iſdem numeris altitudinis & baſium, ſi quis demonſtrationem in ſurdis, verbis demonſtrationis in lineis applicare voluerit aream ſingulorum triangulorum, inveniet, ſi hunc ad modum calculum eorum inſtituat. Quia EC dimidia rectæ BC eſt, quadratis altitudinis & baſis EC, & viciſſim altitudinis, & baſis BC compoſitis, radice eruta, erit EA √183 ¹⁄₁₆. BA √225 ¹⁄₄. calculus non difficilis, lateribus cognitis.
+Triangulum ABC.
+20 ¹⁄₂ + √225 ¹⁄₄
+10 ¹⁄₄ + √56 ⁵⁄₁₆
+10 ¹⁄₄ − √56 ⁵⁄₁₆
+────────────
++ 105 ¹⁄₁₆
+− 56 ⁵⁄₁₆
+────────────
+48 ³⁄₄ area ABC,
+areæ ADC
+æqualis.
+Triangulum ACE
+16 ³⁄₄ + √183 ¹⁄₁₆
+8 ³⁄₈ + √45 ⁴⁹⁄₆₄
+8 ³⁄₈ − √45 ⁴⁹⁄₆₄
+────────────
++ 70 ⁹⁄₆₄
+− 45 ⁴⁹⁄₆₄
+────────────
+24 ³⁄₈ area AEC
+areæ AFC
+æqualis.
+
+
+SCAN 88 low_confidence_challenge
+BASELINE
+que latus transtat, ut EF protracta in G, puncto G per Cdiagona¬
+lis ducatur toinmque parallelogrammum EM perfriatnr. Estñaque
+CM rectangulum, quadrato EC aquale. Sed BH, CM nedten,
+gula in cadem sunt ahindrre Inter EC & CI ergo, medrapro¬
+pertienalies CN enveniatur, super qua CKI trianguinm aquilare¬
+rum deseriprum, «quele edi l. C ouadrato, smie v0e ABC
+triangulo, ut superius in lineis ostendimus.
+SIt EC E ( lauus mranguli aquilareri, 1 C, quadrati EC, 1y enna
+latus , C. Figo mrarguli AbC poperdicularis Al est,
+24800, parallefogrammi faque PHI dutudo GE est 12 (.. —
+1243 (. Sedur I'Oad OH ma FEad FIM I0 C) 106s C.
+tqualem CD. Ergo Ck est aICa7SCO. Quare CK L n vvs
+1rlapgulum 195 Œ999 O eft. Sed CE quadratum 196 C). 1
+crat. Triangulum ergo ChL & EC quadratem aqualia sunt.
+Stut amtea DCeS, FC1A. BrgoAF VSSSoritɇ TO VIey.
+LM eteque V2or) es. Quare Ck eRt VVROsSS, ! Cummian¬
+gulumn CKL somile Si A BC Iriargulo, Ist antem hoc aquilate¬
+Vhm. Ergoó illud aquilaterum enit, Crea iraque CKL Wriaveuli
+150 erit, tantu quoque quadratum CEerat, rectangulo CM aquâle, —Lemm
+PROP. XXVIII.
+Data Ie6ta AB 20
+O sit, trisrsuli C
+basis 14 O caus lo.
+gius 15 Obrevius
+13 O. Rectanguli
+D latus lógius 7 C.
+brevius s G. Ergo
+uts CadEB Ie (
+ita7 CadEF14C.
+Sed FI est s Œ8546 O IK itaque 6 Ola24s Œ crir, Num
+ut FE ad FI ita EB ad EO. Quare si AO I0 G 2245 Œ-in
+AMS 01454 ( ducatur, prodibunt 83 Œ969 Opro A k
+féctanguliarca. Est autem C84 Q. Triapgulum ergo C. 8
+parallelogrammum AK æqualia sunt.
+EDITION
+que latus tranſeat, ut EF protracta in G, puncto G per C diagonalis ducatur, totumque parallelogrammum EM perficiatur.
+43. Primi.
+Eſt itaque CM rectangulum, quadrato EC æquale. Sed BH, CM rectangula in eadem ſunt altitudine. Inter BC & CD ergo, media proportionalis CK inueniatur, ſuper qua CKL triangulum æquilaterum deſcriptum, æquale erit EC quadrato, ſimile uero ABC triangulo, ut ſuperius in lineis oſtendimus.
+Sit BC 28 ⓪ latus trianguli æquilateri, EC, quadrati EC, latus 14 ⓪.
+13. Secund.
+Ergo trianguli ABC perpendicularis AF eſt 24 ⓪ 2486 ④; parallelogrammi itaque BH altitudo GF eſt 12 ⓪ 1243 ④.
+1. Lemma.
+24. Sexti.
+Sed ut FG ad GH ita FE ad HM 16 ⓪ 1662 ④ æqualem CD. Ergo CK eſt 21 ⓪ 2756 ④. Quare CKL triangulum 195 ⓪ 999 ③ eſt.
+13. Sexti.
+Sed CE quadratum 196 ⓪ erat. Triangulum ergo CKL & EC quadratum æqualia ſunt.
+1. Lemma.
+Sit ut antea BC 28, EC 14. Ergo AF √588 erit, & FG √147. HM itaque √261⅓ eſt. Quare CK eſt √√204888⅓: Cum triangulum CKL ſimile ſit ABC triangulo. Eſt autem hoc æquilaterum. Ergo & illud æquilaterum erit. Area itaque CKL trianguli 196 erit, tanti quoque quadratum CE erat, rectangulo CM æquale.
+2. Lemma.
+PROP. XXVIII.
+Data recta AB 20 ⓪ ſit, trianguli C baſis 14 ⓪ crus lōgius 15 ⓪ breuius 13 ⓪. Rectanguli D latus lōgius 7 ⓪ breuius 5 ⓪. Ergo ut 5 ⓪ ad EB 10 ⓪ ita 7 ⓪ ad EF 14 ⓪.
+4. Sexti.
+Sed FI eſt 8 ⓪ 8546 ④, IK itaque 6 ⓪ 3245 ④ erit. Nam ut FE ad FI ita EB ad EO.
+25. Sexti.
+Quare ſi AO 16 ⓪ 3245 ④ in AM 5 ⓪ 1454 ④ ducatur, prodibunt 83 ⓪ 999 ③ pro AK rectanguli area.
+13. Sexti.
+Eſt autem C 84 ⓪. Triangulum ergo C, & parallelogrammum AK æqualia ſunt.
+2. Lemma.
+
+
+SCAN 4 high_confidence_control
+BASELINE
+viro
+CHRISTIANO
+FRIIS
+Serenissimi
+CHRISTIANI
+VARTI
+Daniæe, Norvegiæ, &c.
+REGIS
+Cancelario Magnifico,
+BORREBYS TOPARCHÆ:
+Alma Hafniensis Academia, Conservatori summo,
+Domino suo reverenter colendo.
+NTER varias & multiplices dotes, quas Deus ille Princeps pa¬
+rens rerum Fabricatorque Mundi, admuïrabili suà Providenc
+Homint indidit, quibus nullum sibi chatius anmal, nuslum
+maior sibi curæ fuisse, ostendere voluit, JntelliCtwα HEROS
+Primũ di¬
+AMPLISSIME, maximè eminere semper mihi vitus est.
+gnitates?
+Hic namque Cogitationis vi [ quà sanè continetur, cùm mtelligentia quæ
+præstantiæ
+Mirbema¬
+absque cogitationis usu subsistat, ne fingi quidem possit ] numeresisimam
+ricæ argu¬
+rerum seriem, varietatem, proprictatem, affectus & ind plem, percipit; sa¬
+mentũ, at
+crum Naturæ sinum, andacissimo nisu, ingreditur; omninque mtuitu suo
+intellectu
+lustrat perreptat. Huius subsidio, quæ terrori primis mortalibus Naturæ
+sumsptum
+fuerunt Mysteria, mex admirationem, consumptà zove aams corum
+humano.
+induxerunt. Paulatim deinde hoc quod stupemus ousus ipse diligenter &
+accurate attendere, in arcana Naturæ, sacrum misit Jngemum, & ex assiduis
+observationibus notisque redeuntibus, latentium Ratune coll cta, perve¬
+nit ad causas. Ita quidem Cogitationis vim subuli confilio, admirabiligue
+partium cohærentia, mutuoqueinter se cousensu, Runonis imperio piuden¬
+ter submisit, ciusque Sapienti impulsu dirigi & conmneir volat. Ratio au¬
+tem Ordinis est non confusionis. Sed in Ordie monarchiamn tenct Nu¬
+merus. Quare à primo ad ultimum Imtellatus maxima in Numcris effica¬
+cia subsislit. Hominem itaque, cum sit Zωον λοηκὸν si se vitamque suam
+sartam tectam manere, suæque Naturæ præstantiaur durare & conservari
+EDITION
+Ampliſſimo, Nobiliſſimo Clariſſimoque viro CHRISTIANO FRIIS
+Sereniſſimi CHRISTIANI QVARTI Daniæ, Norvegiæ, &c. REGIS Cancelario Magnifico, BORREBYS TOPARCHÆ: Almæ Hafnienſis Academiæ, Conſervatori ſummo, Domino ſuo reverenter colendo.
+INTER varias & multiplices dotes; quas Deus ille Princeps parens rerum Fabricatorque Mundi, admirabili ſuâ Providentiâ Homini indidit, quibus, nullum ſibi charius animal, nullum maiori ſibi curæ fuiſſe, oſtendere voluit, Intellectus HEROS AMPLISSIME, maximè eminere ſemper mihi viſus eſt. Hic namque Cogitationis vi [ quâ ſanè continetur, cùm intelligentia quæ abſque cogitationis uſu ſubſiſtat, ne fingi quidem poſſit ] numeroſiſſimam rerum ſeriem, varietatem, proprietatem, affectus & indolem, percipit; ſacrum Naturæ ſinum, audaciſſimo niſu, ingreditur; omniaque intuitu ſuo luſtrat perreptat. Huius ſubſidio, quæ terrori primis mortalibus Naturæ fuerunt Myſteria, mox admirationem, conſumptâ novitate animis eorum induxerunt. Paulatim deinde hoc quod ſtupemus, auſus ipſe diligenter & accurate attendere, in arcana Naturæ, ſacrum miſit Ingenium, & ex aſſiduis obſervationibus notiſque redeuntibus, latentium Ratione collecta, pervenit ad cauſas. Ita quidem Cogitationis vim ſubtili conſilio, admirabilique partium cohærentia, mutuoque inter ſe conſenſu, Rationis imperio prudenter ſubmiſit, eiuſque Sapienti impulſu dirigi & contineri voluit. Ratio autem Ordinis eſt non confuſionis. Sed in Ordine monarchiam tenet Numerus. Quare à primo ad ultimum Intellectus maxima in Numeris efficacia ſubſiſtit. Hominem itaque, cum ſit ζῶον λογικὸν ſi ſe vitamque ſuam ſartam tectam manere, ſuæque Naturæ præſtantiam durare & conſervari
+Primũ dignitatis & præſtantiæ Mathematicæ argumentũ, ab intellectu ſumptum humano.

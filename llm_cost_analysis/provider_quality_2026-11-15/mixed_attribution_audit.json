@@ -1,0 +1,93 @@
+[
+  {
+    "edition": "Antwerp_1654",
+    "import_commit": "1a64c609e",
+    "original_files_at_import": 417,
+    "status_excerpt": "inputs/mixed_import_status/Antwerp_1654.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Basel_1562",
+    "import_commit": "c77825b95",
+    "original_files_at_import": 213,
+    "status_excerpt": "inputs/mixed_import_status/Basel_1562.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "import_commit": "8ea54178f",
+    "original_files_at_import": 431,
+    "status_excerpt": "inputs/mixed_import_status/Glasgow_1756.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "London_1570",
+    "import_commit": "e22fd8d3a",
+    "original_files_at_import": 1098,
+    "status_excerpt": "inputs/mixed_import_status/London_1570.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Lyon_1672",
+    "import_commit": "8975989f1",
+    "original_files_at_import": 449,
+    "status_excerpt": "inputs/mixed_import_status/Lyon_1672.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Oxford_1703",
+    "import_commit": "7af0adc0c",
+    "original_files_at_import": 719,
+    "status_excerpt": "inputs/mixed_import_status/Oxford_1703.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Paris_1814_vol2",
+    "import_commit": "6488048ab",
+    "original_files_at_import": 576,
+    "status_excerpt": "inputs/mixed_import_status/Paris_1814_vol2.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Paris_1814_vol3",
+    "import_commit": "d68311b4e",
+    "original_files_at_import": 658,
+    "status_excerpt": "inputs/mixed_import_status/Paris_1814_vol3.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "import_commit": "0c4bb29da",
+    "original_files_at_import": 544,
+    "status_excerpt": "inputs/mixed_import_status/Pesaro_1572.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "import_commit": "0b56df1b3",
+    "original_files_at_import": 221,
+    "status_excerpt": "inputs/mixed_import_status/Strasbourg_1566.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "import_commit": "17f63a653",
+    "original_files_at_import": 410,
+    "status_excerpt": "inputs/mixed_import_status/The_Hague_1758.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Paris_1566",
+    "import_commit": "17f63a653",
+    "original_files_at_import": 441,
+    "status_excerpt": "inputs/mixed_import_status/Paris_1566.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  },
+  {
+    "edition": "Rome_1574_vol1",
+    "import_commit": "d21b732fd",
+    "original_files_at_import": 753,
+    "status_excerpt": "inputs/mixed_import_status/Rome_1574_vol1.md",
+    "mapping_status": "Unresolved: no explicit per-page provider mapping in examined public rules or import/status evidence; aggregated counts cannot allocate individual pages"
+  }
+]

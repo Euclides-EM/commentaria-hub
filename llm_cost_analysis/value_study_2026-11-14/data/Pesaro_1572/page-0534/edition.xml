@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="534"></pb>
+      <div type="transcription" n="534">
+        <ab xml:id="transcription_anon_blk_page_534_1" type="running-title">
+          <l xml:id="line_page_534_1_1">EVCLID. ELEMENT.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_2" type="page-number">
+          <l xml:id="line_page_534_2_1">253</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_3" type="margin">
+          <l xml:id="line_page_534_3_1">3. diff. undecimi.</l>
+          <l xml:id="line_page_534_3_2">47. primi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_4" type="paragraph">
+          <l xml:id="line_page_534_4_1">&amp; intelligãtur iunctæ AV BV CV. Quoniam igitur FV perpendicularis eſt ad planũ pentagoni, erunt anguli AVF BVF CVF recti; &amp; ob id quadratum ex AF æquale duobus quadratis ex AV VF: &amp; quadratum ex BF æquale duobus ex BV VF, ſed quadratum ex AF eſt æquale quadrato ex BF, quòd AF ipſi FB ſit æqualis. ergo quadrata ex AV VF quadratis ex BV VF ſunt æqualia, &amp; dempto communi quadrato ex FV, erit reliquum quadratum ex AV æquale reliquo ex VB, &amp; recta linea AV ipſi VB æqualis. Eadem ratione &amp; recta linea CV æqualis oſtendetur ipſis AV VB. ergo V eſt centrum circuli circa pentagonum deſcripti. quod demonſtrare oportebat.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_5" type="margin">
+          <l xml:id="line_page_534_5_1">9. tertij.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_6" type="margin">
+          <l xml:id="line_page_534_6_1">G</l>
+          <l xml:id="line_page_534_6_2"></l>
+          <l xml:id="line_page_534_6_3">4. undecimi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_7" type="paragraph">
+          <l xml:id="line_page_534_7_1">Perſpicuum eſt eam perpendiculari occurrere, &amp; cum ipſa rectum angulum continere] Nam cum triangulum FNV ſit in vno plano, ſi recta linea à puncto H ducta non occurreret perpendiculari, parallela non eſſet ipſi NV, quod non poteſt, ſunt enim parallelæ in eodem plano ex 35 diffinitione primi libri. Occurrat autem perpendiculari in puncto Z: quoniam igitur angulus NVF ſit rectus ex 3. diff. undecimi, erit ex 29 primi &amp; HZF rectus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_8" type="margin">
+          <l xml:id="line_page_534_8_1">H</l>
+          <l xml:id="line_page_534_8_2"></l>
+          <l xml:id="line_page_534_8_3">2. ſexti.</l>
+          <l xml:id="line_page_534_8_4">11. quinti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_9" type="paragraph">
+          <l xml:id="line_page_534_9_1">Manifeſtum eſt ipſas cum eadem perpendiculari rectos angulos continere] Quoniam enim HZ eſt parallela ipſi NV, erit vt FZ ad ZV, ita FH ad HN: ſed vt FZ ad ZV, ita FG ad GX: vt igitur FZ ad ZV, ita FG ad GX, quare GZ eſt parallela ipſi XV: angulus igitur GZF eſt rectus, nempe ipſi recto XVF æqualis. &amp; eadem ratione angulus KZF rectus erit: ſimiliter demonſtrabitur angulos LZF MZF eſſe rectos.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_10" type="margin">
+          <l xml:id="line_page_534_10_1">I</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_11" type="margin">
+          <l xml:id="line_page_534_11_1">K</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_12" type="paragraph">
+          <l xml:id="line_page_534_12_1">Ex quo perſpicue conſtat pentagonum GHKLM in vno eſſe plano] Ex quinta undecimi. nam recta linea FZ tribus rectis lineis ſe ſe tangentibus ZG ZH ZK ad rectos angulos inſiſtit. Si igitur reliquis icoſaëdri angulis eodem modo pentagona ſubtendemus in dato icoſaëdro dodecaëdrum deſcriptum erit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_13" type="margin">
+          <l xml:id="line_page_534_13_1">A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_14" type="header2">
+          <l xml:id="line_page_534_14_1">De quinque figurarum lateribus, &amp; angulis.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_15" type="paragraph">
+          <l xml:id="line_page_534_15_1">Oportet autem ſcire, ſi quis interroget nos, quot latera icoſaëdrum habeat, ita reſpondendum eſſe. Patet icoſaëdrium contineri viginti triangulis, &amp; vnumquodque triangulum ex tribus rectis lineis conſtare. multiplicabimus igitur viginti triangula per numerum laterum trianguli. fient ſexaginta; cuius dimidium triginta. ſimiliter autem &amp; in dodecaëdro: quoniam enim duodecim pentagona dodecaëdrum continent, &amp; vnumquodque pentagonum habet quinque rectas lineas, multiplicabimus decies quinque, &amp; erunt ſexaginta, cuius rurſus dimidium triginta. dimidium autem idcirco accipimus, quòd ſingula latera ſiue ſit triangulum, ſiue pentagonum, ſiue quadratum, vt in cubo, bis ſumuntur. Eadem via, &amp; ratione vtentes &amp; in cubo, &amp; in pyramide, &amp; in octaëdro latera inueniemus. ſi vero ſingularum quinque figurarum anguli inueniendi ſint, rurſus eadem facientes partiemur per numerum planorum, quæ vnum ſolidi angulum continent; vt quoniam icoſaëdri angulum continent quinque triangula, partiemur per quinque. erunt duodecim anguli in icoſaëdro. quoniam autem tria pentagona dodecaëdri continent angulum, partiemur per tria, &amp; habebimus angulos viginti in dodecaëdro. ſimiliter in reliquis figuris anguli inuenientur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_534_16" type="catchword">
+          <l xml:id="line_page_534_16_1">Do</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

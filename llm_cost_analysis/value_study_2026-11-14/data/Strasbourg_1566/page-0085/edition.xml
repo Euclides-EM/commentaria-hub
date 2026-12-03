@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="85"></pb>
+      <div type="transcription" n="85">
+        <ab xml:id="transcription_anon_blk_page_85_1" type="running-title">
+          <l xml:id="line_page_85_1_1">Elementum tertium.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_2" type="page-number">
+          <l xml:id="line_page_85_2_1">XXXVI</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_3" type="paragraph">
+          <l xml:id="line_page_85_3_1">gamus, aliam eſſe huic æqualem &amp; ſit recta ζκ. ἡ ἀπόδειξις. Decimus quintus. Quæ eidem ſunt æqualia, illa inter ſe ſunt æqualia. Recta ζη, eſt æqualis rectæ ζθ: &amp; eidem ζη, eſt æqualis recta ζκ. Ergo, Recta ζκ, æqualis eſt rectæ ζθ. Maior eſt communis ſententia. Minor ex ipſa hypotheſi nota. Decimus ſextus. Si in circuli alicuius diametro &amp;c. In circuli αβγδ, diametro αδ, ſumptum eſt punctum ζ, à quo ductæ ſunt duæ rectæ ζη, ζκ, quarum ζη, propior eſt centro: ζκ uero remotior. Ergo, ζη, maior eſt quam ſit ζκ. Maior eſt eadem hæc propoſitio. Minor nota per ſe. Decimus ſeptimus. Si alia linea recta quam ζθ, eſt æqualis lineæ rectæ ζη: tum recta maior erit æqualis minori. Sed hoc fieri non poteſt. Ergo, Neque alia recta quam una æqualis erit rectæ ζη. Maior eſt hypotheſis. Minor nota per ſe. Alia demonſtratio eiuſdem rei. κατασκευή. Ducatur linea εκ. ἡ ἀπόδειξις. Decimus octauus. Si fuerint duo trianguli habentes duo latera duobus lateribus æqualia alterum alteri: &amp; baſim baſi æqualem: etiam angulus angulo erit æqualis, quem æqualia illa latera continent. Sunt duo trianguli ηεζ, κεζ, habentes duo latera ηε, εκ, æqualia, &amp; latus εζ, commune: baſis etiam ηζ, eſt æqualis baſi ζκ. Ergo, Angulus ηεζ, eſt æqualis angulo κεζ. Maior eſt propoſitio octaua libri primi. Minor partim ex hypotheſi, partim per ſe nota. Decimus nonus. Si fuerint duo trianguli, habentes duo latera duobus lateribus &amp;c. Duo trianguli κεζ, θεζ, habent duo latera κε, εθ, æqualia, &amp; latus εζ commune: baſis etiam κζ baſi θζ eſt æqualis. Ergo, Angulus κεζ, eſt æqualis angulo θεζ. Maior eadem cum maiore ſyllogiſmi decimi octaui. Minor nota ex delineatione: &amp; ſuperiori demonſtratione. Vigeſimus. Quæ eidem ſunt æqualia: illa inter ſe ſunt æqualia. Angulus ηεζ eſt æqualis angulo κεζ: &amp; eidem angulo κεζ eſt æqualis angulus θεζ. Ergo, Angulus ηεζ, eſt æqualis angulo θεζ. Maior eſt communis ſententia. Minor nota per ſe. Vigeſimus primus. Si rectæ ζη, alia linea recta æqualis eſt quam ζθ: tum angulus θεζ, minor, eſt æqualis angulo ηεζ, maiori. Sed hoc non fieri poteſt. Ergo, Neque alia recta à puncto ζ ad circulum ducetur: quæ ei ſit æqualis præterquam recta ζθ. Vnde per conſequens erit tantum una ei æqualis. τὸ συμπέρασμα. Si igitur in circuli alicuius diametro ſumatur punctum, &amp;c. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_4" type="header2">
+          <l xml:id="line_page_85_4_1">PROPOSITIO VIII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_5" type="subhead">
+          <l xml:id="line_page_85_5_1">Theorema.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_6" type="paragraph">
+          <l xml:id="line_page_85_6_1">
+            <hi rend="dropcap lines=4 style=plain">Ἐ</hi>ὰν κύκλου ληφθῇ τι σημεῖον ἐκτὸς· ἀπὸ δὲ τοῦ σημείου πρὸς τὸν κύκλον ἀχθῶσιν εὐθεῖαι τινὲς· ὧν μία μὲν διὰ τοῦ κέντρου, αἱ δὲ λοιπαὶ ὡς ἔτυχε, τῶν μὲν πρὸς τὴν κοίλην περιφέρειαν προσπιπτουσῶν εὐθειῶν, μεγίστη μὲν ἡ διὰ τοῦ κέντρου, τῶν δὲ ἄλλων, ἀεὶ ἡ ἔγγιον τῆς διὰ τοῦ κέντρου, τῆς ἀπωτέρω μείζων ἐστίν· τῶν δὲ πρὸς τὴν κυρτὴν περιφέρειαν προσπιπτουσῶν εὐθειῶν, ἐλαχίστη μέν ἐστιν ἡ μεταξὺ τοῦ τε σημείου, καὶ τῆς διαμέτρου· τῶν δ᾽ ἄλλων ἀεὶ ἡ ἔγγιον τῆς ἐλαχίστης τῆς ἀπωτέρω ἐστὶν ἐλάττων. δύο δὲ μόνον εὐθεῖαι ἴσαι προστεθήσονται ἀπὸ τοῦ σημείου πρὸς τὸν κύκλον ἐφ᾽ ἑκάτερα τῆς ἐλαχίστης.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_7" type="paragraph">
+          <l xml:id="line_page_85_7_1">Si in circulo aliquo extra eius circumferentiam fuerit aliquod punctum ſumptum: &amp; ab eo puncto ad circulum fuerint ductæ lineæ quædam rectæ, quarum una per centrum, reliquæ utcunque fuerint ductæ: tum ex iis quæ ad concauam circuli circumferentiæ partem cadent: maxima erit ea quæ per centrum ducitur: ex cæteris uero ſemper ea quæ huic per centrum ductæ propior eſt, erit maior ea quæ remotior exiſtit. quæ uero ad conuexam circumferentiæ partem cadunt: minima ex iis erit illa quæ inter punctum illud &amp; diametrum cadit: ex reliquis uero ſemper ea minor erit quæ propius accedit ad minimam altera quæ remotior ab ea fuerit, denique duæ tantum rectæ æquales ducentur à puncto iſto ad circulum ex utraque parte lineæ huius minimæ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_8" type="subhead">
+          <l xml:id="line_page_85_8_1">ἡ ἔκθεσις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_9" type="paragraph">
+          <l xml:id="line_page_85_9_1">Sit circulus αβγδ, &amp; ſumatur punctum aliquod extra circulum, &amp; ſit punctum ζ: poſtea ab eo ducantur rectæ quædam lineæ ad circulum &amp; ſint αζ, δζ, εζ, βζ, γζ: ſit uero αζ per centrum ducta. ὁ διοριſμός. Dico quod ex lineis quæ cadunt in concauam circuli partem αζ, βζ, γζ, rectis maxima ſit αζ, per cen-</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_85_10" type="signature">
+          <l xml:id="line_page_85_10_1">A iiii</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

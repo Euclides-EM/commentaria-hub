@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="29"></pb>
+      <div type="transcription" n="29">
+        <ab xml:id="transcription_anon_blk_page_29_1" type="running-title">
+          <l xml:id="line_page_29_1_1">Elementum primum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_2" type="page-number">
+          <l xml:id="line_page_29_2_1">VIII</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_3" type="paragraph">
+          <l xml:id="line_page_29_3_1">Vt quoduis latus trianguli eſt maius: ita maiorem angulum ſubtendit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_4" type="header3">
+          <l xml:id="line_page_29_4_1">ἡ ἔκθεσις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_5" type="figure">
+          <l xml:id="line_page_29_5_1">triangle with vertices α, β, γ; point δ on line αγ, with line βδ drawn</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_6" type="paragraph">
+          <l xml:id="line_page_29_6_1">Sit triangulus αβγ, habens latus αγ, maius latere αβ. ὁ διορισμὸς. Dico quod trianguli αβγ, angulus αβγ, eſt maior angulo αγβ. ἡ κατασκευή. Tollatur ex linea recta maiore αγ: minori lineæ αβ, æqualis recta linea αδ. Ducatur linea recta βδ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_7" type="header3">
+          <l xml:id="line_page_29_7_1">ἡ ἀπόδειξις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_8" type="subhead">
+          <l xml:id="line_page_29_8_1">Syllogiſmi quatuor.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_9" type="paragraph">
+          <l xml:id="line_page_29_9_1">Primus. Omnis trianguli uno ex lateribus protracto: extraneus angulus vtroque eorum qui intra triangulum ſunt, quibus ipſe opponitur, eſt maior. Trianguli βγδ, latus γδ, eſt protractum ad punctum α. Ergo, Angulus αδβ, eſt maior angulo αγβ. Explicatio. Maior eſt propoſitio decima ſexta. Minor eſt nota per ſe. Secundus. Triangulus æquicrurus habet angulos ad baſin æquales inter ſe. Triangulus αβδ, habet latus αβ, æquale lateri αδ. Ergo, Trianguli αβδ, angulus αβδ, eſt æqualis angulo αδβ. Explicatio. Maior eſt propoſitio quinta. Minor eſt nota ἐκ τῆς κατασκευῆς. Tertius. Si fuerit magnitudo prima æqualis magnitudini ſecundæ: ſecunda uero maior quàm tertia: erit etiam magnitudo prima maior quàm tertia. Angulus αβδ, eſt æqualis angulo αδβ, &amp; angulus αδβ, eſt maior angulo αγβ. Ergo. Angulus αβδ, eſt maior angulo αγβ. Explicatio. Maior eſt lemma. Minoris pars prior eſt concluſio ſyllogiſmi ſecundi. Poſterior eſt concluſio ſyllogiſmi primi. Quartus. Si fuerit magnitudo prima maior quàm ſecunda: ſecunda item maior quàm tertia: erit etiã magnitudo prima maior quàm tertia. Angulus αβγ, eſt maior angulo αβδ: &amp; angulus αβδ, eſt maior angulo αγβ. Ergo. Angulus αβγ, eſt maior angulo αγβ. Explicatio. Maior eſt lemma. Minoris pars prior eſt nota per ſe. Poſterior eſt concluſio ſyllogiſmi tertij. τὸ συμπέρασμα. Triangulus αβγ, habens latus αγ, maius latere αβ, habet etiam angulum αβγ, maiorem angulo αγβ. Vt igitur quoduis latus trianguli eſt maius, ita maiorem angulum ſubtendit. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_10" type="header2">
+          <l xml:id="line_page_29_10_1">PROPOSITIO XIX.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_11" type="subhead">
+          <l xml:id="line_page_29_11_1">Theorema.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_12" type="paragraph">
+          <l xml:id="line_page_29_12_1">
+            <hi rend="dropcap lines=2 style=plain">Π</hi>Αντὸς τριγώνου ὑπὸ τὴν μείζονα γωνίαν: ἡ μείζων πλευρὰ ὑποτείνει.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_13" type="paragraph">
+          <l xml:id="line_page_29_13_1">Vt triangulus aliquis angulum quemuis habuerit maiorem: ita etiã maiorem habebit eam lineã rectam, quæ illum angulum ſubtendit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_14" type="header3">
+          <l xml:id="line_page_29_14_1">ἡ ἔκθεσις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_15" type="figure">
+          <l xml:id="line_page_29_15_1">triangle with vertices α, β, γ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_16" type="paragraph">
+          <l xml:id="line_page_29_16_1">Sit triangulus αβγ, habẽs angulum αβγ, maiorem angulo αγβ. ὁ διορισμὸς. Dico quod trianguli αβγ, latus αγ, eſt maius latere αβ. Examen. Latus αγ, eſt æquale lateri αβ, aut minus quam αβ, aut maius quam αβ. Obiectiones duæ. Prima. Quid ſi latus αγ, ſit æquale lateri αβ. ὑπόθεσις. Fingamus igitur latus αγ, eſſe æquale lateri αβ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_17" type="header3">
+          <l xml:id="line_page_29_17_1">ἡ ἀπόδειξις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_18" type="subhead">
+          <l xml:id="line_page_29_18_1">Syllogiſmi quinque.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_19" type="paragraph">
+          <l xml:id="line_page_29_19_1">Primus. Quicunque triangulus habet duo æqualia latera: is habet etiã duos angulos inter ſe æquales, quos æqualia illa latera ſubtendunt. Triangulus αβγ, habet latus αγ, æquale lateri, αβ. Ergo, Trianguli αβγ, angulus αβγ, eſt æqualis angulo αγβ. Explicatio. Maior eſt propoſitio quinta. Minor eſt ὑπόθεσις. Solutio obiectionis. Secundus. Si trianguli αβγ, latus αγ, eſt æquale lateri αβ: erit etiam angulus αβγ, ęqualis angulo αγβ. Sed angulus αβγ, non eſt æqualis angulo αγβ, quia maior. Ergo, Trianguli αβγ, latus αγ, non eſt æquale lateri αβ. Explicatio. Maior eſt nota ex ſyllogiſmo primo. Minor eſt ὑπόθεσις. Obiectio ſecunda. Quid ſi trianguli αβγ, latus αγ, ſit minus latere αβ. ὑπόθεσις. Fingamus igitur trianguli αβγ, latus αγ, eſſe minus latere αβ. ἡ ἀπόδειξις. Tertius. Vt trianguli latus aliquod fuerit maius: ita maiorem etiam angulum ſubtendet. Trianguli αβγ, latus αβ, eſt maius latere αγ. Ergo, Trianguli αβγ, angulus βγα, eſt maior angulo αβγ. Explicatio. Maior eſt propoſitio decima octaua. Minor eſt ὑπόθεσις. Solutio obiectionis. Quartus. Si trianguli αβγ, latus αγ, eſt minus latere αβ, erit etiam angulus αβγ, minor angulo αγβ,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_29_20" type="signature">
+          <l xml:id="line_page_29_20_1">B iiij</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

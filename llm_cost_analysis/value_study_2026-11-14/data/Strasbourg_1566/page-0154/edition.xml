@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="154"></pb>
+      <div type="transcription" n="154">
+        <ab xml:id="transcription_anon_blk_page_154_1" type="running-title">
+          <l xml:id="line_page_154_1_1">Euclidis</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_2" type="paragraph">
+          <l xml:id="line_page_154_2_1">δύο. ἡ πρώτη. Quid ſi magnitudo αβ, ſit magis multiplex magnitudinis εζ, quàm eſt magnitudo γδ. ὑπόθεσις. Fingamus igitur magnitudinem αβ, eſſe magis multiplicem magnitudinis εζ, quàm eſt magnitudo γδ. ἡ κατασκευή. Tollatur ex magnitudine αβ, magnitudo αη, multiplex magnitudinis εζ, æqualiter multiplex magnitudinis γδ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_3" type="header3">
+          <l xml:id="line_page_154_3_1">ἡ ἀπόδειξις. Syllogiſmi quinque.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_4" type="paragraph">
+          <l xml:id="line_page_154_4_1">Primus. Quæcunque magnitudines eiuſdem magnitudinis ſunt æqualiter multiplices: illæ etiam inter ſe ſunt æquales. Magnitudo γδ, eſt multiplex magnitudinis εζ: &amp; magnitudo αη, eiuſdem eſt æqualiter multiplex. Ergo, Magnitudo γδ, eſt æqualis magnitudini αη. Explicatio. Maior eſt lemma tertium. Minor eſt ὑπόθεσις τῆς συστάσεως.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_5" type="paragraph">
+          <l xml:id="line_page_154_5_1">Secundus. Quæ eidem ſunt æqualia &amp;c. Magnitudo αβ, eſt æqualis magnitudini γδ: &amp; magnitudo αη, eſt æqualis magnitudini γδ. Ergo, Magnitudo αβ, eſt æqualis magnitudini αη. Explicatio. Maior eſt κοινὴ ἔννοια. Minoris pars prior eſt ὑπόθεσις. Poſterior eſt concluſio ſyllogiſmi primi. Solutio τῆς συστάσεως.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_6" type="paragraph">
+          <l xml:id="line_page_154_6_1">Tertius. Si magnitudo αβ, magnitudinis εζ, eſt magis multiplex, quàm magnitudo γδ, erit minor magnitudo æqualis magnitudini maiori. Sed nulla minor magnitudo eſt æqualis magnitudini maiori. Ergo, Magnitudo αβ, magnitudinis εζ, non eſt magis multiplex, quàm magnitudo γδ. Explicatio. Maior eſt manifeſta ex ſuperioribus ſyllogiſmis. Minor eſt κοινὴ ἔννοια. Ἔκθεσις τῆς δευτέρας. Quid ſi magnitudo αβ, magnitudinis εζ, ſit minus multiplex, quàm magnitudo γδ. ὑπόθεσις. Fingamus igitur magnitudinem αβ, magnitudinis εζ, eſſe minus multiplicem, quàm eſt magnitudo γδ. ἡ κατασκευή. Ponatur magnitudo αθ, multiplex magnitudinis εζ, æqualiter magnitudini γδ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_7" type="header3">
+          <l xml:id="line_page_154_7_1">ἡ ἀπόδειξις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_8" type="paragraph">
+          <l xml:id="line_page_154_8_1">Quartus. Ex ſyllogiſmo primo demonſtrabis magnitudinem γδ, eſſe æqualem magnitudini αθ. Et ex ſyllogiſmo ſecundo magnitudinem αθ, eſſe æqualem magnitudini αβ. Et ex tertio magnitudinem αβ, non eſſe minus multiplicem magnitudinis εζ, quàm eſt magnitudo γδ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_9" type="paragraph">
+          <l xml:id="line_page_154_9_1">Quintus. Magnitudo αβ, magnitudinis εζ, eſt multiplex æqualiter magnitudinis γδ, aut eſt magis multiplex, aut minus multiplex, quàm γδ. Sed magnitudo αβ, magnitudinis εζ, non eſt magis multiplex quàm magnitudo γδ, neque etiam minus multiplex, quàm magnitudo γδ. Ergo, Magnitudo αβ, magnitudinis εζ, eſt multiplex æqualiter magnitudini γδ. Explicatio. Maior eſt nota per ſe. Minoris pars prior eſt concluſio ſyllogiſmi tertij. Poſterior uero eſt concluſio ſyllogiſmi quarti. τὸ ſυμπέραſμα. Magnitudines igitur æquales, &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_10" type="header2">
+          <l xml:id="line_page_154_10_1">Lemma quintum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_11" type="paragraph">
+          <l xml:id="line_page_154_11_1">Magnitudinum æqualium, etiam æqualiter multiplices magnitudines ſunt æquales.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_12" type="header3">
+          <l xml:id="line_page_154_12_1">ἡ ἔκθεσις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_13" type="paragraph">
+          <l xml:id="line_page_154_13_1">Sit magnitudo αβ, æqualis magnitudini γδ: &amp; ſit magnitudinis αβ, multiplex magnitudo εζ: magnitudinis uero γδ, æqualiter multiplex magnitudo ηθ. ὁ διορισμός. Dico quod magnitudo εζ, eſt æqualis magnitudini ηθ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_14" type="header3">
+          <l xml:id="line_page_154_14_1">ἡ ἀπόδειξις. Syllogiſmi tres.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_15" type="paragraph">
+          <l xml:id="line_page_154_15_1">Primus. Si fuerit magnitudo prima æqualis &amp;c. ut lemma ſecundum. Magnitudo αβ, eſt æqualis magnitudini γδ: &amp; magnitudo γδ, eſt pars magnitudinis ηθ. Ergo, Magnitudo αβ, eſt eadem pars magnitudinis ηθ. Hoc eſt, magnitudo ηθ, duarum magnitudinum αβ, γδ, æqualiter multiplex. Explicatio. Maior eſt lemma ſecundum. Minoris pars utraque eſt nota ἐκ τῆς κατασκευῆς.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_16" type="paragraph">
+          <l xml:id="line_page_154_16_1">Secundus. Quæ eidem ſunt æqualia, illa inter ſe etiam ſunt æqualia. Numerus à quo magnitudo εζ, dicitur multiplex magnitudinis αβ, eſt æqualis numero, à quo magnitudo ηθ, dicitur multiplex magnitudinis γδ: numerus à quo magnitudo ηθ, dicitur multiplex magnitudinis γδ: etiam eſt æqualis numero, à quo magnitudo ηθ, dicitur multiplex magnitudinis αβ. Ergo, Numerus, à quo magnitudo εζ, dicitur multiplex magnitudinis αβ, eſt æqualis numero, à quo magnitudo ηθ, dicitur multiplex magnitudinis αβ. Hoc eſt, Magnitudines εζ, ηθ, magnitudinis αβ, ſunt æqualiter multiplices. Explicatio. Maior eſt κοινὴ ἔννοια. Minoris pars prior eſt ὑπόθεσις. Poſterior eſt concluſio ſyllogiſmi primi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_17" type="paragraph">
+          <l xml:id="line_page_154_17_1">Tertius. Quæcunque magnitudines eiuſdem magnitudinis ſunt æqualiter multiplices, illæ inter ſe ſunt æquales. Magnitudines εζ, ηθ, ſunt æqualiter multiplices magnitudinis αβ. Ergo, Magnitudo εζ, eſt æqualis magnitudini ηθ. Explicatio. Maior eſt lemma tertium. Minor eſt concluſio ſyllogiſmi ſecundi. τὸ ſυμπέραſμα. Magnitudinum igitur æqualium &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_154_18" type="catchword">
+          <l xml:id="line_page_154_18_1">Lemma</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

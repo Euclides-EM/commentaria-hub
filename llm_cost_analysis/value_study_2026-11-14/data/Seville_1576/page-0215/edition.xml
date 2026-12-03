@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="215"></pb>
+      <div type="transcription" n="215">
+        <ab xml:id="transcription_anon_blk_page_215_1" type="running-title">
+          <l xml:id="line_page_215_1_1">EVCLIDES.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_215_2" type="page-number">
+          <l xml:id="line_page_215_2_1">106</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_215_3" type="paragraph">
+          <l xml:id="line_page_215_3_1">vn angulo ygual al vn águlo:y los triágulos q̃ tiené el vn angulo ygual al vn angulo, y ſus lados ſõ reciprocos,tãbiẽ ellos ſõ yguales ẽtre ſi</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_215_4" type="paragraph">
+          <l xml:id="line_page_215_4_1">¶ Seã yguales los triãgulos.A B C.A D E.y q̃ tẽgã el vn angulo ygual al vn ãgulo,eſto es,el angulo.B A C.ygual al angulo D A E.Digo q̃ los lados q̃ eſtã junto a yguales angulos de los dos triãgulos.A B C.A D E.ſon reciprocos,cõuiene a ſaber,q̃ como ſe ha.C A.cõ A D.aſſi.E A.cõ.A B.Põgaſe,por la.14.del 1,en lineas rectas.C A.cõ.A D.Luego en derecho eſta.E A.cõ A B.y tireſe la linea.B D.Pues porq̃ (por la ſuppoſiciõ) el triãgulo.ABC es ygual al triãgulo.A DE.y es vn otro.BAD.Luego(por la.7.del 5.)ſera q̃ como el triãgulo.A C B.ſe ha cõ el triãgulo.A B D.aſſi el triãgulo A E D.cõ el miſmo triãgulo.A B D y como el triãgulo.A BC,cõ el triãgulo.A B D.aſſi la.C A.cõ la.A D. por la.1.dl.6,y tãbiẽ, por la miſma como el triãgulo.E A D.con.B A D. aſſi la.E A.cõ la.A B. luego(por la.11.del.5.)como la.C A.a la.A D.aſſi la.E A.a la.B A luego ſon reciprocos los lados q̃ eſtan junto a yguales angulos de los triangulos.A B C.A D E.Pero ſean reciprocos los lados de los dos triangulos.A B C.A D E. y ſea que como ſe ha.C A.con.A D.aſſi la. E A.con la,A B. digo que es ygual el triangulo,A B C.al triangulo.A D E.Porque tirada otra vez B D,porque como ſe ha la.C A.con la. A D.aſſi la.E A. con la A B.Y como ſe ha la.C A.con la.A D, aſſi el triangulo.A B C. con el triangulo.B A D.y como la.E A con la.A B. aſſi el triangulo.E A D.con el triangulo.B A D.luego como el triangulo.A B C.con el triangulo.B A D.aſſi el triangulo. E A D. cõ el triãgulo.B A D,luego cada vno delos dos.A B C,E A D tiene vna miſma razõ cõ,B A D,luego,por la.9,dl,5,ygual es el triãgulo.A B C,al triãgulo.E A D,Luego ſon recipocos
+            <note ana="printer-error-correction"> [correction: reciprocos]</note> los
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_215_5" type="figure">
+          <l xml:id="line_page_215_5_1">crossing lines forming two triangles that share the vertex A, with points labelled B, E, A and C</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_215_6" type="catchword">
+          <l xml:id="line_page_215_6_1">lados</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

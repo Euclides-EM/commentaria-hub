@@ -1,0 +1,14 @@
+Edition,Paired_pages,Probability_pages,Median_practical_change,Median_confidence,Archived_rounds,Year,Provisional_priority
+Antwerp_1654,6,4,0.1546842363339956,0.9713104738560758,6,1654,Target labels and damaged passages; high confidence is no exemption.
+Glasgow_1756,6,4,0.0906321833328329,0.9689562565934301,6,1756,"Target mathematical labels and references, even in later Latin."
+London_1570,6,4,0.06157670724588411,0.9831837606641426,6,1570,Target degraded pages; sampled easy pages change much less.
+Lyon_1603,6,4,0.30288675492072686,0.9860282274590164,6,1603,High priority for poor OCR; mandatory review of calculations.
+Oxford_1703,6,4,0.7992243872706026,0.9729002752994572,0,1703,"High priority: Greek, labels and column order. Validate both OCR models."
+Paris_1566,6,4,0.05045982317309697,0.966909368993335,6,1566,Target mathematical labels and difficult italic text.
+Paris_1685,6,4,0.05612119013062409,0.9771033044647519,0,1685,Selective: readable prose gains little; numerical pages can gain materially.
+Pesaro_1572,6,4,0.12499293978023832,0.9835569205975327,6,1572,Target difficult proofs and labels; prose alone understates the gain.
+Seville_1576,6,4,0.03228694502912526,0.9866911283296599,6,1576,Selective: broad readability can conceal incorrect geometrical labels.
+Strasbourg_1564,6,0,,,0,1564,Unscorable against current empty OCR baseline. Repair provenance first.
+Strasbourg_1566,6,4,0.730859753368944,0.9781614200652304,0,1566,"High priority: column order, embedded Greek and mathematical labels."
+The_Hague_1758,6,4,0.17525189076068975,0.9702151264594729,6,1758,"Target faint pages, symbols and proof structure."
+Venice_1482,6,4,0.1325483052833299,0.975239774206546,0,1482,Useful early-Latin repairs; specialist checks for abbreviations.

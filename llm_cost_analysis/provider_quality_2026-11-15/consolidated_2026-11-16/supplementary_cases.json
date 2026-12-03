@@ -1,0 +1,41 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 64,
+    "title": "A consequential wrong number in raw OpenAI output",
+    "conclusion": "Printed 4 becomes ¼.",
+    "detail": "The scan prints “Quadrat. AL. 4”; Codex round-01 already says “¼”. This is a wrong model reading, not proof it worsened a correct OCR numeral: the OCR calculation was incomplete. This probability-sampled page was excluded from prose CER because the full notation could not be scored reliably. The severe error still belongs in the decision.",
+    "crop": "evidence/supplement_1.png",
+    "output": "data/Lyon_1603/openai_499f64030/page-0064.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_69jfii&currentPageOrKey=64&annotationTab=text",
+    "artifact": "evidence/supplement_1.md",
+    "validation": "Assistant image check; not an additional owner judgment",
+    "id": "S1"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 215,
+    "title": "Fable repairs a geometric point label",
+    "conclusion": "OCR BO becomes BD in the raw Fable round.",
+    "detail": "The scan and construction support BD. This repair is present in the saved first-round artifact, before later curation. It demonstrates material usefulness in Spanish; it is not a comparison with OpenAI on the same page.",
+    "crop": "evidence/supplement_2.png",
+    "output": "data/Seville_1576/fable_555151f05/page-0215.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_uwclpr&currentPageOrKey=215&annotationTab=text",
+    "artifact": "evidence/supplement_2.md",
+    "validation": "Assistant image check; not an additional owner judgment",
+    "id": "S2"
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 362,
+    "title": "Fable-associated output preserves important numbers",
+    "conclusion": "The first import has 3:1, 96 sides and 223:71.",
+    "detail": "These numbers match the scan and repair the current OCR reading. Git moves this evidence earlier than the current curated edition, but the first-import text is not a proven untouched Fable response. Do not attribute an exact error reduction solely to the model.",
+    "crop": "evidence/supplement_3.png",
+    "output": "data/Paris_1685/fable_2c6229c03/page-0362.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_fa95xr&currentPageOrKey=362&annotationTab=text",
+    "artifact": "evidence/supplement_3.md",
+    "validation": "Assistant image check; not an additional owner judgment",
+    "id": "S3"
+  }
+]

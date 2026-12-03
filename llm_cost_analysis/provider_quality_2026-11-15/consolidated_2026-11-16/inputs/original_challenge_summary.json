@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-16",
+  "screened_images": 60,
+  "image_selected_regions": 20,
+  "primary_regions": 16,
+  "sensitivity_regions": 4,
+  "editions": {
+    "Lyon_1603": {
+      "provider": "OpenAI",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "statuses": {
+        "Fail": 1,
+        "Partial check": 1,
+        "Scoped pass": 2
+      }
+    },
+    "Paris_1794": {
+      "provider": "OpenAI",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "statuses": {
+        "Scoped pass": 4
+      }
+    },
+    "Seville_1576": {
+      "provider": "Fable",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "statuses": {
+        "Scoped pass": 4
+      }
+    },
+    "Venice_1482": {
+      "provider": "Fable",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "statuses": {
+        "Partial check": 2,
+        "Scoped pass": 2
+      }
+    },
+    "Basel_1537": {
+      "provider": "Fable",
+      "cohort": "Execution settings unknown: sensitivity only",
+      "regions": 4,
+      "statuses": {
+        "Scoped pass": 2,
+        "Partial check": 2
+      }
+    }
+  },
+  "human_validated_cards": 7,
+  "human_confirmed_material_failures": [
+    "A",
+    "E"
+  ],
+  "human_accepted_cards": [
+    "B",
+    "C",
+    "D",
+    "F",
+    "G"
+  ],
+  "warning": "Cards are scoped and deliberately selected; statuses describe checked features only. No provider-wide accuracy rate or causal superiority estimate is established."
+}

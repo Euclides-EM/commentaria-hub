@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">Preclarissimum opus Elementorum Euclidis megarensis, in artem geometrie incipit quamfoelicissime</title>
+            <title type="short">Preclarissimus liber elementorum Euclidis perspicacissimi, in artem geometrie incipit quam foelicissime</title>
+            <title type="translated" xml:lang="en">The most renowned work, The Elements by Euclid of Megara, begins most auspiciously in the art of geometry.</title>
+            <editor>Erhard Ratdolt</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Venice</pubPlace>
+            <date when="1482">1482</date>
+            <publisher>Erhard Ratdolt</publisher>
+            <p>Imprint: Opus elementorú euclidis megarensis in geometria arté In id quoqz Lampa/ni pspicacissimi Lómentationes finiút. Erbardus ratdolt Augustensis impressor solertissimus. venetiis imressit. Anno salutis V/I.cccc.lxxxii. Octavis. Lalen. Jun. Lector Vale.</p>
+            <p xml:lang="en">Imprint translation: The work Elements of Euclid of Megara in the art of geometry. In this, too, the very insightful commentaries of Campanus are completed. Erhard Ratdolt of Augsburg, a most diligent printer, printed it in Venice.&#xA;In the year of salvation 1482, on the eighth day before the Kalends of June. Farewell, reader.</p>
+            <p>Colophon: Opus elementorum euclidis megarensis in geometriam artem In id quoque Campani perspicacissimi Commentationes finiunt. Erhardus ratdolt Augustensis impressor solertissimus. venetijs impres-sit. Anno salutis. M.cccc.lxxxij. Octauis. Calen. Iun. Lector. Vale.</p>
+            <p xml:lang="en">Colophon translation: The work of the Elements of Euclid of Megara, in the art of geometry.&#xA;To this are also appended the commentaries of the most perceptive Campanus.&#xA;Printed in Venice by Erhard Ratdolt of Augsburg, a most diligent printer.&#xA;In the Year of Salvation 1482, on the eighth day before the Kalends of June.&#xA;Reader, farewell.</p>
+            <p>Digital scan: https://archive.org/details/preclarissimusli00eucl/page/n1/mode/2up</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t3vt3074v&amp;seq=7</p>
+            <p>Digital scan: https://archive.org/details/OEXV231RES/page/n7/mode/2up</p>
+            <p>Digital scan: https://archive.org/details/gri_000033125009354198/mode/2up</p>
+            <p>Digital scan: https://app.transkribus.org/sites/noscemus/doc/911544?colId=88639</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Venice_1482</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Erhard Rathold edited the Campano da Novara edition and published it.</note>
+            <note type="verified">false</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/preclarissimusli00eucl/page/n1/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">venice_1482_tp_w3rhuz.jpg</note>
+            <note type="shelfmark[0].copyright">Public Domain</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t3vt3074v&amp;seq=7</note>
+            <note type="shelfmark[1].titlePageImg">Venice_1482_tp_alt.jpeg</note>
+            <note type="shelfmark[1].copyright">Public domain https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://archive.org/details/OEXV231RES/page/n7/mode/2up</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">https://archive.org/details/gri_000033125009354198/mode/2up</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://app.transkribus.org/sites/noscemus/doc/911544?colId=88639</note>
+            <note type="shelfmark[4].copyright">CC BY 4.0 (NOSCEMUS)</note>
+            <note type="shelfmark[4].transcriptionAvailable">external</note>
+            <note type="shelfmark[4].note">Transkribus: Euclides &amp; Campanus, Johannes - Elementa. Venice 1482.pdf</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="202"></pb>
+      <div type="transcription" n="202">
+        <ab xml:id="transcription_anon_blk_page_202_1" type="running-title">
+          <l xml:id="line_page_202_1_1">LIBER</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_2" type="paragraph">
+          <l xml:id="line_page_202_2_1">guli trianguloꝝ piramidẽ circũdãtiũ qui ſup latera baſis ipſiꝰ piramidis cõſiſtunt pariter accepti ſint maiores omnibus angulis baſis piter acceptis vt euidẽter conſtat ex premiſſa totiẽs quot angulos baſis habuerit repetita. adhuc neceſſario ſequitur ex cõi ſcia ſupficiales angulos ſolidũ angulũ.a. continentes piter acceptos eſſe minores quatuor rectis:eo inquã minores quo oẽs anguli trigonoꝝ piramidem circũdantium qui ſup latera baſis ſtatute piramidis conſiſtant excedunt oẽs angulos baſis pariter acceptos.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_3" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_202_3_1">Propoſitio .22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_4" type="header2">
+          <l xml:id="line_page_202_4_1">Propoſitio .22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_5" type="paragraph">
+          <l xml:id="line_page_202_5_1">
+            <hi rend="dropcap lines=5 style=decorated decoration=white foliate ornament on black ground">S</hi>I tres anguli ſuperficiales quoꝝ quiqʒ duo pariter accepti tertio ſint maiores cunctis ſibi inuicem equis lineis contineantur de tribus baſibus angulos illos ab ipſaꝝ lineaꝝ equalium terminis ſubtendẽtibus triangulum ſubſtitui vel conſtitui poſſibile eſt:
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_6" type="paragraph">
+          <l xml:id="line_page_202_6_1">¶Sint tres ſupficiales anguli.b.a.c.e.d.f.h.g.k.vt pponiť:tales videlicet vt quiqʒ duo eoꝝ tertio ſint maiores.ſintqʒ ſex latera eos continentia equalia que ſint a.b.a.c.d.e.d.f.g.h.g.k.⁊ ſubtẽdanť eis tres baſes que ſint.b.c.e.f.h.k. Ex his ergo tribus baſibus triangulũ aio conſtitui poſſe.Eſto eni angulus.b.a.l.equalis angulo.d.⁊ linea.a.l.linee.d.e.⁊ protrahantur.l.b.l.c.eritqʒ ex.4.primi linea l.b.equalis linee.e.f.ex ypotheſi vero ꝯſtat totalem angulũ.a.eſſe maiorem angulo.g.erant eni quiqʒ duo ex tribus angulis.b.a.c.d.⁊.g.tertio maiores igiť ex.24 primi linea.l.c.linea.h.k.ẽ maior.cunqʒ ſint ex.20.primi due linee.l.b.⁊.b.c.maiores linea.l.c.ſequitur duas lineas.l.b.⁊.b.c.eſſe multo fortius maiores linea.h.k. quia igitur.l.b.eſt equalis.e.f.erunt due linee.b.c.⁊.e.f.maiores linee.h.k. Conſtat itaqʒ hoc modo quaſqʒ duas lineas ex tribus lineis.b.c.e.f.h.k.eſſe longiores tertia:igiť ex.22.primi conſtat verum eſſe qd dicitur:hoc dũtaxat addito ꝙ ſi duo anguli.b.a.c.⁊.d.pariter accepti ſint equales duobus rectis erunt due linee l.a.⁊.a.c.ex.14.primi linea vna:que cum ſit equalis ex ypotheſi duabus lineis.g b.⁊.g.k.que ex.20.primi longiores ſunt linea.h.k.cunqʒ ex eadẽ linee due.l.b.⁊.b c.ſint longiores linea.l.c.ſequitur vt prius.b.c.⁊.e.f.piter acceptas eẽ longiores h.k. At vero ſi duo predicti anguli ſunt maiores duobus rectis:erunt ex.21.primi due linee.a.l.⁊.a.c.ideoqʒ ⁊ due.g.h.⁊.g.k.breuiores duabꝰq̃ ſũt.l.b.⁊.b.c.quare vt prius.b.c.⁊.e.f.pariter accepte ſunt longiores linea.h.k.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_7" type="figure">
+          <l xml:id="line_page_202_7_1">three triangles with apexes a, d and g over bases b.c, e.f and h.k, the first with an additional point l joined to b and c</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_8" type="figure">
+          <l xml:id="line_page_202_8_1">triangle with horizontal side l.a.c and lines drawn to a point b below; beneath it a second configuration with points c, a, l joined to a point b</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_9" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_202_9_1">Propoſitio .23.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_10" type="header2">
+          <l xml:id="line_page_202_10_1">Propoſitio .23.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_11" type="paragraph">
+          <l xml:id="line_page_202_11_1">
+            <hi rend="dropcap lines=4 style=decorated decoration=white foliate ornament on black ground">T</hi>Ribus angulis ſupficialibus propoſitis quoꝝ quiqʒ duo piter accepti tertio ſunt maiores omnes aut tres ſimul quatuor rectis angulis minores:ex tribus illis equalibꝰ qualeſcunqʒ ſint ſolidum angulum conſtituere.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_12" type="paragraph">
+          <l xml:id="line_page_202_12_1">¶Sint ppoſiti tres anguli ſupficiales qui ſunt.a.b.c.de tribus illis equalibus volumus vnũ ſolidũ angulũ conſtituere oportet:igiť ex.21.hꝰ vt quiqʒ duo eoꝝ pariter accepti tertio ſint maiores ⁊ ex.21.huius vt omnes piter accepti quatuor rectis angulis ſint minores ex ipſis itaqʒ ſint hec poſita:latera vero eos continẽtia cuncta adinuicem ſint equalia eisqʒ ſubtendantur tres baſes ⁊ ipſe ſint d.e.e.f.⁊.f.d.eritqʒ ex premiſſa poſſibile de tribus lineis his baſibus equalibꝰ triãgulum conſtitui.Sit igiť ex eis cõſtitutꝰ ſm doctrinã.22.primi triangulus.d.e.f. conſtitutus:cui ſicut docuit quinta quarti circũſcribať circulus.d.e.f.ſupra centrum.g.⁊ ptrahãť:g.d.g.e.g.f.que cũ ſint adiuicẽ eq̃les ex dione circuli lateraqʒ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_202_13" type="figure">
+          <l xml:id="line_page_202_13_1">three triangles with apexes a, b and c over base points d, e, f and d</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

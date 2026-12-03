@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EUCLIDIS&#xA;ELEMENTORUM  &#xA;&#xA;LIBRI PRIORES SEX,  &#xA;ITEM  &#xA;UNDECIMUS ET DUODECIMUS,  &#xA;&#xA;EX VERSIONE LATINA  &#xA;FEDERICI COMMANDINI;  &#xA;&#xA;Sublatis iis quibus olim Libri hi a THEONE, aliisve, Vitiati sunt,  &#xA;Et quibusdam EUCLIDIS Demonstrationibus Restitutis,  &#xA;&#xA;A ROBERTO SIMSON, M.D.  &#xA;In Academia Glasguensi Matheseos Professore.</title>
+            <title type="short">Euclidis Elementorum libri priores sex item undecimus et duodecimus ex versione latina Federici Commandini</title>
+            <title type="translated" xml:lang="en">EUCLID’S&#xA;ELEMENTS&#xA;&#xA;THE FIRST SIX BOOKS,&#xA;TOGETHER WITH&#xA;THE ELEVENTH AND TWELFTH,&#xA;&#xA;From the Latin version of&#xA;FEDERICO COMMANDINO;&#xA;&#xA;With those corruptions removed with which these Books were once vitiated by THEON and others,&#xA;And with some of Euclid’s demonstrations restored,&#xA;&#xA;By ROBERT SIMSON, M.D.&#xA;Professor of Mathematics in the University of Glasgow.</title>
+            <editor>Robert Simson</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Glasgow</pubPlace>
+            <date when="1756">1756</date>
+            <publisher>Robert Foulis; Andrew Foulis</publisher>
+            <p>Imprint: GLASGUAE,  &#xA;IN AEDIBUS ACADEMICIS  &#xA;EXCUDEBANT ROBERTUS ET ANDREAS FOULIS  &#xA;ACADEMIAE TYPOGRAPHI  &#xA;M.DCC.LVI.</p>
+            <p xml:lang="en">Imprint translation: GLASGOW,  &#xA;At the Academic Press,  &#xA;Printed by Robert and Andrew Foulis,  &#xA;Printers to the University.  &#xA;1756.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/554627701/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Glasgow_1756</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Public domain facsimile is missing these pages: Printed pages 166–167 of Book V are missing from the scan, should be between pages 180 and 181 of the facsimile.</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Glasgow_1756_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</note>
+            <note type="shelfmark[1].copyright">Public Domain by Google Digitalised https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/554627701/5/-/</note>
+            <note type="shelfmark[2].titlePageImg">glasgow_1756_tp_7nfb3d.jpg</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_catch_word">catch_word</interp>
+        <interp xml:id="zone_cat_drop_capital_plain">drop_capital_plain</interp>
+        <interp xml:id="zone_cat_main">main</interp>
+        <interp xml:id="zone_cat_main_head_section">main_head_section</interp>
+        <interp xml:id="zone_cat_numbering">numbering</interp>
+        <interp xml:id="zone_cat_running_title">running_title</interp>
+      </interpGrp>
+      <certainty target="#line_page_150_1_1" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_150_1_2" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_150_1_3" locus="value" degree="0.997"></certainty>
+      <certainty target="#line_page_150_1_4" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_150_1_5" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_150_1_6" locus="value" degree="0.978"></certainty>
+      <certainty target="#line_page_150_1_7" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_150_1_8" locus="value" degree="0.965"></certainty>
+      <certainty target="#line_page_150_1_9" locus="value" degree="0.875"></certainty>
+      <certainty target="#line_page_150_1_10" locus="value" degree="0.962"></certainty>
+      <certainty target="#line_page_150_1_11" locus="value" degree="0.970"></certainty>
+      <certainty target="#line_page_150_1_12" locus="value" degree="0.988"></certainty>
+      <certainty target="#line_page_150_1_13" locus="value" degree="0.910"></certainty>
+      <certainty target="#line_page_150_1_14" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_150_1_15" locus="value" degree="0.994"></certainty>
+      <certainty target="#line_page_150_1_16" locus="value" degree="0.939"></certainty>
+      <certainty target="#line_page_150_1_17" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_150_1_18" locus="value" degree="0.984"></certainty>
+      <certainty target="#line_page_150_1_19" locus="value" degree="0.867"></certainty>
+      <certainty target="#line_page_150_2_1" locus="value" degree="1.000"></certainty>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_150" facs="/data/euclides/commentaria-hub/store/data/ds_ii8nbl/imgs/page-0150.png" n="150" ulx="0" uly="0" lrx="1408" lry="1800">
+      <zone xml:id="zone_blk_page_150_1" type="text-block" ana="#zone_cat_main" ulx="172.54901960784312" uly="98.91373801916933" lrx="1056.5751633986927" lry="1368.6900958466454" corresp="alto:textblock:458d2411-5e0f-473a-9414-516326b11270"></zone>
+      <zone xml:id="zone_blk_page_150_2" type="text-block" ana="#zone_cat_main_head_section" ulx="412.96732026143786" uly="437.0607028753994" lrx="819.032679738562" lry="495.71884984025564" corresp="alto:textblock:0f5d032c-3c21-43bb-8e80-60d82b1d6ea6"></zone>
+      <zone xml:id="zone_blk_page_150_3" type="text-block" ana="#zone_cat_catch_word" ulx="955.9215686274509" uly="1361.2140575079873" lrx="1037.59477124183" lry="1404.9201277955272" corresp="alto:textblock:c0770d44-af5d-4a93-9118-8c09e7d6e0bf"></zone>
+      <zone xml:id="zone_blk_page_150_4" type="text-block" ana="#zone_cat_main_head_section" ulx="430.797385620915" uly="994.8881789137381" lrx="778.1960784313725" lry="1043.7699680511182" corresp="alto:textblock:cbf30c67-04fe-4030-a33b-06bee54885fe"></zone>
+      <zone xml:id="zone_blk_page_150_5" type="text-block" ana="#zone_cat_numbering" ulx="1113.516339869281" uly="158.72204472843453" lrx="1188.862745098039" lry="211.629392971246" corresp="alto:textblock:c22b6756-32cf-4aab-94f8-f36945b86d86"></zone>
+      <zone xml:id="zone_blk_page_150_6" type="text-block" ana="#zone_cat_drop_capital_plain" ulx="181.17647058823528" uly="1069.6485623003196" lrx="243.86928104575162" lry="1154.7603833865815" corresp="alto:textblock:1fa27140-7ea1-43a6-b933-dccee3a285d9"></zone>
+      <zone xml:id="zone_blk_page_150_7" type="text-block" ana="#zone_cat_drop_capital_plain" ulx="187.5032679738562" uly="531.9488817891374" lrx="259.3986928104575" lry="619.3610223642173" corresp="alto:textblock:9c962095-ae3e-4b49-b297-b2316d58118a"></zone>
+      <zone xml:id="zone_blk_page_150_8" type="text-block" ana="#zone_cat_running_title" ulx="379.0326797385621" uly="143.19488817891374" lrx="873.0980392156862" lry="200.70287539936103" corresp="alto:textblock:bf7bc285-a07b-4670-aaf0-acb156a5c5c8"></zone>
+      <zone xml:id="z_line_page_150_1_1" type="text-line" ulx="238.1176470588235" uly="203.5782747603834" lrx="1051.3986928104575" lry="252.4600638977636" corresp="alto:textline:eSc_line_292a988150e5"></zone>
+      <zone xml:id="z_line_page_150_1_2" type="text-line" ulx="238.1176470588235" uly="245.55910543130992" lrx="1049.673202614379" lry="289.8402555910543" corresp="alto:textline:eSc_line_93bf8b3f7f21"></zone>
+      <zone xml:id="z_line_page_150_1_3" type="text-line" ulx="236.9673202614379" uly="283.51437699680514" lrx="1049.673202614379" lry="332.9712460063898" corresp="alto:textline:eSc_line_e67a3723c776"></zone>
+      <zone xml:id="z_line_page_150_1_4" type="text-line" ulx="236.9673202614379" uly="324.92012779552715" lrx="974.3267973856208" lry="375.5271565495208" corresp="alto:textline:eSc_line_b69bc6526974"></zone>
+      <zone xml:id="z_line_page_150_1_5" type="text-line" ulx="253.6470588235294" uly="561.85303514377" lrx="1047.3725490196077" lry="609.5846645367412" corresp="alto:textline:eSc_line_65f0476501fa"></zone>
+      <zone xml:id="z_line_page_150_1_6" type="text-line" ulx="603.3464052287582" uly="603.8338658146965" lrx="630.9542483660131" lry="641.7891373801917" corresp="alto:textline:eSc_line_0912102dc47e"></zone>
+      <zone xml:id="z_line_page_150_1_7" type="text-line" ulx="190.95424836601305" uly="639.4888178913739" lrx="1046.2222222222222" lry="690.670926517572" corresp="alto:textline:eSc_line_71720674bae9"></zone>
+      <zone xml:id="z_line_page_150_1_8" type="text-line" ulx="226.6143790849673" uly="680.8945686900959" lrx="862.1699346405228" lry="726.9009584664537" corresp="alto:textline:eSc_line_d8ce51d846d5"></zone>
+      <zone xml:id="z_line_page_150_1_9" type="text-line" ulx="592.4183006535948" uly="724.6006389776359" lrx="641.8823529411765" lry="763.70607028754" corresp="alto:textline:eSc_line_8fcfef46fc15"></zone>
+      <zone xml:id="z_line_page_150_1_10" type="text-line" ulx="185.77777777777777" uly="756.8051118210863" lrx="856.4183006535947" lry="801.6613418530352" corresp="alto:textline:eSc_line_a03509b29832"></zone>
+      <zone xml:id="z_line_page_150_1_11" type="text-line" ulx="185.77777777777777" uly="835.5910543130991" lrx="1046.2222222222222" lry="889.6485623003196" corresp="alto:textline:eSc_line_2456db1b0472"></zone>
+      <zone xml:id="z_line_page_150_1_12" type="text-line" ulx="227.76470588235293" uly="879.8722044728435" lrx="563.0849673202614" lry="931.629392971246" corresp="alto:textline:eSc_line_0d17872b8a3f"></zone>
+      <zone xml:id="z_line_page_150_1_13" type="text-line" ulx="441.15032679738556" uly="994.8881789137381" lrx="779.3464052287582" lry="1059.8722044728436" corresp="alto:textline:eSc_line_71db3c7db7f8"></zone>
+      <zone xml:id="z_line_page_150_1_14" type="text-line" ulx="232.9411764705882" uly="1068.4984025559106" lrx="1035.2941176470588" lry="1124.856230031949" corresp="alto:textline:eSc_line_6d6fddcd15b2"></zone>
+      <zone xml:id="z_line_page_150_1_15" type="text-line" ulx="249.0457516339869" uly="1115.6549520766773" lrx="1039.3202614379084" lry="1165.6869009584666" corresp="alto:textline:eSc_line_411c2910f728"></zone>
+      <zone xml:id="z_line_page_150_1_16" type="text-line" ulx="181.75163398692808" uly="1154.7603833865815" lrx="1038.1699346405228" lry="1204.7923322683707" corresp="alto:textline:eSc_line_51dc5b7b6014"></zone>
+      <zone xml:id="z_line_page_150_1_17" type="text-line" ulx="184.05228758169932" uly="1197.891373801917" lrx="908.1830065359477" lry="1241.597444089457" corresp="alto:textline:eSc_line_627b82c781c5"></zone>
+      <zone xml:id="z_line_page_150_1_18" type="text-line" ulx="228.91503267973854" uly="1272.6517571884986" lrx="1040.4705882352941" lry="1322.6837060702876" corresp="alto:textline:eSc_line_11ad5d41a9e2"></zone>
+      <zone xml:id="z_line_page_150_1_19" type="text-line" ulx="182.9019607843137" uly="1318.6581469648563" lrx="1038.1699346405228" lry="1379.6166134185305" corresp="alto:textline:eSc_line_f89d6815663f"></zone>
+      <zone xml:id="z_line_page_150_2_1" type="text-line" ulx="427.92156862745094" uly="438.7859424920128" lrx="811.5555555555555" lry="490.54313099041536" corresp="alto:textline:eSc_line_6968bec6007c"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_150" n="150"></pb>
+      <div type="transcription" n="150">
+        <ab xml:id="transcription_anon_blk_page_150_1" facs="#zone_blk_page_150_1" type="transcription-block">
+          <l xml:id="line_page_150_1_1" facs="#z_line_page_150_1_1">tem, in primis, ſecunda ad tertiam, ita, in ſecundis antepenultima</l>
+          <l xml:id="line_page_150_1_2" facs="#z_line_page_150_1_2">ad penultimam; et ut, in primis, tertia ad quartam, ita, in ſecundis.</l>
+          <l xml:id="line_page_150_1_3" facs="#z_line_page_150_1_3">tertia ab ultima ad antepenultimam; et ita deinceps. et concludi¬</l>
+          <l xml:id="line_page_150_1_4" facs="#z_line_page_150_1_4">tur ut in Definitione 1Sva dictum fuit. Prop. 23. Lib. 5.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_150_2" facs="#zone_blk_page_150_1" type="transcription-block">
+          <l xml:id="line_page_150_2_1" facs="#z_line_page_150_2_1">A XIOMATA.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_150_3" facs="#zone_blk_page_150_1" type="transcription-block">
+          <l xml:id="line_page_150_1_5" facs="#z_line_page_150_1_5">JUSDEM ſive aequalium aeque multiplices, inter ſe aequales ſunt.</l>
+          <l xml:id="line_page_150_1_6" facs="#z_line_page_150_1_6">II.</l>
+          <l xml:id="line_page_150_1_7" facs="#z_line_page_150_1_7">Quarum eadem aeque multiplex eſt, vel quarum aequales ſunt aeque</l>
+          <l xml:id="line_page_150_1_8" facs="#z_line_page_150_1_8">multiplices, et ipſae inter ſe ſunt aequales.</l>
+          <l xml:id="line_page_150_1_9" facs="#z_line_page_150_1_9">III.</l>
+          <l xml:id="line_page_150_1_10" facs="#z_line_page_150_1_10">Multiplex majoris major eſt aeque multiplici minoris.</l>
+          <l xml:id="line_page_150_1_11" facs="#z_line_page_150_1_11">Magnitudo cujus moltiplex major eſt aeque multiplici alterius, major</l>
+          <l xml:id="line_page_150_1_12" facs="#z_line_page_150_1_12">eſt alterà illa magnitudine.</l>
+          <l xml:id="line_page_150_1_13" facs="#z_line_page_150_1_13">PROP. I THEOR.</l>
+          <l xml:id="line_page_150_1_14" facs="#z_line_page_150_1_14">I fuerint quotcunque magnitudines quotcunque mag¬</l>
+          <l xml:id="line_page_150_1_15" facs="#z_line_page_150_1_15">nitudinum, aequalium numero, ſingulae ſingularum</l>
+          <l xml:id="line_page_150_1_16" facs="#z_line_page_150_1_16">aeque multiplices; quam multiplex eſt una magnitudo</l>
+          <l xml:id="line_page_150_1_17" facs="#z_line_page_150_1_17">unius, tam multiplices erunt et omnes omnium.</l>
+          <l xml:id="line_page_150_1_18" facs="#z_line_page_150_1_18">Sint quotcunque magnitudines AB, CD, quotcunque magnitudinum</l>
+          <l xml:id="line_page_150_1_19" facs="#z_line_page_150_1_19">E, F, acqualium numero, ſingulae ſingularum aeque moltiplices. Dico¬</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

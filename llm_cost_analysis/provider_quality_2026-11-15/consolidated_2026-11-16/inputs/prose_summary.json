@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-16",
+  "collection_started": "2026-11-15",
+  "all": {
+    "windows": 34,
+    "pages": 31,
+    "editions": 7,
+    "characters": 3086,
+    "edits": 4
+  },
+  "primary": {
+    "windows": 29,
+    "pages": 26,
+    "editions": 7,
+    "characters": 2698,
+    "edits": 1
+  },
+  "providers": {
+    "Fable": {
+      "raw_primary": {
+        "windows": 8,
+        "pages": 8,
+        "editions": 2,
+        "characters": 845,
+        "edits": 0
+      },
+      "extended_primary": {
+        "windows": 12,
+        "pages": 12,
+        "editions": 3,
+        "characters": 1185,
+        "edits": 0
+      },
+      "including_controls": {
+        "windows": 16,
+        "pages": 16,
+        "editions": 3,
+        "characters": 1470,
+        "edits": 3
+      }
+    },
+    "OpenAI": {
+      "raw_primary": {
+        "windows": 6,
+        "pages": 6,
+        "editions": 2,
+        "characters": 569,
+        "edits": 0
+      },
+      "extended_primary": {
+        "windows": 17,
+        "pages": 14,
+        "editions": 4,
+        "characters": 1513,
+        "edits": 1
+      },
+      "including_controls": {
+        "windows": 18,
+        "pages": 15,
+        "editions": 4,
+        "characters": 1616,
+        "edits": 1
+      }
+    }
+  },
+  "venice": {
+    "anchors": 6,
+    "earlier_edits": 21,
+    "later_edits": 0,
+    "reference_characters": 162
+  },
+  "snapshots": 9,
+  "recovered_page_artifacts": 3116,
+  "caution": "Short unblinded image references, observational cohorts, not whole-page CER or causal provider estimate."
+}

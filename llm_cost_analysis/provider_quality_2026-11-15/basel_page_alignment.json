@@ -1,0 +1,26 @@
+[
+  {
+    "raw_page": 60,
+    "current_page": 60,
+    "similarity": 95.50983631175852,
+    "alignment_basis": "Whole-page text best match; central image excerpt independently checked against raw text"
+  },
+  {
+    "raw_page": 171,
+    "current_page": 171,
+    "similarity": 94.26737245185268,
+    "alignment_basis": "Whole-page text best match; central image excerpt independently checked against raw text"
+  },
+  {
+    "raw_page": 336,
+    "current_page": 336,
+    "similarity": 94.49238578680203,
+    "alignment_basis": "Whole-page text best match; central image excerpt independently checked against raw text"
+  },
+  {
+    "raw_page": 490,
+    "current_page": 490,
+    "similarity": 82.62068965517241,
+    "alignment_basis": "Whole-page text best match; central image excerpt independently checked against raw text"
+  }
+]

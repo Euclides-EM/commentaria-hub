@@ -1,0 +1,92 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 64,
+    "title": "A consequential wrong number in raw OpenAI output",
+    "conclusion": "Printed 4 becomes ¼.",
+    "detail": "The scan prints “Quadrat. AL. 4”; Codex round-01 already says “¼”. This is a wrong model reading, not proof it worsened a correct OCR numeral: the OCR calculation was incomplete. This probability-sampled page was excluded from prose CER because the full notation could not be scored reliably. The severe error still belongs in the decision.",
+    "crop": "review/case_Lyon_1603_64_detail.png",
+    "output": "data/Lyon_1603/openai_499f64030/page-0064.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_69jfii&currentPageOrKey=64&annotationTab=text"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 215,
+    "title": "Fable repairs a geometric point label",
+    "conclusion": "OCR BO becomes BD in the raw Fable round.",
+    "detail": "The scan and construction support BD. This repair is present in the saved first-round artifact, before later curation. It demonstrates material usefulness in Spanish; it is not a comparison with OpenAI on the same page.",
+    "crop": "review/case_Seville_1576_215_detail.png",
+    "output": "data/Seville_1576/fable_555151f05/page-0215.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_uwclpr&currentPageOrKey=215&annotationTab=text"
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 362,
+    "title": "Fable-associated output preserves important numbers",
+    "conclusion": "The first import has 3:1, 96 sides and 223:71.",
+    "detail": "These numbers match the scan and repair the current OCR reading. Git moves this evidence earlier than the current curated edition, but the first-import text is not a proven untouched Fable response. Do not attribute an exact error reduction solely to the model.",
+    "crop": "review/case_Paris_1685_362_detail.png",
+    "output": "data/Paris_1685/fable_2c6229c03/page-0362.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_fa95xr&currentPageOrKey=362&annotationTab=text"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 208,
+    "title": "OpenAI preserves a French theorem",
+    "conclusion": "AG, AL, ABCD, AE and AI agree with the scan.",
+    "detail": "The original Codex round reproduces the central theorem about two rectangular parallelepipeds. The 88-character normalized reference has zero edits. This is a positive OpenAI example selected from a seeded page sample.",
+    "crop": "review/case_Paris_1794_208_detail.png",
+    "output": "data/Paris_1794/openai_d21b732fd/page-0208.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_fcnxho&currentPageOrKey=208&annotationTab=text"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "page": 65,
+    "title": "An OpenAI-associated Greek statement reads correctly",
+    "conclusion": "The vertically opposite angles proposition matches the scan.",
+    "detail": "All 69 normalized reference characters agree. This is an initial-import artifact associated with the documented Codex run, not a saved raw round: any curation before import is unknown. It counters a blanket claim that OpenAI-associated Greek output is unusable.",
+    "crop": "review/case_Strasbourg_1564_65_detail.png",
+    "output": "data/Strasbourg_1564/openai_e16046700/page-0065.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_ypncw4&currentPageOrKey=65&annotationTab=text"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 171,
+    "title": "Explicitly unedited Fable output is strong in Latin",
+    "conclusion": "The central parallelogram statement matches the scan.",
+    "detail": "The import commit explicitly says “purely what I got from Fable, no edits yet”. The checked statement has zero normalized edits in 116 characters. Raw and current scan page alignment was independently checked here; original full-run settings remain unknown.",
+    "crop": "review/case_Basel_1537_171_detail.png",
+    "output": "data/Basel_1537/fable_c69e900c9/page-0171.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_yp3x8a&currentPageOrKey=171&annotationTab=text"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 100,
+    "title": "Venice: a repaired point label",
+    "conclusion": "Earlier R.c → later k.c; the scan supports k.c.",
+    "detail": "Both saved outputs refer to the same scan. The later run repairs a mathematical identifier and restores Proposition 24 from “2a”. Provider, execution mode, date and possibly prompt/model version all changed, so this is a workflow comparison.",
+    "crop": "review/case_Venice_1482_100.png",
+    "output": "data/Venice_1482/fable_f0a68e97e/page-0100.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_6vegrr&currentPageOrKey=100&annotationTab=text"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 234,
+    "title": "Venice: restored number of bases",
+    "conclusion": "Earlier missing number → later 72 bases.",
+    "detail": "The scan visibly prints “corpus.72.basium”. The early output loses 72; the later Fable round restores it. This is substantive evidence for rerunning this failed directory workflow.",
+    "crop": "review/case_Venice_1482_234.png",
+    "output": "data/Venice_1482/fable_f0a68e97e/page-0234.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_6vegrr&currentPageOrKey=234&annotationTab=text"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 109,
+    "title": "Venice: restored proof reference",
+    "conclusion": "Earlier “is” → later definition 16.",
+    "detail": "The scan prints “16.diffinitionẽ”. The earlier output has “per.is.oiffinitioné”; the later Fable output restores “16”. A garbled reference makes the proof harder to follow.",
+    "crop": "review/case_Venice_1482_109.png",
+    "output": "data/Venice_1482/fable_f0a68e97e/page-0109.md",
+    "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_6vegrr&currentPageOrKey=109&annotationTab=text"
+  }
+]

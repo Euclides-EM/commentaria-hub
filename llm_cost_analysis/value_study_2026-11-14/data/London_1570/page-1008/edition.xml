@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">THE ELEMENTS OF GEOMETRIE of the most auncient Philosopher EVCLIDE of Megara. Faithfully (now first) translated into the Englishe toung, by H. Billingsley, Citizen of London. Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age. With a very fruitfull Præface made by M. I. Dee, specifying the chiefe Mathematicall Sciences, what they are, and wherunto commodious: where, also, are disclosed certaine new Secrets Mathematicall and Mechanicall, vntill these our daies, greatly missed.</title>
+            <title type="short">The elements of geometrie of the most ancient philosopher Euclide of Megara</title>
+            <editor>Henry Billingsley</editor>
+            <editor>John Dee</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>London</pubPlace>
+            <date when="1570">1570</date>
+            <publisher>John Daye</publisher>
+            <p>Imprint: Imprinted at London by Iohn Daye.</p>
+            <p>Colophon: AT LONDON Printed by Iohn Daye, dwelling ouer Aldersgate beneath Saint Martins. These Bookes are to be solde at his shop vnder the gate. 1570.</p>
+            <p>Digital scan: https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">London_1570</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">english</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">London_1570_tp.png</note>
+            <note type="shelfmark[0].copyright">Public domain. The Library considers that this work is no longer under copyright protection</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="1008"></pb>
+      <div type="transcription" n="1008">
+        <ab xml:id="transcription_anon_blk_page_1008_1" type="running-title">
+          <l xml:id="line_page_1008_1_1">The fourtenth Booke</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_2" type="paragraph">
+          <l xml:id="line_page_1008_2_1">
+            <hi rend="italic">Pentagon, theſe two ſquares (I ſay) taken together, are quintuple to the ſquare of the line drawen from the centre of the circle to the circũference.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_3" type="margin">
+          <l xml:id="line_page_1008_3_1">Conſtruction.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_4" type="paragraph">
+          <l xml:id="line_page_1008_4_1">
+            <hi rend="dropcap lines=6 style=decorated decoration=woodcut initial with interlace ornament">S</hi>Vppoſe that in the circle B C G the ſide of a Pentagon be B G: and let the line B C ſubtend two ſides thereof. And let the line B G be diuided into two equall partes by a right line drawen from the centre D: namely, by the diameter C D E produced to the point Z. And drawe the right line B Z. Then I ſay, that the right lines B C and B G, are in power quintuple to the right line D Z, which is drawen from the centre to the circumference. For foraſmuch as (by the 47. of the firſt) the ſquares of the lines C B and B Z, are equall to the ſquare of the diameter C Z: therefore they are quadruple to the ſquare of the line D Z, by the 20. of the ſixt (for the line C Z is double to the line D Z). Wherefore the right lines C B, B Z, and Z D, are in power quintuple to the line Z D. But the right line B G containeth in power the two lines B Z and Z D, by the 10. of the thirtenth. For D Z is the ſide of an hexagon, &amp; B Z the ſide of a decagon. Wherefore the lines B C and B G (whoſe powers are equall to the powers of the lines C B, B Z, Z D) are in power quintuple to the line D Z. If therefore in a circle be deſcribed an equilater Pentagon: the ſquares made of the ſide of the Pentagon and of the line which ſubtendeth two ſides of the Pentagon, theſe two ſquares (I ſay) taken together, are quintuple to the ſquare of the line drawen from the centre of the circle to the circumference.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_5" type="margin">
+          <l xml:id="line_page_1008_5_1">Demonſtration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_6" type="figure">
+          <l xml:id="line_page_1008_6_1">circle containing a pentagon with vertices B, G and C, the diameter from Z through E and D to C, and lines drawen from B to Z, C and G</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_7" type="header2">
+          <l xml:id="line_page_1008_7_1">¶ A Corollary.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_8" type="margin">
+          <l xml:id="line_page_1008_8_1">This Corollary Campane alſo putteth after the 4. propoſition in his order.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_9" type="paragraph">
+          <l xml:id="line_page_1008_9_1">
+            <hi rend="italic">If a Cube and a Doderahedron
+              <note ana="printer-error-correction"> [correction: Dodecahedron]</note> be contained in one and the ſelfe ſame Sphere: the ſide of the Cube, and the ſide of the Dodecahedron, are in power quintuple to the line which is drawen from the centre of the circle which containeth the Pentagon of the Dodecahedron.
+            </hi> For it was proued in the 17. of the thirtenth, that the ſide of the Cube ſubtendeth two ſides of the Pentagon of the Dodecahedron, where the ſayd ſolides are contained in one and the ſelfe ſame Sphere. Wherfore the ſide of the Cube ſubtending two ſides of the Pentagon, and the ſide of the ſame Pentagon, are contained in one and the ſelfe ſame circle. Wherefore, by this Propoſition, they are in power quintuple to the line which is drawen from the centre of the ſame circle which containeth the Pentagon of the Dodecahedron.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_10" type="header2">
+          <l xml:id="line_page_1008_10_1">The 4. Propoſition.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_11" type="margin">
+          <l xml:id="line_page_1008_11_1">The 5. propoſition after Campane.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_12" type="paragraph">
+          <l xml:id="line_page_1008_12_1">
+            <hi rend="italic">One and the ſelfe ſame circle containeth both the Pentagon of a Dodecahedron, and the triangle of an Icoſahedron deſcribed in one and the ſelfe ſame ſphere.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_13" type="margin">
+          <l xml:id="line_page_1008_13_1">Conſtruction.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_14" type="paragraph">
+          <l xml:id="line_page_1008_14_1">
+            <hi rend="dropcap lines=5 style=decorated decoration=foliate woodcut initial">L</hi>Et the diameter of the ſphere geuen be A B, and let the baſes of the Icoſahedron and Dodecahedron deſcribed in it, be the triangle M N R, and the pentagon F K H, and about them let there be deſcribed circles, by the 5. and 14. of the fourth. And let the lines drawne from the centres of thoſe circles to the circumferences be L N and O K. Then I ſay that the lines L N and O K are equal, and therfore one and the ſelfe ſame circle containeth both thoſe figures. Let the right line A B, be in power quintuple to ſome one right line, as to the line C G (by the Corollary of the 6. of the tenth.) And making the cẽtre the poynt C, &amp; the ſpace C G, deſcribe a circle D Z G. And let the ſide of a pentagon inſcribed in that circle (by the 11. of the fourth) be the line Z G. And let E G (ſubtending halfe of the arke Z G) be the ſide of a Decagon inſcribed in that circle. And by the 30. of the ſixt, diuide the line C G by an extreme &amp; meane proportion in the poynt I. Now foraſmuche as in the 16. of the thirtenth, it was proued, that this line C G (vnto whome the diameter A B of the ſphere is in power quintuple) is the line which is drawne from the centre of the circle, which containeth fiue angles of the Icoſahedron, and the ſide of the pentagon deſcribed
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_15" type="margin">
+          <l xml:id="line_page_1008_15_1">Demonſtration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_1008_16" type="catchword">
+          <l xml:id="line_page_1008_16_1">in</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

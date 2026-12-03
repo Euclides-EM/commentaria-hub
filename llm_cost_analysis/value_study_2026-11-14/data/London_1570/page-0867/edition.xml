@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">THE ELEMENTS OF GEOMETRIE of the most auncient Philosopher EVCLIDE of Megara. Faithfully (now first) translated into the Englishe toung, by H. Billingsley, Citizen of London. Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age. With a very fruitfull Præface made by M. I. Dee, specifying the chiefe Mathematicall Sciences, what they are, and wherunto commodious: where, also, are disclosed certaine new Secrets Mathematicall and Mechanicall, vntill these our daies, greatly missed.</title>
+            <title type="short">The elements of geometrie of the most ancient philosopher Euclide of Megara</title>
+            <editor>Henry Billingsley</editor>
+            <editor>John Dee</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>London</pubPlace>
+            <date when="1570">1570</date>
+            <publisher>John Daye</publisher>
+            <p>Imprint: Imprinted at London by Iohn Daye.</p>
+            <p>Colophon: AT LONDON Printed by Iohn Daye, dwelling ouer Aldersgate beneath Saint Martins. These Bookes are to be solde at his shop vnder the gate. 1570.</p>
+            <p>Digital scan: https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">London_1570</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">english</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">London_1570_tp.png</note>
+            <note type="shelfmark[0].copyright">Public domain. The Library considers that this work is no longer under copyright protection</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="867"></pb>
+      <div type="transcription" n="867">
+        <ab xml:id="transcription_anon_blk_page_867_1" type="running-title">
+          <l xml:id="line_page_867_1_1">of Euclides Elementes.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_2" type="page-number">
+          <l xml:id="line_page_867_2_1">Fol.353.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_3" type="paragraph">
+          <l xml:id="line_page_867_3_1">the Parallelipipedon L C, ſo is the Parallelipipedon M E to the Parallelipipedon N G. Then I ſay, that as the right line A B is to the right line C D, ſo is the right line E F to the right line G H. For againe foraſmuch as the ſolide K A is to the ſolide L C in treble proportion of that which the ſide A B is to the ſide C D, and the ſolide M E alſo is to the ſolide N G in treble proportion of that which the line E F is to the line G H, and as the ſolide K A is to the ſolide L C, ſo is the ſolide M E to the ſolide N G. Wherefore alſo as the line A B is to the line C D, ſo is the line E F to the line G H. If therefore there be fower right lines proportionall: the Parallelipipedons deſcribed of thoſe lines, being like &amp; in like ſort deſcribed, ſhall be proportionall. And if the Parallelipipedons deſcribed of them, and being like and in like ſort deſcribed, be proportionall: thoſe right lines alſo ſhall be proportionall. which was required to be proued.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_4" type="margin">
+          <l xml:id="line_page_867_4_1">Demonſtration of the ſecond part, which is the conuerſe of the firſt part.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_5" type="header2">
+          <l xml:id="line_page_867_5_1">¶ The 33. Theoreme. The 38. Propoſition.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_6" type="paragraph">
+          <l xml:id="line_page_867_6_1">If a plaine ſuperficies be erected perpendicularly to a plaine ſuperficies, and from a point taken in one of the plaine ſuperficieces be drawen to the other plaine ſuperficies, a perpendicular line : that perpendicular line ſhall fall vpon the common ſection of thoſe plaine ſuperficieces.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_7" type="paragraph">
+          <l xml:id="line_page_867_7_1">
+            <hi rend="dropcap lines=3 style=decorated decoration=foliate ornament around the letter">S</hi>Vppoſe that the plaine ſuperficies C D be erected perpēdicularly to the plaine ſuperficies A B, and let their common ſection be the line D A : and in the ſuperficies C D take a point at all aduentures, and let the ſame be E. Then I ſay, that a perpendicular line drawen from the point E to the plaine ſuperficies A B, ſhall fall vpon the right line D A. For if not, then let it fall without the line D A, as the line E F doth, and let it fall vpon the plaine ſuperficies A B in the point F. And (by the 12. of the firſt) from the point F draw vnto the line D A, being in the ſuperficies A B a perpendicular line F G, which line alſo is erected perpendicularly to the plaine ſuperficies C D: by the third diffinitiō: by reaſon we preſuppoſe C D and A B to be perpendicularly erected ech to other. Draw a right line from the point E to the point G. And foraſmuch as the line F G is erected perpendicularly to the plaine ſuperficies C D, and the line E G toucheth it being in the ſuperficies C D. Wherefore the angle F G E is (by the 2. definition of the eleuenth) a right angle. But the line E F is alſo erected perpēdicularly to the ſuperficies A B : wherefore the angle E F G is a right angle. Now therefore two angles of the triangle E F G, are equall to two right angles : which (by the 17. of the firſt) is impoſsible. Wherfore a perpendicular line drawen frō the point E to the ſuperficies A B, falleth not without the line D A. Wherefore it falleth vpon the line D A : which was required to be proued.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_8" type="figure">
+          <l xml:id="line_page_867_8_1">a parallelogram-shaped plane A B D with a vertical plane C D standing on it, showing labels C, E, D, G, A, F and B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_9" type="margin">
+          <l xml:id="line_page_867_9_1">Demonſtration leading to an impoſsibilitie.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_10" type="header2">
+          <l xml:id="line_page_867_10_1">¶ Note.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_11" type="paragraph">
+          <l xml:id="line_page_867_11_1">
+            <hi rend="italic">Campane</hi> maketh this as a Corollary, following vpon the 13 : and very well, with ſmall ayde of other Propoſitions, he proueth it : whoſe demonſtratiō there, 
+            <hi rend="italic">Fluſſas</hi> hath in this place, and none other : though he ſayth that 
+            <hi rend="italic">Campane</hi> of ſuch a Propoſitiō, as of 
+            <hi rend="italic">Euclides</hi>, maketh no mention.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_12" type="signature">
+          <l xml:id="line_page_867_12_1">BBb.ij.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_867_13" type="catchword">
+          <l xml:id="line_page_867_13_1">In</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

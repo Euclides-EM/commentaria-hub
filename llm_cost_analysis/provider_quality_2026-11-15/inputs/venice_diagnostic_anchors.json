@@ -1,0 +1,8 @@
+[
+{"page":62,"reference":"Ceterarum autem figurarum","issue":"Word recognition: Ceterarum / autem","selection":"Prior probability page; post-hoc readable anchor"},
+{"page":100,"reference":"g.c.est equalis.k.c.pars videlicet toti","issue":"Point k misread as R; mathematical point identification","selection":"Prior probability page; post-hoc readable anchor"},
+{"page":203,"reference":"linee.d.h.sit equale eisdẽ ex penultima primi","issue":"Point h misread as b; geometric equality","selection":"Prior probability page; post-hoc readable anchor"},
+{"page":234,"reference":"maiori spere corpus.72.basium","issue":"72 bases omitted in the earlier output","selection":"Prior probability page; post-hoc readable anchor"},
+{"page":202,"reference":"primi linea.l.c.linea.h.k","issue":"Segment h.k misread as b.E","selection":"Prior low-confidence challenge page; post-hoc readable anchor"},
+{"page":109,"reference":"quare per.16.diffinitionẽ erunt","issue":"Definition 16 garbled as is; reasoning reference","selection":"Prior high-confidence control page; post-hoc readable anchor"}
+]

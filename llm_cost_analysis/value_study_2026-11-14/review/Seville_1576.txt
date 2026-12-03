@@ -1,0 +1,234 @@
+
+SCAN 11 probability
+BASELINE
+Rimero q la Geometria (curio
+so lector) se reduxese al ser q̃ ao
+ra tiene, anduuo é vso entre las
+lgẽtes. Cuyos inuẽtores dizé ha
+luer sido los Egyptios por la grã
+de ne ceslidad q della teniá.Porq como elrio
+Nilo enel estio crecia tãto q̃ su creciẽte les re
+gasse y aun anegasse todos los cãpos, venia a
+deshacer y borrar los terminos y linderos de¬
+las heredades de toda la tierra. Y assi sobre la
+aucriguacion de lo q̃ a cada vno despues de la
+méguante le pertenecia, auia ordinariamete,
+no pequeños pleytos y cõriendas entre los ve
+nos y los otros, escogiẽdo a cada vno para si
+lo mas y mejor Por lo qual les era forçado ca
+da año acudir de nucuo a los juezes y gouer¬
+nadores dela tierra, para q̃ los concertassen.
+De aqui vino q los juczes median por las re¬
+glas que cada vno hallaua mas ciertas yverda
+deras lo que a cada vno le pertenecia. De los
+quales el primero que se lee hauer dado re¬
+clas para la medida fue Meris Rey de Egypto
+al qual se atribuyela inuencion de la Gcome.
+EDITION
+PRimero q̃ la Geometria (curioſo lector) ſe reduxeſe al ſer q̃ aora tiene, anduuo ẽ vſo entre las gẽtes. Cuyos inuẽtores dizẽ hauer ſido los Egyptios por la grãde neceſſidad q̃ đella teniã. Porq̃ como el rio Nilo enel eſtio crecia tãto q̃ ſu creciẽte les regaſſe y aun anegaſſe todos los cãpos, venia a deshacer y borrar los terminos y linderos delas heredades de toda la tierra. Y aſſi ſobre la aueriguacion de lo q̃ a cada vno deſpues de la mẽguante le pertenecia, auia ordinariamẽte, no pequeños pleytos y cõtiendas entre los vnos y los otros, eſcogiẽdo a cada vno para ſi lo mas y mejor. Por lo qual les era forçado cada año acudir de nueuo a los juezes y gouernadores dela tierra, para q̃ los concertaſſen. De aqui vino q̃ los juezes median por las reglas que cada vno hallaua mas ciertas y verdaderas lo que a cada vno le pertenecia. De los quales el primero que ſe lee hauer dado reglas para la medida fue Meris Rey de Egypto al qual ſe atribuyela inuencion de la Geome-
+
+
+SCAN 102 probability
+BASELINE
+ygual.E.I, a la.E D.Luego, 12,2 E son mayores q̃.E D. Quite
+se la comũ,E Z, luego la q̃ resta.] Z, es mayor que la restante
+* D.Luego la mayor de todas es,Z A,y la menor. 2 D. y es
+mayor, 2 B. que, ZCy la.Z C, que la.Z 1. Digo tambien q̃ des
+de el puncto, 2, folamente dos lineas rectas y guales caen en
+el circulo, ABCD, a ambas partes dela menor. Haga se (por
+la.23. del.1.) sobre la linea recta, E Z,y enel puncto.E. dadoré
+ella el angulo, 2E T.ygual al ãgulo.IEZ (y porla. 1. peticiõ,
+tirese.Z T.Pues porq̃ es ygual.1 E, a la, E T, porla.1s. de finició
+del.. y la E Z.es comun, luego las dos,IE,EZ, son yguales a
+las dos.TE,E2.Y por.la. 23. del.1, el angulo, 1E Z.es ygual àl
+angulo.1EZ Luego por la.4.del.1, la basis.Z l.es ygual a la
+basis, 1 Z.Digo tambien q̃ a la linea, Z l. ninguna otra le cac
+ygual enel cireulo desde el puncto, Z. porque si es possible ca
+y a 2 K. Y porque. Z K, es ygual a la, 2 I, y la. Z T, es ygual ala
+2 l. Luego.Z K.es ygual a la, Z T, luego la que esta mas pro¬
+pinqua a la que pasla por el cêtro es ygual a la mas apartada
+que por lo q̃ esta demostrado es impossible. O desta mauera
+por la. peticiõ, tirese,E K.y porq̃ (por la.15. definiciõ del, 1.)
+es ygual I E.a la,E K, y comun la, Z E, yla basis. 1 Z.es ygual a
+la bafis, z K. Luego por la. 8.del.1.el angulo, 1EZ, es ygual al
+angulo, KEZ,y el angulo. IEZ, es y gual al angulo, TE Z.Lu
+ego por la.i.comũ sentencia, el angulo. T E Z.es ygual al an¬
+gulo, REZ, el menor al mayor que es impossible. Luego des
+de el puncto, Z, ninguna otra cae enel circulo ygual a la. 12.
+luego vna fola. Luego fi enel diametro de vn cireulo, ylo que
+mas se signe como eñl theorema q̃ es lo q̃ se auia d demostrar
+Proposicion. 8.
+Thcorema,7
+F Si fuera de vn circulo se toma algũ pũcto y
+desde aq̃l pûto al cireulo se tirã algũas lincas
+rectas de las quales la vna se estiéda por el cé
+EDITION
+ygual.E I,a la.E D.Luego,I Z,Z E ſon mayores q̃.E D.Quite ſe la comũ,E Z,luego la q̃ reſta.I Z,es mayor que la reſtante Z D.Luego la mayor de todas es,Z A,y la menor.Z D. y es mayor,Z B. que,Z C y la.Z C,que la.Z I.Digo tambien q̃ deſde el puncto,Z,ſolamente dos lineas rectas yguales caen en el circulo,A B C D,a ambas partes dela menor.Haga ſe(por la.23.del.1.)ſobre la linea recta,E Z,y enel puncto.E. dado ẽ ella el angulo,Z E T.ygual al ãgulo.I E Z (y porla.1.peticiõ, tireſe.Z T.Pues porq̃ es ygual.I E,a la,E T,porla.15.definiciõ del.1.y la.E Z.es comun,luego las dos,I E,E Z,ſon yguales a las dos.T E,E Z.Y por la.23.del.1,el angulo,I E Z.es ygual al angulo.T E Z.Luego por la.4.del.1,la baſis.Z I.es ygual a la baſis,T Z.Digo tambien q̃ a la linea,Z I. ninguna otra le cae ygual enel circulo deſde el puncto,Z.porque ſi es poſſible caya,Z K.Y porque.Z K,es ygual a la,Z I,y la.Z T,es ygual ala Z I. Luego.Z K.es ygual a la,Z T,luego la que eſta mas propinqua a la que paſſa por el cẽtro es ygual a la mas apartada que por lo q̃ eſta demoſtrado es impoſſible. O deſta manera por la.1.peticiõ,tireſe,E K.y porq̃ (por la.15.definiciõ del,1.) es ygual.I E.a la,E K,y comun la,Z E,yla baſis.I Z.es ygual a la baſis,Z K.Luego por la.8.del.1.el angulo,I E Z, es ygual al angulo,K E Z,y el angulo.I E Z,es ygual al angulo,T E Z.Luego por la.1.comũ ſentencia,el angulo.T E Z.es ygual al angulo,K E Z,el menor al mayor que es impoſſible. Luego deſde el puncto,Z,ninguna otra cae enel circulo ygual a la.I Z. luego vna ſola.Luego ſi enel diametro de vn circulo,ylo que mas ſe ſigue como eñl theorema q̃ es lo q̃ ſe auia đ demoſtrar
+Theorema,7 Propoſicion. 8.
+¶Si fuera de vn circulo ſe toma algũ pũcto y deſde aq̃l pũto al circulo ſe tirã algũas lineas rectas de las quales la vna ſe eſtiẽda por el cẽ
+
+
+SCAN 161 probability
+BASELINE
+bira al derredor del circulo vn hexagono æ¬
+quilatero y equiangulo, lo qual se seguira de
+lo dicho enel pentagono. Y demas desto por
+lo que seméjantemente esta dicho en el pen¬
+thagono infcribiremos vn circulo en el hexa
+gono dado, y le describiremos al derredor, lo
+qual conuenia hazer se.
+Froblema.6. Propoficion.16.
+dEn vn circulo da do descr ibir vna figura de
+quinze angulos equilatera y equiangula,
+"Sca el circulo dado.A BC D.conuiene en el circulo. ABC
+D. describir vna figura de. 15. angulos equilatera y equiangu
+la describase en el circulo. A BCD. el lado. A C. de vn trian¬
+gulo cquilatero, y del pétagono equilatero el lado. A B.en el
+arco. A C.luego de los segmentos que el circulo.A BC D.fue
+re quinze yguales, de los tales la circunferencia.AB C.que es
+el tercio del mismo cir
+culo sera cinco, y la cir
+cûferencia.A E. que es
+la quinta parte del cir¬
+culo sera d'tres. Luego
+la restante. BC.sera de
+dos yguales. Cortese la
+BC. (por latreynta del
+tercero) por medio en
+E.luego cadavna delas
+dos circuferécias, BE.E.
+C, sera la quincena pte
+del mismo circulo. AB
+CD. Luego si assentare
+EDITION
+bira al derredor del circulo vn hexagono æquilatero y equiangulo,lo qual ſe ſeguira de lo dicho enel pentagono.Y demas deſto por lo que ſemejantemente eſta dicho en el penthagono inſcribiremos vn circulo en el hexagono dado,y le deſcribiremos al derredor,lo qual conuenia hazer ſe.
+Problema.16. Propoſicion.16.
+¶En vn circulo dado deſcribir vna figura de quinze angulos equilatera y equiangula,
+¶Sea el circulo dado.A B C D.conuiene en el circulo. A B C D.deſcribir vna figura de. 15. angulos equilatera y equiangula.deſcribaſe en el circulo. A B C D.el lado.A C. de vn triangulo equilatero,y del pétagono equilatero el lado. A B.en el arco. A C.luego de los ſegmentos que el circulo.A B C D.fuere quinze yguales,de los tales la circunferencia.A B C.que es el tercio del miſmo circulo ſera cinco, y la circũferencia.A B. que es la quinta parte del circulo ſera d̃ tres. Luego la reſtante.B C.ſera de dos yguales. Corteſe la B C.(por la treynta del tercero) por medio en E.luego cadavna delas dos circũferécias.B E.E C, ſera la quincena pte del miſmo circulo. A B C D. Luego ſi aſſentare
+
+
+SCAN 190 probability
+BASELINE
+a la, D, por el corolario de
+la, 4, del, 5,y a la q̃ vna mis¬
+ma tiene mayor razon, a¬
+quella es menor, por la.10.
+del.s. luego menor es la, Z.
+que la. D. luego mayor esla
+D, que la. Z. Tambiẽ demo
+straremos dela misma suer
+te que si la.A, es ygual a la
+C.sera tãbien la. D. yguala
+la. Z.y si menor menor. Lu
+ego si fueren tres quantida
+des, y otras a ellas yguales
+énumero, tomadas de dos
+en dos y ẽ vna misma razõ
+y fuere la proporcion de ellas perturbada pero por ygual la
+primera fuere mayor que la tercera fera tambien la quarta
+mavor d la fertay fiyenalyguaby fmenor menor, lo qual
+conuenia demostrar se.
+Proposicion. 22.
+Theorema.22.
+Si fucren qualesquicra quantidades, y otras
+a ellas yguales é numero, tomadas de dos en
+dos en vna misma razon, tambien por ygual
+estarã en la misma razon.
+"» Sean qualesqmiera quanidades. ABC y otras a ellasy
+suales en numero D.E Z tomadas de dos en dos en vna mif¬
+Na razó, qcomo la A alaB afi la Da la Ey como la B. a la
+Casi la Ralaz Digo que tambienpor yegal ettaran en la
+mima razon, que como la A. ala Caffi la-Dala 2. Tomen
+Ie de las dos A D las ygualmente muttipligces t T.y delasdos
+BEotras quales quera ygualmente multiplices. E.L. y tam
+bie delas dos. CZ otras qualesquiera ygualmente muleipli¬
+res MNyporq como fe nala A a la B'aflila. D, a la Ey de
+Ias dos. A. Drfetomaron las venamete mulcplices. 4. T.y de
+EDITION
+a la,D,por el corolario de la,4,del,5,y a la q̃ vna miſma tiene mayor razon, aquella es menor,por la.10. del.5.luego menor es la,Z. que la.D.luego mayor esla D,que la.Z. Tambiẽ demoſtraremos dela miſma ſuerte que ſi la.A, es ygual a la C.ſera tãbien la.D. ygual a la.Z.y ſi menor menor.Luego ſi fueren tres quantidades, y otras a ellas yguales é numero,tomadas de dos en dos y é vna miſma razõ y fuere la proporcion de ellas perturbada,pero por ygual la primera fuere mayor que la tercera:ſera tambien la quarta mayor q̃ la ſexta,y ſi ygual ygual,y ſi menor menor, lo qual conuenia demoſtrar ſe.
+Theorema.22. Propoſicion. 22.
+Si fueren qualesquiera quantidades , y otras a ellas yguales é numero,tomadas de dos en dos en vna miſma razon, tambien por ygual eſtará en la miſma razon.
+Sean qualesquiera quantidades. A B C. y otras a ellas yguales en numero.D.E.Z.tomadas de dos en dos en vna miſma razó,q̃ como la.A.ala.B.aſſi la.D.a la.E.y como la.B. a la C.aſſi la.E.a la.Z.Digo que tambien por ygual eſtaran en la miſma razon,que como la.A.a la.C.aſſi la.D.a la.Z. Tomenſe de las dos.A.D.las ygualmente multiplices.I.T.y delasdos B.E.otras quales quiera ygualmente multiplices.K.L. y tambié delas dos.C.Z.otras qualesquiera ygualmente multiplices.M.N.yporq̃ como ſe ha la.A.a la.B aſſi la. D, a la. E.y de las dos.A. D.ſe tomaron las ygualméte multiplices.I.T.y de
+
+
+SCAN 215 low_confidence_challenge
+BASELINE
+vn angulo ygual al vn agulo:y los triagulose
+tienẽ el vn angulo ygual al vn angulo, yfus la
+dos sõ reciprocos, tabiẽ ellos soyguales être si
+éa Seã yguales los triãgulos. A E C.A D E.y q tégã elvn angu
+lo ygual al vn ãgulo, esto es, el angulo. B A C.ygual al angulo
+D'AE. Digosq̃ los lados q̃ estã juuto a y guales angulos de los
+dos triãgulos A B C.A D E fon reciprocos, couiene a fabgce
+como se ha.C A.CO A D.affi.E A.cõ.A B. Fõgäfe, por la. Ia del
+Len lineas rectas.CA.c0.A D. sue go en derecho esta.E’A.C6
+A B. y tirese la lineaB O. Pues porõ
+(por lasupposiciõ) el triãgulo. ABC
+es ygual al triãgulo.A DE.y esvn o
+tro. BAD. Luego (por la. 7. del 5.) se
+ra q̃ como el triegulo.A & B.sg ha
+cõ el triãgulo APD.hffi el triagulo
+A E D.cõ el milmo triãaulo.AB D
+y como el criãgulo.A BCcõ el Friã
+sulo. A B D.affi la. CA.cõ la. A D.
+por la.i.Al.6,y tabiẽ, por la misma
+como el trid̃galo. E A I). con.B A D. affi la. E A.cõ la. A B. lue
+go(por la.11 del.5.) como la. C A a la. A D.asti la.E A.a la. BA
+Iuego son reciprocos los lados q̃ eltan junte a yguales angit¬
+los de los triangulos. A BC.A D' E. Pero fean reciprocos los
+la los de los dos triangulos. A BC.A I E. y fea que como fe
+H.C A. con.A D.assi la. E A. con la, A B. digo que es ygnal el
+cgiangulo, A B C. aF triangulo.A D E Porque etrada otra vez
+B D porque como se ha la. C’A.con la. A D.a fli la.E A. con la
+A B. Y como se ha la. C'A. con 1a.A I), assi el trianguio.A BC.
+con el triangulo. B A D.y como la. Ie A con la. A B. afli el tri
+angulo.E A D.con el triangulo. B A I fuego como el trian¬
+gulo.A BC.con el triangulo.BAeltriangulo E AD.
+cõ el criãgulo.B A D, luego cada vno delos dos.A8C,EAD
+tiene vna mifma razõ cõ,B A I), luego, por la.9, ffl, s, ygual es
+el triãgulo.A BC,al triãguilo. E Al, Luego sou recípocos los
+EDITION
+vn angulo ygual al vn águlo:y los triágulos q̃ tiené el vn angulo ygual al vn angulo, y ſus lados ſõ reciprocos,tãbiẽ ellos ſõ yguales ẽtre ſi
+¶ Seã yguales los triãgulos.A B C.A D E.y q̃ tẽgã el vn angulo ygual al vn ãgulo,eſto es,el angulo.B A C.ygual al angulo D A E.Digo q̃ los lados q̃ eſtã junto a yguales angulos de los dos triãgulos.A B C.A D E.ſon reciprocos,cõuiene a ſaber,q̃ como ſe ha.C A.cõ A D.aſſi.E A.cõ.A B.Põgaſe,por la.14.del 1,en lineas rectas.C A.cõ.A D.Luego en derecho eſta.E A.cõ A B.y tireſe la linea.B D.Pues porq̃ (por la ſuppoſiciõ) el triãgulo.ABC es ygual al triãgulo.A DE.y es vn otro.BAD.Luego(por la.7.del 5.)ſera q̃ como el triãgulo.A C B.ſe ha cõ el triãgulo.A B D.aſſi el triãgulo A E D.cõ el miſmo triãgulo.A B D y como el triãgulo.A BC,cõ el triãgulo.A B D.aſſi la.C A.cõ la.A D. por la.1.dl.6,y tãbiẽ, por la miſma como el triãgulo.E A D.con.B A D. aſſi la.E A.cõ la.A B. luego(por la.11.del.5.)como la.C A.a la.A D.aſſi la.E A.a la.B A luego ſon reciprocos los lados q̃ eſtan junto a yguales angulos de los triangulos.A B C.A D E.Pero ſean reciprocos los lados de los dos triangulos.A B C.A D E. y ſea que como ſe ha.C A.con.A D.aſſi la. E A.con la,A B. digo que es ygual el triangulo,A B C.al triangulo.A D E.Porque tirada otra vez B D,porque como ſe ha la.C A.con la. A D.aſſi la.E A. con la A B.Y como ſe ha la.C A.con la.A D, aſſi el triangulo.A B C. con el triangulo.B A D.y como la.E A con la.A B. aſſi el triangulo.E A D.con el triangulo.B A D.luego como el triangulo.A B C.con el triangulo.B A D.aſſi el triangulo. E A D. cõ el triãgulo.B A D,luego cada vno delos dos.A B C,E A D tiene vna miſma razõ cõ,B A D,luego,por la.9,dl,5,ygual es el triãgulo.A B C,al triãgulo.E A D,Luego ſon recipocos [correction: reciprocos] los
+
+
+SCAN 30 high_confidence_control
+BASELINE
+son tambien entre si yguales, luego la linea. A L.es vgual a la
+BC.Hase pues tirado desde el punto dado.A. la linea recta.
+A L.ygual a la linca recta dada. B C. Lo qual cõuino hazerse
+Problema tercero, Proposicion tercera.
+§ Dadas dos lineas rectas desiguales, cortar
+dela mayor vna linea recta yguala la menon.
+2vSean dos lineas rectas dadas desiguales. A B.y. C. de las
+quales sea, A B.la mayor, conuiene cortar de la, A B.mayor
+vna linea recta ygual a la. C.menor
+Tirese (por la.z. pposiciõ) desde
+el puncto. A. vna linea ygual a la
+linea recta. C.y sobre el cẽtro. A
+y la distantia, A D. dese (por la
+tercera petittõ) el circulo. DEZ
+Y porque el puncto. Atescentro
+del circulo. D E Z.es ygual la li¬
+nea.AE.a IaA D. y la linea. C.
+es ygual a la mifma. A. D, luego
+ambas.A E.y la, C. son yguales
+a la misma. A D.por lo qual tã¬
+bien la linea, A E. es gnal a la.C.
+Dadas pues las dos lineas retas
+desiguales. A B.C. se ha cortado
+dela. A B.mayor, la.A E.ygual a la. C. menor lo qual cõue nia
+hazerse.
+Thorema primero, Propofition quarta.
+Si dos triangulos tuuieren los dos lados ygua
+les a los dos la dos el vno y el otro al otro y al
+otro, y el angulo ygual al angulo cõtenido de
+bajo de yguales lineas rectas, tendran la basis
+vgual ala basis, y elvn triãgulo sera ygual al o¬
+EDITION
+ſon tambien entre ſi yguales,luego la linea. A L.es ygual a la B C.Haſe pues tirado deſde el punto dado. A.la linea recta. A L.ygual a la linea recta dada.B C. Lo qual cõuino hazerſe
+Problema tercero,Propoſicion tercera.
+¶Dadas dos lineas rectas deſiguales, cortar dela mayor vna linea recta ygual a la menor.
+Sean dos lineas rectas dadas deſiguales. A B.y. C. de las quales ſea, A B.la mayor,conuiene cortar de la, A B.mayor vna linea recta ygual a la.C.menor Tireſe(por la.z.ppoſiciõ)deſde el puncto. A.vna linea ygual a la linea recta.C.y ſobre el cẽtro. A y la diſtantia, A D.deſe (por la tercera petitiõ)el circulo.D E Z Y porque el puncto. A.escentro del circulo. D E Z.es ygual la linea. A E.a la A D. y la linea. C. es ygual a la miſma. A.D, luego ambas. A E.y la,C. ſon yguales a la miſma. A D.por lo qual tãbien la linea,A E.es gual [correction: ygual] a la.C. Dadas pues las dos lineas retas deſiguales. A B.C. ſe ha cortado dela. A B.mayor,la. A E.ygual a la.C.menor lo qual cõuenia hazerſe.
+Thorema [correction: Theorema] primero, Propoſition quarta.
+Si dos triangulos tuuieren los dos lados yguales a los dos lados el vno y el otro al otro y al otro,y el angulo ygual al angulo cõtenido de bajo de yguales lineas rectas,tendran la baſis ygual ala baſis,y elvn triãgulo ſera ygual al o

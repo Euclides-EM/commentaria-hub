@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="38"></pb>
+      <div type="transcription" n="38">
+        <ab xml:id="transcription_anon_blk_page_38_1" type="page-number">
+          <l xml:id="line_page_38_1_1">26</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_2" type="running-title">
+          <l xml:id="line_page_38_2_1">ELEMENS D&#39;EUCLIDE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_3" type="figure">
+          <l xml:id="line_page_38_3_1">point C above the horizontal line AB with points D, F and E; dotted lines from C to D and E, a solid vertical line CF, and a dotted arc through D, G and E below the line</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_38_4_1">PROPOSITION XII. PROBLEME VII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_5" type="curated-heading" subtype="problems" n="2">
+          <l xml:id="line_page_38_5_1">PROPOSITION XII. PROBLEME VII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_6" type="header2">
+          <l xml:id="line_page_38_6_1">PROPOSITION XII. PROBLEME VII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_7" type="paragraph">
+          <l xml:id="line_page_38_7_1">
+            <hi rend="dropcap lines=2 style=plain">D</hi>&#39;un point donné (C), hors d&#39;une ligne droite indéfinie (AB); abaiſſer ſur cette droite une ligne perpendiculaire (CF).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_8" type="header3">
+          <l xml:id="line_page_38_8_1">Donnee</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_9" type="paragraph">
+          <l xml:id="line_page_38_9_1">
+            <hi rend="italic">La droite indéfinie</hi> AB 
+            <hi rend="italic">et le point</hi> C 
+            <hi rend="italic">hors de cette droite.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_10" type="header3">
+          <l xml:id="line_page_38_10_1">Cherchee.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_11" type="paragraph">
+          <l xml:id="line_page_38_11_1">
+            <hi rend="italic">La droite</hi> CF 
+            <hi rend="italic">abaiſſée du point</hi> C ⊥ 
+            <hi rend="italic">ſur</hi> AB.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_12" type="header3">
+          <l xml:id="line_page_38_12_1">Réſolution.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_13" type="paragraph">
+          <l xml:id="line_page_38_13_1">1. 
+            <hi rend="dropcap lines=1 style=plain">D</hi>E l&#39;autre côté de la droite AB, par rapport au point donné C, prenez un point quelconque G.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_14" type="paragraph">
+          <l xml:id="line_page_38_14_1">2. Du point C comme centre, &amp; du rayon CG, décrivez un arc de ⊙ DGE, qui coupe la ligne indéfinie AB en deux points D &amp; E.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_15" type="margin">
+          <l xml:id="line_page_38_15_1">Dem. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_16" type="paragraph">
+          <l xml:id="line_page_38_16_1">3. Coupez la ligne DE en deux parties égales, au point F.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_17" type="margin">
+          <l xml:id="line_page_38_17_1">P. 10. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_18" type="paragraph">
+          <l xml:id="line_page_38_18_1">4. Du point C au point F tirez la droite CF.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_19" type="margin">
+          <l xml:id="line_page_38_19_1">Dem. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_20" type="header3">
+          <l xml:id="line_page_38_20_1">Préparation.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_21" type="paragraph">
+          <l xml:id="line_page_38_21_1">Du point C aux points D &amp; E tirez les droites CD &amp; CE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_22" type="margin">
+          <l xml:id="line_page_38_22_1">Dem. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_23" type="header3">
+          <l xml:id="line_page_38_23_1">Demonstration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_24" type="paragraph">
+          <l xml:id="line_page_38_24_1">
+            <hi rend="dropcap lines=2 style=plain">P</hi>Uiſque les lignes CD, CE, ſont tirées du centre C à la ⊙ DGE (
+            <hi rend="italic">Reſ.</hi> 2. &amp; 
+            <hi rend="italic">Prep.</hi>),
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_25" type="paragraph">
+          <l xml:id="line_page_38_25_1">1. Ces lignes ſont des rayons d&#39;un même ⊙.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_26" type="margin">
+          <l xml:id="line_page_38_26_1">D. 16. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_27" type="paragraph">
+          <l xml:id="line_page_38_27_1">2. Partant, la ligne CD eſt ═ à la ligne CE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_28" type="margin">
+          <l xml:id="line_page_38_28_1">D. 15. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_29" type="paragraph">
+          <l xml:id="line_page_38_29_1">Puis donc que CD eſt ═ à CE (
+            <hi rend="italic">Arg.</hi> 2), DF ═ FE (
+            <hi rend="italic">Reſ.</hi> 3) &amp; que le côté CF eſt commun aux deux △ DCF, ECF
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_30" type="paragraph">
+          <l xml:id="line_page_38_30_1">3. Ces deux △ ont les trois côtés égaux aux trois côtés chacun à chacun.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_31" type="paragraph">
+          <l xml:id="line_page_38_31_1">4. Partant, les ∀ CFD, CFE, compris par les côtés égaux FC, FD, &amp; FC, FE ſont ═ entr&#39;eux.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_32" type="margin">
+          <l xml:id="line_page_38_32_1">P. 8. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_33" type="paragraph">
+          <l xml:id="line_page_38_33_1">Mais ces deux ∀ CFD, CFE ═ entr&#39;eux (
+            <hi rend="italic">Arg.</hi> 4), ſont des ∀ contigus formés par la ligne CF qui tombe ſur la ligne AB,
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_34" type="paragraph">
+          <l xml:id="line_page_38_34_1">5. Partant, chacun de ces deux ∀ CFD, CFE, eſt un ⌐, &amp; la ligne CF eſt ⊥ ſur la ligne AB.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_35" type="margin">
+          <l xml:id="line_page_38_35_1">D. 10. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_38_36" type="paragraph">
+          <l xml:id="line_page_38_36_1">C. Q. F. F.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="126"></pb>
+      <div type="transcription" n="126">
+        <ab xml:id="transcription_anon_blk_page_126_1" type="page-number">
+          <l xml:id="line_page_126_1_1">114</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_2" type="running-title">
+          <l xml:id="line_page_126_2_1">ELEMENS D’EUCLIDE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_3" type="diagram">
+          <l xml:id="line_page_126_3_1">two internally tangent circles ABCD and AGDF and an externally tangent circle BECH, with centres M and N and labelled points A, B, C, D, E, F, G and H</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_126_4_1">PROPOSITION XIII. THEOREME XII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_5" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_126_5_1">PROPOSITION XIII. THEOREME XII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_6" type="header2">
+          <l xml:id="line_page_126_6_1">PROPOSITION XIII. 
+            <hi rend="italic">THEOREME XII.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_7" type="paragraph">
+          <l xml:id="line_page_126_7_1">
+            <hi rend="dropcap lines=2 style=plain">D</hi>Eux cercles (ABCD, AGDF ou ABCD, BECH), qui ſe touchent; ſoit intérieurement; ſoit extérieurement: ne ſe touchent pas en plus d’un point.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_8" type="header3">
+          <l xml:id="line_page_126_8_1">HYPOTHESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_9" type="paragraph">
+          <l xml:id="line_page_126_9_1">I. Les deux ⊙ ABCD, AGDF ſe touchent intérieurement,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_10" type="paragraph">
+          <l xml:id="line_page_126_10_1">II. Et les deux ⊙ ABCD, BECH ſe touchent extérieurement.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_11" type="header3">
+          <l xml:id="line_page_126_11_1">THESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_12" type="paragraph">
+          <l xml:id="line_page_126_12_1">Les ⊙ ABCD, AGDF ou ABCD, BECH ne ſe touchent pas en plus d’un point.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_13" type="header3">
+          <l xml:id="line_page_126_13_1">DEMONSTRATION.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_14" type="paragraph">
+          <l xml:id="line_page_126_14_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>I non.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_15" type="paragraph">
+          <l xml:id="line_page_126_15_1">I. Les ⊙ ABCD, AGDF ſe touchent intérieurement en plus d’un point, comme en A &amp; en D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_16" type="paragraph">
+          <l xml:id="line_page_126_16_1">II. Ou bien les ⊙ ABCD, BECH ſe touchent extérieurement en plus d’un point, comme en B &amp; en C.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_17" type="header3">
+          <l xml:id="line_page_126_17_1">I. 
+            <hi rend="italic">Préparation.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_18" type="paragraph">
+          <l xml:id="line_page_126_18_1">1. 
+            <hi rend="dropcap lines=2 style=plain">T</hi>Rouvez les centres M &amp; N des ⊙ ABCD, AGDF.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_19" type="margin">
+          <l xml:id="line_page_126_19_1">Prop. 1. L. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_20" type="paragraph">
+          <l xml:id="line_page_126_20_1">2. Tirez par les centres la droite MN &amp; prolongez la de part &amp; d’autre, juſqu’à la rencontre de la ⊙.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_21" type="margin">
+          <l xml:id="line_page_126_21_1">Dem. 1. &amp; 2.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_22" type="paragraph">
+          <l xml:id="line_page_126_22_1">
+            <hi rend="dropcap lines=2 style=plain">P</hi>Uiſque la droite MN joint les centres M &amp; N des deux ⊙ ABCD, AGDF, (
+            <hi rend="italic">Prep.</hi> 2), qui ſe touchent intérieurement (
+            <hi rend="italic">Sup.</hi> 1).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_23" type="paragraph">
+          <l xml:id="line_page_126_23_1">1. Cette droite paſſera par les points d’attouchement A &amp; D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_24" type="margin">
+          <l xml:id="line_page_126_24_1">Prop. 11. L. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_25" type="paragraph">
+          <l xml:id="line_page_126_25_1">Or AM eſt = à MD (I. 
+            <hi rend="italic">Prép.</hi> 2. &amp; 
+            <hi rend="italic">Def.</hi> 15. L. 1).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_26" type="paragraph">
+          <l xml:id="line_page_126_26_1">2. La droite AM eſt donc &gt; ND &amp; à plus forte raiſon AN &gt; ND.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_27" type="margin">
+          <l xml:id="line_page_126_27_1">Ax. 8. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_28" type="paragraph">
+          <l xml:id="line_page_126_28_1">Mais par la raiſon que AN eſt = à ND (I. 
+            <hi rend="italic">Prep.</hi> 2. &amp; 
+            <hi rend="italic">Def.</hi> 15. L. 1).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_29" type="paragraph">
+          <l xml:id="line_page_126_29_1">3. La droite AN ſeroit à la fois &gt; ND &amp; = à ND; ce qui eſt impoſſible.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_30" type="paragraph">
+          <l xml:id="line_page_126_30_1">4. Partant, deux ⊙ ABCD, AGDF, qui ſe touchent intérieurement, ne ſauroient ſe toucher en plus d’un point.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_31" type="paragraph">
+          <l xml:id="line_page_126_31_1">C. Q. F. D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_32" type="header3">
+          <l xml:id="line_page_126_32_1">II. 
+            <hi rend="italic">Préparation.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_33" type="paragraph">
+          <l xml:id="line_page_126_33_1">
+            <hi rend="dropcap lines=2 style=plain">T</hi>Irez par les points d’attouchement B &amp; C des ⊙ ABCD, BECH, la droite BC.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_34" type="margin">
+          <l xml:id="line_page_126_34_1">Dem. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_35" type="paragraph">
+          <l xml:id="line_page_126_35_1">
+            <hi rend="dropcap lines=2 style=plain">P</hi>Uiſque la droite BC joint deux points B &amp; C, pris dans les ⊙ des cercles ABCD, BECH (II 
+            <hi rend="italic">Prep.</hi>).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_36" type="paragraph">
+          <l xml:id="line_page_126_36_1">1. Cette droite tombera au dedans des deux ⊙ ABCD, BECH.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_37" type="margin">
+          <l xml:id="line_page_126_37_1">Prop. 2. L. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_38" type="paragraph">
+          <l xml:id="line_page_126_38_1">Mais le ⊙ BECH touchant extérieurement le ⊙ ABCD (
+            <hi rend="italic">Sup.</hi> 2).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_39" type="paragraph">
+          <l xml:id="line_page_126_39_1">2. La droite BC, tirée dans le ⊙ BECH, tombera hors du ⊙ ABCD.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_40" type="margin">
+          <l xml:id="line_page_126_40_1">Def. 3. L. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_41" type="paragraph">
+          <l xml:id="line_page_126_41_1">3. D’où il ſuit, que la droite BC tomberoit à la fois dans le ⊙ ABCD (
+            <hi rend="italic">Arg.</hi> 1) &amp; hors du même ⊙ (
+            <hi rend="italic">Arg.</hi> 2); ce qui eſt impoſſible.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_42" type="paragraph">
+          <l xml:id="line_page_126_42_1">4. C’eſt pourquoi deux ⊙ ABCD, BCEH, qui ſe touchent extérieurement, ne ſe touchent pas en plus d’un point.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_126_43" type="paragraph">
+          <l xml:id="line_page_126_43_1">C. Q. F. D.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

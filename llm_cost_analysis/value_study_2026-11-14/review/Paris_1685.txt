@@ -1,0 +1,247 @@
+
+SCAN 21 probability
+BASELINE
+utile. Je n’abbrege pas ces Elemens
+en retranchant des propoſitions neceſſai¬
+res: il y a plus de choſes que dans Euclide;
+mais en me ſervant de démonſtrations
+courtes, & prenant des voyes abbregées
+par où je mene tout d’un coup à la verité.
+Outre cela, je me ſers de démonſtra¬
+tions generales, de ſorte qu’en ayant
+conceu une, on en conçoit pluſieurs au¬
+tres. Ce qui fait qu’on rencontre peu de
+diſficulté, car pourvû qu’on prenne peine
+à comprendre la demonſtration de cer¬
+tains Theorêmes fondamentaux, qui ſont
+en petit nombre, on trouve que tout le
+reſte eſt preſque connu; ainſi je reduis les
+matieres ſous certains chefs, ce qui con¬
+tribue à faire retenir ce que l’on a apris.
+Comme mon principal deſſein eſt de
+contribuer à rendre l’eſprit de ceux qui
+étudient, exact & penetrant, à quoy la
+methode des Geometres, qu’ils appellent
+Analyſe, eſt particulierement utile, je
+tâche de donner une idée de cette me¬
+thode, appliquant à la Geometrie ce
+que j’en ay dit ailleurs par rapport à la
+Grandeur en general. Je fais voir com¬
+ment l’on peut porter loin les premieres
+connoiſſances de la Geometrie, & en
+même temps je propoſe des modeles de
+la methode qu’il faut ſuivre dans la re¬
+ſolution d’une queſtion.
+Je n’enviſage la juſteſſe de l’eſprit que
+EDITION
+utile. Je n’abbrege pas ces Elemens en retranchant des propoſitions neceſſaires: il y a plus de choſes que dans Euclide; mais en me ſervant de démonſtrations courtes, & prenant des voyes abbregées par où je mene tout d’un coup à la verité.
+Outre cela, je me ſers de démonſtrations generales, de ſorte qu’en ayant conceu une, on en conçoit pluſieurs autres. Ce qui fait qu’on rencontre peu de difficulté, car pourvû qu’on prenne peine à comprendre la demonſtration de certains Theorêmes fondamentaux, qui ſont en petit nombre, on trouve que tout le reſte eſt preſque connu; ainſi je reduis les matieres ſous certains chefs, ce qui contribue à faire retenir ce que l’on a apris.
+Comme mon principal deſſein eſt de contribuer à rendre l’eſprit de ceux qui étudient, exact & penetrant, à quoy la methode des Geometres, qu’ils appellent Analyſe, eſt particulierement utile, je tâche de donner une idée de cette methode, appliquant à la Geometrie ce que j’en ay dit ailleurs par rapport à la Grandeur en general. Je fais voir comment l’on peut porter loin les premieres connoiſſances de la Geometrie, & en même temps je propoſe des modeles de la methode qu’il faut ſuivre dans la reſolution d’une queſtion.
+Je n’enviſage la juſteſſe de l’eſprit que
+
+
+SCAN 158 probability
+BASELINE
+130
+figures regulieres ſont celles dont tous
+Ies côtez & tous les angles ſont égauy:
+ſoient donc X & Z deux figures regulie¬
+res de même nom, que je ſuppoſe exa¬
+gones; ayant mené des lignes paralelles
+qui renferment
+les côtez de ces
+figures: puiſque
+par l’hipothe ſe
+ces deux figu¬
+res ont mêmes
+angles, & que leurs côtez compris en¬
+tre ces paralelles ſont égaux, ils feront
+mêmes angles dans des eſpaces paralel¬
+Ies égaux, par conſequent par le Th. a
+S Iſup. ils ont même raiſon entre eux,
+ainſi ces deux figures par la definition
+precedante ſont ſemblables, ce qu’il fa¬
+loit prouver.
+Theorême ſecond..
+Les circuits de deux figures ſembla¬
+bles ſont entr’eux en même raiſon que
+leurs côtez omologues.
+Selon la defin, precedante ces deux figu¬
+res ont mêmes angles, ainſi leurs côtez ſe¬
+ront en même raiſon chacun à ſon omo¬
+Iogue; partant ſelon la Propoſ. 24, L.3
+Gr. la ſomme de tous les côrez de l’une,
+c’eſt à dire, le circuit ſera à la ſomme de
+tous les cotez, ou au circuit de l’autre,
+comme chaque côté de l’une eſt à cha¬
+EDITION
+figures regulieres ſont celles dont tous les côtez & tous les angles ſont égaux ; ſoient donc X & Z deux figures regulieres de même nom, que je ſuppoſe exagones ; ayant mené des lignes paralelles qui renferment les côtez de ces figures : puiſque par l'hipotheſe ces deux figures ont mêmes angles, & que leurs côtez compris entre ces paralelles ſont égaux, ils feront mêmes angles dans des eſpaces paralelles égaux, par conſequent par le Th. 3, § 1 ſup. ils ont même raiſon entre eux, ainſi ces deux figures par la definition precedante ſont ſemblables, ce qu'il faloit prouver.
+Theorême ſecond.
+Les circuits de deux figures ſemblables ſont entr'eux en même raiſon que leurs côtez omologues.
+Selon la defin. precedante ces deux figures ont mêmes angles, ainſi leurs côtez ſeront en même raiſon chacun à ſon omologue; partant ſelon la Propoſ. 24, L. 3 Gr. la ſomme de tous les côtez de l'une, c'eſt à dire, le circuit ſera à la ſomme de tous les cotez, ou au circuit de l'autre, comme chaque côté de l'une eſt à cha-
+
+
+SCAN 259 probability
+BASELINE
+Cette ſurface, par les i1.& 15. ThS. 3. ſup. eſt connuë, ainſi on
+connoiſtra la ſolidité de ce ſecteur, connoiſſant qu’il eſt égal à
+un cone dont la baſe & la hauteur ſont connuës.
+Corollaire ſecond.
+Donc la ſolidité d’un ſegment de ſphere
+tel qu’eſt égale BCD ou X eſt égale à
+celle du ſecteur ABDC, moins le cone Z
+ou ABC.
+Ainſi pour avoir la quantité de x, il
+faut par le Cor. preced chercher la valeur
+de tout ce ſecteur ABDC, & en retran¬
+cher le cone Z, dont BC eſt la baſe, &
+Theorême dix-huitiéme.
+La raiſon de X cilindre à la ſphere Z
+qui luy eſt inſcrite, eſt ſeſquialtere.
+Soient B & C deux cones qui ayent
+pour axe le rayon de la ſphere Z, & que
+le rayon de la baſe de B ſoit celuy de la
+ſphere Z, & le rayon de la baſe de C ſoit
+B2.
+LEIIA.. I..R1...
+C...... iuuis iiSy (iuiilr urimvu.iues¬.4oilEi
+X
+I'axe ou le diametre e a méme ſphere
+Z alors par le Coroll. s? du-b. ae ſup. ces deux
+cones B & C ſeront comme leurs baſes:
+EDITION
+Cette ſurface, par les 11. & 15. Th. §. 3. ſup. eſt connuë, ainſi on connoiſtra la ſolidité de ce ſecteur, connoiſſant qu’il eſt égal à un cone dont la baſe & la hauteur ſont connuës.
+Corollaire ſecond.
+Donc la ſolidité d’un ſegment de ſphere tel qu’eſt égale BCD ou X eſt égale à celle du ſecteur ABDC, moins le cone Z ou ABC.
+Ainſi pour avoir la quantité de X, il faut par le Cor. preced. chercher la valeur de tout ce ſecteur ABDC, & en retrancher le cone Z, dont BC eſt la baſe, & AE l’axe.
+Theorême dix-huitiéme.
+La raiſon de X cilindre à la ſphere Z qui luy eſt inſcrite, eſt ſeſquialtere.
+Soient B & C deux cones qui ayent pour axe le rayon de la ſphere Z, & que le rayon de la baſe de B ſoit celuy de la ſphere Z, & le rayon de la baſe de C ſoit
+l’axe ou le diametre d [illegible] a méme ſphere Z alors par le Coroll. 3e du [illegible]b. 2e ſup. ces deux cones B & C ſeront comme leurs baſes:
+
+
+SCAN 336 probability
+BASELINE
+Si j’avois donc cette equation æx-txde
+bo en ſupoſant y--à dæx &y-e ὰ dαE
+td ie trãsformeray l’equation preceden¬
+te en celle-cy yy- ddæ bb, ou yyæ bb-te
+da, laquelle formule eſt bien plus aiſée à
+reſoudre; car la racine inconnüe ne ſe
+trouve que dans un des membres; ainſi
+ajoûtant a da qui eſt tout connu avec be
+auſſi connu, on a une ſomme préciſement
+égale au quarré de y, ainſiy ſera connu.
+Cette equation y- bb-t- dd ſe peut re¬
+ſoudre avec le compas, & la regle com¬
+me le Problême ze du chapitre precedent.
+Ie prens ABe d & CBou CAæ à a, ſur
+Bj'éle ve une perpendi¬
+culaire BDæ b: de C
+comme centre & de
+I’intervalle CD je dé¬
+cris un cercle; je dis
+que EC ou CFey, que
+Ehæy- 3 a & BEæy-̀ a, quectij¬
+d, b, j- c d, qu’ainſi n-è ddæ bb & par
+conſequent yyæ bb-r da. Ce qui eſt
+evident, car le triangle BCD eſt droit,
+partant le quarré de y eſt égal aux quar¬
+rez de b'& de; d. Or quand on connoit
+youEC, on connoit EA dont la differen¬
+ce avec ECeſt la ? d ou AC ou Ch.
+EDITION
+Si j'avois donc cette equation xx + xd ∝ bb en ſupoſant y − ½ d ∝ x & y + ½ d ∝ x + d ie trãsformeray l'equation precedente en celle-cy yy − ¼ dd ∝ bb, ou yy ∝ bb + ¼ dd, laquelle formule eſt bien plus aiſée à reſoudre ; car la racine inconnüe ne ſe trouve que dans un des membres ; ainſi ajoûtant ¼ dd qui eſt tout connu avec bb auſſi connu, on a une ſomme préciſement égale au quarré de y, ainſi y ſera connu. Cette equation yy ∝ bb + ¼ dd ſe peut reſoudre avec le compas, & la regle comme le Problême 2e du chapitre precedent. Je prens AB ∝ d & CB ou CA ∝ ½ d, ſur B j'éleve une perpendiculaire BD ∝ b : de C comme centre & de l'intervalle CD je décris un cercle ; je dis
+que EC ou CF ∝ y, que EB ∝ y + ½ d & BE ∝ y − ½ d, que ∷ y + ½ d, b, y − ½ d, qu'ainſi yy − ¼ dd ∝ bb & par conſequent yy ∝ bb + ¼ dd. Ce qui eſt evident, car le triangle BCD eſt droit, partant le quarré de y eſt égal aux quarrez de b & de ½ d. Or quand on connoit y ou EC, on connoit EA dont la difference avec EC eſt la ½ d ou AC ou CB.
+
+
+SCAN 362 low_confidence_challenge
+BASELINE
+d’arriver par cette voye enfin à un
+polygone égal à un cercle. Cette figure
+eſt ainſi incomprehenſible, quoy qu’elle
+ſoit la plus ſimple de toutes les figures
+de Geometrie.
+Neanmoins, quoy que l'on ne puiſſe
+pas trouver preciſement la raiſon de
+la circonference d’un cercle avec le dia¬
+metre, on le peut à peu pres. La raiſon
+du circuit de l’exagone, au diametre du
+cercle où il eſt inſcrit, eſt comme s à 1¬
+chaque côté étant égal au rayon du
+cercle, & par conſequent puiſque le
+circuit eſt plus petit que la circonferen¬
+ce du cercle, il faut que la raiſon du dia¬
+metre du cercle à la circonference ſoit
+plus petite que celle de ià s,ou de y à 22.
+Archimede trouve auſſi qu’elle eſt plus
+grande que celle de 7 à 22. Pour cela il
+conſidere un poligone de oo côtés, dont
+le circuit eſt au diametre du cercle où il
+eſt inſcrit, comme 22s à 7I, laquelle rai¬
+ſon eſt moindre que celle de la cir¬
+conference au diametre, puiſque ce
+poligone inſcrit eſt plus petit que le
+cercle.
+Le même Archimede a trouvé que la
+raiſon du circuit d’un poligone de 9o
+côtés circonſcrits avec le diametre étoit
+comme 2z à 7. laquelle eſt plus grande
+que celle de la circonference du cercle
+avec le diametre, puiſque ce polygone
+EDITION
+d’arriver par cette voye enfin à un polygone égal à un cercle. Cette figure eſt ainſi incomprehenſible, quoy qu’elle ſoit la plus ſimple de toutes les figures de Geometrie.
+Neanmoins, quoy que l’on ne puiſſe pas trouver preciſement la raiſon de la circonference d’un cercle avec le diametre, on le peut à peu pres. La raiſon du circuit de l’exagone, au diametre du cercle où il eſt inſcrit, eſt comme 3 à 1, chaque côté étant égal au rayon du cercle, & par conſequent puiſque le circuit eſt plus petit que la circonference du cercle, il faut que la raiſon du diametre du cercle à la circonference ſoit plus petite que celle de 1 à 3, ou de 7 à 22.
+Archimede trouve auſſi qu’elle eſt plus grande que celle de 7 à 22. Pour cela il conſidere un poligone de 96 côtés, dont le circuit eſt au diametre du cercle où il eſt inſcrit, comme 223 à 71, laquelle raiſon eſt moindre que celle de la circonference au diametre, puiſque ce poligone inſcrit eſt plus petit que le cercle.
+Le même Archimede a trouvé que la raiſon du circuit d’un poligone de 96 côtés circonſcrits avec le diametre étoit comme 22 à 7. laquelle eſt plus grande que celle de la circonference du cercle avec le diametre, puiſque ce polygone
+
+
+SCAN 91 high_confidence_control
+BASELINE
+Theorême ſecond.
+Les trois angles d’un triangle ſont
+égaux à deux droits.
+Soit un triangle AB C,pour prouver
+le Theorême propoſé je mene par le
+ſommet d’un des angles la ligne DE pa¬
+ralelle à la baſe BC, par le Theor. 4, S1
+ſup. les trois angles EAB,
+BAC, CAD ſont égaux
+à deux droits: or par le
+Theor. 8, s I ſup. l’angle
+ABC eſt égal à EAB, &
+ACBà l’angle DAC:
+donc les trois angles de
+ABC ſont égaux à deux angles droits, ce
+qu’il faloit démontrer.
+Corollaire premier.
+Donc connoiſſant les deux angles
+d’un triangle on connoit le troiſiéme.
+Cat les trois valant cent quatre vingts, ſi deux valent
+cent ſoixante, le troiſiéme vaudra vingt.
+Corollaire ſecond.
+L’angle exterieur ACD eſt égal aux
+deux interieurs oppoſez.
+Par le Theot. 3. S ſup. ACB
+ACD valent deux droits, Or
+ACB plus les deux angles inte¬
+rieurs CAB& CBA valent auſſi
+deux droits, comme nous ve¬
+nons de le démontrer, donc les
+deux interieurs ſont égaux à l’ex¬
+terieur ACD.
+Corollaire troiſiéme.
+Les trois angles d’un triangle peu¬
+vent être aigus.
+EDITION
+Theorême ſecond.
+Les trois angles d’un triangle ſont égaux à deux droits.
+Soit un triangle A B C, pour prouver le Theorême propoſé je mene par le ſommet d’un des angles la ligne DE paralelle à la baſe BC , par le Theor. 4, § 1 ſup. les trois angles EAB, BAC , CAD ſont égaux à deux droits : or par le Theor. 8, § 1 ſup. l’angle ABC eſt égal à EAB, & A C B à l’angle D A C : donc les trois angles de ABC ſont égaux à deux angles droits, ce qu’il faloit démontrer.
+Corollaire premier.
+Donc connoiſſant les deux angles d’un triangle on connoit le troiſiéme.
+Car les trois valant cent quatre vingts , ſi deux valent cent ſoixante , le troiſiéme vaudra vingt.
+Corollaire ſecond.
+L’angle exterieur ACD eſt égal aux deux interieurs oppoſez.
+Par le Theor. 3, § ſup. A C B + ACD valent deux droits, Or ACB plus les deux angles interieurs CAB & CBA valent auſſi deux droits , comme nous venons de le démontrer, donc les deux interieurs ſont égaux à l’exterieur A C D.
+Corollaire troiſiéme.
+Les trois angles d’un triangle peuvent être aigus.

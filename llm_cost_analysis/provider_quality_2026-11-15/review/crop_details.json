@@ -1,0 +1,74 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 64,
+    "source": "review/case_Lyon_1603_64.jpg",
+    "box": [
+      0,
+      220,
+      450,
+      280
+    ],
+    "detail": "review/case_Lyon_1603_64_detail.png"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 215,
+    "source": "review/case_Seville_1576_215.jpg",
+    "box": [
+      0,
+      335,
+      900,
+      415
+    ],
+    "detail": "review/case_Seville_1576_215_detail.png"
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 362,
+    "source": "review/case_Paris_1685_362.jpg",
+    "box": [
+      0,
+      425,
+      801,
+      565
+    ],
+    "detail": "review/case_Paris_1685_362_detail.png"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 208,
+    "source": "review/case_Paris_1794_208.png",
+    "box": [
+      200,
+      120,
+      1074,
+      244
+    ],
+    "detail": "review/case_Paris_1794_208_detail.png"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "page": 65,
+    "source": "review/case_Strasbourg_1564_65.png",
+    "box": [
+      250,
+      65,
+      1062,
+      245
+    ],
+    "detail": "review/case_Strasbourg_1564_65_detail.png"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 171,
+    "source": "review/case_Basel_1537_171.png",
+    "box": [
+      120,
+      65,
+      1150,
+      137
+    ],
+    "detail": "review/case_Basel_1537_171_detail.png"
+  }
+]

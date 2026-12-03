@@ -1,0 +1,413 @@
+
+SCAN 191 probability
+BASELINE
+ber IK. Now forasmuch as.AB multiplying the number C produced the number F:
+therefore the number Cmeasureth the number Fby the vnities which are in the nnm¬
+ber AB.And by the same reason may be proued that the number Cdoth also measure
+the number 6 A, by the vnities which are in the number D, and thattit doth mea¬
+sure the number HI by the vnities which are in the nũber DF and finally that it mea¬
+sureth the number IEby the vnities which are in the number EB.Wherefore the nũ¬
+ber Cmeasureth the whole number & Kby the vnities which are in the number AB.
+But it before measured the number Fby the vnities which are in the number AB, wher
+fore either of these numbers Fand GKis equemultiplex to the number C. But num¬
+bers which are equemultiplices to one & the selfe same numbers are equall the one to
+the other (by the 6. definition). Wherfore the number Fis equail to the number GE.
+But the number Fis the superficiall number produced of the multiplication of the nũ¬
+ber Cinto the number AB: and the number G Kis composed of the superficiall num¬
+bers produced of the multiplication of the nũber Cnot deuided into euery one of the
+numbers AD, DE,and EB.If therefore there be two numbers geuen and the one of
+them be deuided &c. Which was required to be proued.
+The 2.Theoreme. The?. Proposition,
+Ifa right line be deuided by chaunce, the rectangles figures
+mhichare comprehended vnderthe whole and euery one of
+the partes, are equall to the square mhiche is made of the
+whole.
+Vppose that the right line AB be by chaunse de¬
+nided in the point C. Thenl say that the rectan¬
+gle figure comprehended vnder A Band BCto¬
+gether vith the rectangle comprehended vnder
+AB and AC is equall vnto the square made of A B. De¬
+Construction.
+scribe (by the 46.of the first) vpon ABa square ADEB.
+and (by the 3 1'of the first) by the point Cdraw a line paral¬
+Demonstratiõ
+lel vnto either of tbese lines ADaud BE, and let the same be CF. Now is the
+parallelogramme A Eequall to the paralle logrammes A Fand CE, by the first
+of this hooke. But A Eis the square made of A B.And AF is the rectangle
+parallelogramme comprehended vnder the lines B Aand AC: for it is compre¬
+hended vnder the lines D Aand AC: but the line AD is equall vnto the line A
+. And like vise the parrallelogramme CEis equall to that hich is contayned
+vnder the lynes ABand BCfor the line BE is equal vnto the line A B.VV her¬
+fore that which is contayned vnder BAand A Ctogether vith that vhich is
+contayned vnder the lines A Band BC, is equall to the square made of the line
+AB.If therefore a right line be deuided by chaunce, the rectãgle figures which
+are comprehended vnder the whole, and euery one of the partes, are equall to
+thesquere mhich is made offthe mbole: which vas required to be demonstrated.
+An other demonstration of Campane.
+EDITION
+ber IK. Now foraſmuch as, AB multiplying the number C produced the number F: therefore the number C meaſureth the number F by the vnities which are in the number AB. And by the ſame reaſon may be proued that the number C doth alſo meaſure the number GH, by the vnities which are in the number AD, and that it doth meaſure the number HI by the vnities which are in the nũber DF and finally that it meaſureth the number IK by the vnities which are in the number EB. Wherefore the nũber C meaſureth the whole number GK by the vnities which are in the number AB. But it before meaſured the number F by the vnities which are in the number AB, wherefore either of theſe numbers F and GK is equemultiplex to the number C. But numbers which are equemultiplices to one & the ſelfe ſame numbers are equall the one to the other (by the 6. definition). Wherefore the number F is equall to the number GK. But the number F is the ſuperficiall number produced of the multiplication of the nũber C into the number AB: and the number GK is compoſed of the ſuperficiall numbers produced of the multiplication of the nũber C not deuided into euery one of the numbers AD, DE, and EB. If therefore there be two numbers geuen and the one of them be deuided &c. Which was required to be proued.
+The 2. Theoreme. The 3. Propoſition,
+If a right line be deuided by chaunce, the rectangles figures which are comprehended vnder the whole and euery one of the partes, are equall to the ſquare whiche is made of the whole.
+SVppoſe that the right line AB be by chaunſe deuided in the point C. Then I ſay that the rectangle figure comprehended vnder AB and BC together with the rectangle comprehended vnder AB and AC is equall vnto the ſquare made of AB. Deſcribe (by the 46. of the firſt) vpon AB a ſquare ADEB: and (by the 31. of the firſt) by the point C draw a line parallel vnto either of theſe lines AD and BE, and let the ſame be CF.
+Conſtruction.
+Demonſtratiõ
+Now is the parallelogramme AE equall to the parallelogrammes AF and CE, by the firſt of this booke. But AE is the ſquare made of AB. And AF is the rectangle parallelogramme comprehended vnder the lines BA and AC: for it is comprehended vnder the lines DA and AC: but the line AD is equall vnto the line AB. And like wiſe the parallelogramme CE is equall to that which is contayned vnder the lynes AB and BC: for the line BE is equall vnto the line AB. Wherfore that which is contayned vnder BA and AC together with that which is contayned vnder the lines AB and BC, is equall to the ſquare made of the line AB. If therefore a right line be deuided by chaunce, the rectãgle figures which are comprehended vnder the whole, and euery one of the partes, are equall to the ſquare which is made of the whole: which was required to be demonſtrated.
+An other demonſtration of Campane.
+
+
+SCAN 280 probability
+BASELINE
+fquares of the lines FB and BID. Take away the square ofthe line EE which
+is common to them both. Wherefore that which remayneth, namely, that vhich
+is contaymed vnder the lines AD and D C, is equall to the square made of the
+line DB mhich toucheth the circle.
+But nou suppose that the right line O C.Abe
+The secoud
+not dramen by the centre ofthe circle ABC. And
+fe.
+(by the first of the third) let the point Ebey cen¬
+tre of the circle AB C. And from 5 poynt E, draw
+Construction.
+(by the 12. of the first) vnto the line ACa per¬
+pendicular line EF, and drai these right lines
+ED,EC,and ED. Now the angle EFD is a
+Demonstra¬
+tton.
+right angle. And for asmuch as a certaine right
+line EF draiven by the centre, cutteth a certayne
+other right line A Cnot draien by the centre, in
+such sort that it maketh right angles, it deuideth
+it (by5 third of the third) into tivo equall partes.
+Wherefore the line A Fis equall to the line FC.
+And for asmuch as the right line ACis deuided
+into tipo equall partes in the poynt F, & vnto it is
+added directly an other right line making both
+mne right line, therefore (by the 6. of the second)
+that mhichis contayned vnder the lines DAand DC together vith the square
+ofthe line FC, is equall to the square of the line FO: put the square of the line
+FE common to them both. Wherefore that vhich is contayned vnder the lines
+D Aand DC-together with the squares of the lines CFand FE, is equall to
+the squares of the lines FOand FE. But to the squares of the lines FO and
+FE, is equall the square of the line DE(by the A7.of the first) for the angle
+EFDis a right angle. nd to the squares ofthe lines CF and FE, is equall
+the square of the line CE (by the same). Wherfore that which is contayned vn¬
+der the lines ADand DDC together vith the square of the line EC, is equall to
+the square of the line ED. But the line EC is equall to the line EB: for they
+are drawen from the centre to the circumference. N'herefore that vhich is con¬
+tayned vnder the lines A Dand DC together with the square of the line EB,
+is equall tothe square of the line ED. But to the square of the line ED, are e¬
+quall the squares of the lines Eß and G OD Cby the A7. of the first) for the an¬
+gle EBD is a right angle: W'herefore that which is contayned vnder the lines
+ADand OC together vith the square of the line EB, is equall to the squares
+ofthe lines EBand D Take away the square of the line EB whichis com¬
+mon to them both: H'herefore the residue, namely, that which is contayned vn¬
+der the lines A Dand DC, is equall to the square ofthe line DB. If therfore
+vithout a circle be taken a certaine point, and from that poynt be draiven to the
+circle tmo right lines, so that the one of them do cut the circle, and the other do
+EDITION
+ſquares of the lines FB and BD. Take away the ſquare of the line FB which is common to them both. Wherefore that which remayneth, namely, that which is contayned vnder the lines AD and DC, is equall to the ſquare made of the line DB which toucheth the circle.
+The ſecond caſe.
+But now ſuppoſe that the right line DC be not drawen by the centre of the circle ABC.
+Conſtruction.
+And (by the firſt of the third) let the point E be yͤ centre of the circle ABC. And from yͤ poynt E, draw (by the 12. of the firſt) vnto the line AC a perpendicular line EF, and draw theſe right lines EB, EC, and ED.
+Demonſtration.
+Now the angle EFD is a right angle. And for aſmuch as a certaine right line EF drawen by the centre, cutteth a certayne other right line AC not drawen by the centre, in ſuch ſort that it maketh right angles, it deuideth it (by yͤ third of the third) into two equall partes. Wherefore the line AF is equall to the line FC. And for aſmuch as the right line AC is deuided into two equall partes in the poynt F, & vnto it is added directly an other right line making both one right line, therefore (by the 6. of the ſecond) that which is contayned vnder the lines DA and DC together with the ſquare of the line FC, is equall to the ſquare of the line FD: put the ſquare of the line FE common to them both. Wherefore that which is contayned vnder the lines DA and DC together with the ſquares of the lines CF and FE, is equall to the ſquares of the lines FD and FE. But to the ſquares of the lines FD and FE, is equall the ſquare of the line DE (by the 47. of the firſt) for the angle EFD is a right angle. And to the ſquares of the lines CF and FE, is equall the ſquare of the line CE (by the ſame). Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EC, is equall to the ſquare of the line ED. But the line EC is equall to the line EB: for they are drawen from the centre to the circumference. Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EB, is equall to the ſquare of the line ED. But to the ſquare of the line ED, are equall the ſquares of the lines EB and BD (by the 47. of the firſt) for the angle EBD is a right angle: Wherefore that which is contayned vnder the lines AD and DC together with the ſquare of the line EB, is equall to the ſquares of the lines EB and BD. Take away the ſquare of the line EB which is common to them both: Wherefore the reſidue, namely, that which is contayned vnder the lines AD and DC, is equall to the ſquare of the line DB. If therfore without a circle be taken a certaine point, and from that poynt be drawen to the circle two right lines, ſo that the one of them do cut the circle, and the other do
+
+
+SCAN 564 probability
+BASELINE
+forasmuch as either of these squaresA D'and B Eis mediall, and the square AD is cquall
+to the parallelogramme GH, and the square BEto the parallelogramme NL: wherefore
+either of these parallelogrammes G H and N L is mediall. And they are applyed vpon a ra¬
+tionall line, namely, FG. Nherefore (by the 22.of the tenth) either of these right lines FH
+KL is a rationall line, and incõmensurable in length vnto the line FG.And forasmuch
+as the square A D is commensurable to the square BE (for the lines A Band B Care suppo¬
+sed to be commensurable in power) therefcre the parallelogramme GH is commensurable tò
+the parallelogramme NL (for they are equall vnto the sayd squares). But as the paralle¬
+logramme GH is to the parallelogramme NL, so (by the first of the sixt ) is the line F.H to
+the lineRL Wherefore (by the To.of the tenth) the line FH is commensurable in length to
+the line RL. Wherefore these right lines FH and RL, are rationall commensurable in
+length the one to the other (commensurable in length, I say, the one to the other, for vnto the
+lineFG, by reason of mhich they are rationall, they are incõmensurable in length as it hath
+bene proherefore the parallelogramme contayned vnder the lines FH and KL,is
+rationall (by the 19.of the tenth).
+And forasmuch as the line D Bis equall to the line BA, and the line XB to the line BC:
+En these
+therefore as the line DBis to the line BC, so is the line ABto the line BX. But as the line
+fewe words,
+DBis to the line BC, so (by the first of the sixt) is the square D A to the parallelogrãme AC.
+cousisteth
+the full de¬
+And as the line AB is to the line BX, sois the parallelogramme ACtto the square CX.
+moastratiõ
+H'herefore as the square D A is to the parallelogramme AC, so is the parallelogramme AC
+2
+ofthe corol¬,,
+to the square CX. But the square A D is equall to the parallelogramme GH, and to the pa¬
+tav follow¬,
+rallelogramme AC'is the parallelogramme MK also equall, and to the parallelogramme
+Eng.
+23
+Nis equall the square BE: Wherefore as the parallelogramme GH is to the parallelo¬
+gramme MK, so is the parallelogramme M K to the parallelogramme N L. Mherefore (by
+the first of the sixt) as
+the line FHis to the
+line HK, so is the line
+HE to the line KL.
+N'herefore (by the17.
+of the sixt) the paralle¬
+logrãme contayned vn¬
+der the lines FH and
+KE, is equall to the
+square ofthe line HK.
+But the parallelogrãme
+contayned vnder the
+lines FH and RL, is rationall, as hath before bene proued. Nherefore the square ofthe line
+HRis also rationall. N'herefore also the line H Kis rationall.
+And non if the line HEbe commensurable in length vnto the line H M, that is, vnto the
+line FG, mhich is equall to the line H M, then (by the 19.of the tenth) the parallelogramme
+NH is rationall. But if it be incommensurable in length vnto theline FG, then the lines
+H Kand HM arerationall commensurable in poner onely. And so shall the parallelogrãme
+HNbe mediall. Wherefore the parallelogramme H N is either rationall, or mediall. But
+the parallelogramme H N is equall to the parallelogramme AC. Wherefore the parallelo¬
+gramme A Cis either rationall, or mediall. A rectangle parallelogramme therefore com¬
+prehended vnder mediall right lines commensurable in power onely, is either rationall, or
+mediall: mhich mas required io be demonstrated.
+Hou to finde mediall lines commensurable in power onely contayning a rationall
+parallelogramme, and also other mediall lines commensurable in power contayninga
+EDITION
+foraſmuch as either of theſe ſquares AD and BE is mediall, and the ſquare AD is equall to the parallelogramme GH, and the ſquare BE to the parallelogramme NL: wherefore either of theſe parallelogrammes GH and NL is mediall. And they are applyed vpon a rationall line, namely, FG. Wherefore (by the 22. of the tenth) either of theſe right lines FH and KL is a rationall line, and incõmenſurable in length vnto the line FG. And foraſmuch as the ſquare AD is commenſurable to the ſquare BE (for the lines AB and BC are ſuppoſed to be commenſurable in power) therefore the parallelogramme GH is commenſurable to the parallelogramme NL (for they are equall vnto the ſayd ſquares). But as the parallelogramme GH is to the parallelogramme NL, ſo (by the firſt of the ſixt) is the line FH to the line KL. Wherefore (by the 10. of the tenth) the line FH is commenſurable in length to the line KL. Wherefore theſe right lines FH and KL, are rationall commenſurable in length the one to the other (commenſurable in length, I ſay, the one to the other, for vnto the line FG, by reaſon of which they are rationall, they are incõmenſurable in length as it hath bene proued). Wherefore the parallelogramme contayned vnder the lines FH and KL, is rationall (by the 19. of the tenth).
+In theſe fewe words conſiſteth the full demonſtratiõ of the corollary following.
+And foraſmuch as the line DB is equall to the line BA, and the line XB to the line BC: therefore as the line DB is to the line BC, ſo is the line AB to the line BX. But as the line DB is to the line BC, ſo (by the firſt of the ſixt) is the ſquare DA to the parallelogrãme AC. And as the line AB is to the line BX, ſo is the parallelogramme AC to the ſquare CX. Wherefore as the ſquare DA is to the parallelogramme AC, ſo is the parallelogramme AC to the ſquare CX. But the ſquare AD is equall to the parallelogramme GH, and to the parallelogramme AC is the parallelogramme MK alſo equall, and to the parallelogramme NL is equall the ſquare BE: Wherefore as the parallelogramme GH is to the parallelogramme MK, ſo is the parallelogramme MK to the parallelogramme NL. Wherefore (by the firſt of the ſixt) as the line FH is to the line HK, ſo is the line HK to the line KL. Wherefore (by the 17. of the ſixt) the parallelogrãme contayned vnder the lines FH and KL, is equall to the ſquare of the line HK. But the parallelogrãme contayned vnder the lines FH and KL, is rationall, as hath before bene proued. Wherefore the ſquare of the line HK is alſo rationall. Wherefore alſo the line HK is rationall.
+Note.
+And now if the line HK be commenſurable in length vnto the line HM, that is, vnto the line FG, which is equall to the line HM, then (by the 19. of the tenth) the parallelogramme NH is rationall. But if it be incommenſurable in length vnto the line FG, then the lines HK and HM are rationall commenſurable in power onely. And ſo ſhall the parallelogrãme HN be mediall. Wherefore the parallelogramme HN is either rationall, or mediall. But the parallelogramme HN is equall to the parallelogramme AC. Wherefore the parallelogramme AC is either rationall, or mediall. A rectangle parallelogramme therefore comprehended vnder mediall right lines commenſurable in power onely, is either rationall, or mediall: which was required to be demonſtrated.
+How to finde mediall lines commenſurable in power onely, contayning a rationall parallelogramme, and alſo other mediall lines commenſurable in power contayning a
+
+
+SCAN 1008 probability
+BASELINE
+Re —
+Pentagon, these tuo squarés (l say) taken together, are quintuple to the
+square ofthe line dramen from the centre of the circle to the circũference.
+meeo
+2. --.
+vppose that in me cirde h CGthe side ofa
+Pentagon be BG: and let the line B C sub¬
+Construdion.
+tend two sides thereof. And let the linẽ BG
+bé diuided into two equall partes by a right
+line drawen from the centre D':namely, by
+the diameter CDE produced to the point
+Z. And drawe the right line Bz. Then I say, that the right
+lines BC and BG, arein power quintuple to the right line
+Dz, whichis drawen from the centre to the circumference.
+For forasmuch as (by the 47.of the first) the squares of the
+Demonstra¬
+Iines CBand Bz, are equall to the square of the diameter
+tion.
+therefore they are quadruple to the square of the line
+Dz, by the zo of the sixt (for the line CZ is double to the
+line Dz). Whereforé the right lines CB,E Z, and ZD, are in
+power quintuple to the line Z D. But the right line B G con¬
+taineth in power the two lines Bzand ZD,by the 1o.of the
+thirtenth- For DZ is the side of an hexagon, & BZ the side
+gFa decagon. Wheiefore the lines BCand BG (whose powers are, equall to the powers of the lines
+CE,BZ,2D) are in power quintuple tò the line Dz. If therefore in a cirćle be described an equilater
+Pentagon: the squares made of the side of the Pentagon and of the line which subtendeth two sides of
+thẽ Pefitãgon, thẽse two squares (Isay) talcen together, are quintuple to the squaré of the line drawen
+from dlie centre of che circle to the circumference:
+siaaabbs E
+2. 2
+A Corollary,
+Ifa Cube and a Doderahedron be contained, in one and the selfe same
+Tbis Corolla¬
+Spberæetheyide oft hè Cube, and the side tof the Dodecabedron, are in power
+ry Campãne
+quintuple to the line which is drauen from the centre of the circle vhich contai¬
+also putteth
+afierthe 4.
+neth the Pentagon of the Dodecahedron. For it was proued in the iz of the thirtenth,
+proposition in
+mhat the side of thé Cube subtendeth iyo sides of the Pentagon of the Dodecahedron, vhere te sayd
+bis order.
+folides are contained in one and the selfe same sphere. Wherfore the side of the Cube subtending tuo
+fides ofthe Pentagon, and the side of the same Pentagon, are contained in one and the selfe same circle.
+Wherefore, by this Frõposition, they are in power,quintuple to the line which it drawen from the cen¬
+e
+Te St the samecircle x hich containeth the Pentagon ofthe Dodecahedron.
+"°
+-ifos
+2
+..
+md:
+––
+The a. Proposition..
+One and the sesse same circle containeth both the Pentagon of a Dodeca¬
+The 5. prope¬
+sition after
+hedron, and the triangle of an Icosahedron described in one and the selfe
+Campane.
+OloLOn
+-2262
+same spbere,
+7 Ah dello 2..
+12
+4.
+ob
+71
+i
+LAACE
+22 12ET
+Et the diameter ofthe sphere geuen be AB, añd let the bases ofthe Ieosahedron and Do¬
+Constraction.
+decahedron described in it, be the triangle MNR, and the peutagon FKH, and a¬
+bout them let there be described circles. by the 5.and.ia.of the fourth. And let the line¬
+dra wne from the centres of those circles to the circumferences be LNand OK. Then I
+l say that the linès L Nand O Xare equal, and therfore one and the selfe same cirele contai¬
+neth both those figures. Let the right linc AB, be in power quintuple tõ some one right line, as to the
+line CG (by the Corollary of the c. of the tenth.) And making the cẽtre the poynt C, & the space CG,
+describe a circle DG.And let the side ot a pentagon inscribed in that circle (by the11of the fourth)
+be the linez G. And let EG (subtending halfe of the arke Z G) be the side of a Decagon inscribed
+in that circle.And by the 3o,of the sixt, diuide the line CG by an extreme:& meane proportion in the
+pemadie-
+poynt I.Now. forasmuche as in the 16: of the thirtenth, it was proued, that this line CG. (vnto whome
+the diameter A B of the sphere is m'põwer duintuple)is the line which is drawne from the centre of
+tion.
+the circle, which containeth fiue angles of the Icofaliedron, and the fide of the pentagon defcribed
+EDITION
+Pentagon, theſe two ſquares (I ſay) taken together, are quintuple to the ſquare of the line drawen from the centre of the circle to the circũference.
+Conſtruction.
+SVppoſe that in the circle B C G the ſide of a Pentagon be B G: and let the line B C ſubtend two ſides thereof. And let the line B G be diuided into two equall partes by a right line drawen from the centre D: namely, by the diameter C D E produced to the point Z. And drawe the right line B Z. Then I ſay, that the right lines B C and B G, are in power quintuple to the right line D Z, which is drawen from the centre to the circumference. For foraſmuch as (by the 47. of the firſt) the ſquares of the lines C B and B Z, are equall to the ſquare of the diameter C Z: therefore they are quadruple to the ſquare of the line D Z, by the 20. of the ſixt (for the line C Z is double to the line D Z). Wherefore the right lines C B, B Z, and Z D, are in power quintuple to the line Z D. But the right line B G containeth in power the two lines B Z and Z D, by the 10. of the thirtenth. For D Z is the ſide of an hexagon, & B Z the ſide of a decagon. Wherefore the lines B C and B G (whoſe powers are equall to the powers of the lines C B, B Z, Z D) are in power quintuple to the line D Z. If therefore in a circle be deſcribed an equilater Pentagon: the ſquares made of the ſide of the Pentagon and of the line which ſubtendeth two ſides of the Pentagon, theſe two ſquares (I ſay) taken together, are quintuple to the ſquare of the line drawen from the centre of the circle to the circumference.
+Demonſtration.
+¶ A Corollary.
+This Corollary Campane alſo putteth after the 4. propoſition in his order.
+If a Cube and a Doderahedron [correction: Dodecahedron] be contained in one and the ſelfe ſame Sphere: the ſide of the Cube, and the ſide of the Dodecahedron, are in power quintuple to the line which is drawen from the centre of the circle which containeth the Pentagon of the Dodecahedron. For it was proued in the 17. of the thirtenth, that the ſide of the Cube ſubtendeth two ſides of the Pentagon of the Dodecahedron, where the ſayd ſolides are contained in one and the ſelfe ſame Sphere. Wherfore the ſide of the Cube ſubtending two ſides of the Pentagon, and the ſide of the ſame Pentagon, are contained in one and the ſelfe ſame circle. Wherefore, by this Propoſition, they are in power quintuple to the line which is drawen from the centre of the ſame circle which containeth the Pentagon of the Dodecahedron.
+The 4. Propoſition.
+The 5. propoſition after Campane.
+One and the ſelfe ſame circle containeth both the Pentagon of a Dodecahedron, and the triangle of an Icoſahedron deſcribed in one and the ſelfe ſame ſphere.
+Conſtruction.
+LEt the diameter of the ſphere geuen be A B, and let the baſes of the Icoſahedron and Dodecahedron deſcribed in it, be the triangle M N R, and the pentagon F K H, and about them let there be deſcribed circles, by the 5. and 14. of the fourth. And let the lines drawne from the centres of thoſe circles to the circumferences be L N and O K. Then I ſay that the lines L N and O K are equal, and therfore one and the ſelfe ſame circle containeth both thoſe figures. Let the right line A B, be in power quintuple to ſome one right line, as to the line C G (by the Corollary of the 6. of the tenth.) And making the cẽtre the poynt C, & the ſpace C G, deſcribe a circle D Z G. And let the ſide of a pentagon inſcribed in that circle (by the 11. of the fourth) be the line Z G. And let E G (ſubtending halfe of the arke Z G) be the ſide of a Decagon inſcribed in that circle. And by the 30. of the ſixt, diuide the line C G by an extreme & meane proportion in the poynt I. Now foraſmuche as in the 16. of the thirtenth, it was proued, that this line C G (vnto whome the diameter A B of the ſphere is in power quintuple) is the line which is drawne from the centre of the circle, which containeth fiue angles of the Icoſahedron, and the ſide of the pentagon deſcribed
+Demonſtration.
+
+
+SCAN 867 low_confidence_challenge
+BASELINE
+ofEuclides Elementes.
+Me Paralusospedon Lc. forrihe Pyraluipiysana x Eponle Porahelpredonare. réen
+Demonstra¬
+Io don e ere d Ab ruse chrm ob Prie vebrtre Pr denberet.
+tion efthe
+e eme y
+second part,
+Me e e are
+uhich is the
+conuerse oj
+Peblepropomion df ibar mbrchiheline E Fxrorte tne d m, and as phesonide & a ectorte
+the first part.
+e oen repu, Ne Mfoee Adetre
+CN Me Pr e Fpttebnec A. Tribe Corcihere le foner mieuz lenes Braportiovale
+Deiso eso pom, Afedofihose lnes, Bus gi e Mhteson deerib,abattepe¬
+P pe ubbe gaeeede
+Poriltea de prortor di Mos, reprures nse had teprerord morcane renemndi
+be proued.
+y The 23. Theoreme. The ya.Proposition.
+Ffaplaine smuperficies be ereered perpendioalarly to a plaine saperficies,
+and from a pomt tasen m oncofie plaine smpe fieeces be drcmen tothe
+otbes plainé superfictes, a perpendicutar hne: Chat perpendicnlar linespall
+fall vpon the common seccion of those plaine superficieces.
+Ippose Marthe phune sapefionee D begrenapapadleadarpuetephueseter
+B, mud sel thei common fechion be the tine D A and in the saperficies CD
+use a pointatalladuemiures, and latbesime be E. Tben 1say, mbaraperpendien¬
+lar line drawen from the point E tothe
+plaine smperfictes A B, shallfall mpon tbe
+mebt line DA. For if not, then let ut fau
+without the line D A, as the live EE
+Demonstra¬
+doth, and let it fall vpon the plaine su
+cion leadingto
+perficies ABin tbe point F. And (by
+an ampohibi¬
+the resof the first y from the pointe
+litiee
+dram vnto the line D A, being in the
+ME....—-.
+superficies ABaperpendicalar line E.
+G, mhich line also is erected perpendicus
+larly to the plaine superficies CD: byth
+third diffinitiõ: by reason me presuppos
+CD and ABtobe perpendicularly erec
+ted ech to other. Draw a right line fron
+thepoint E to the point G. And foras
+much as the line FG is erected perpendi
+cularby to the plaine superficies CD, ana
+Ve ive Eg toucheth it beinɇ in the superficies C D. Wbereforetbe angle FGEis (ly tbe¬¬
+dnon os uuecleemb) as ih aygle Barihe lme E Fus also erecrea perpedieutorb tothe
+Guefiele, A8 mhergrore rhe ete E E Oi anigbtangle. Nomthorefore mmoangles ofibe
+ManaIe E TO, meepal iomorigbr anghs: whicb (lyibe r7, efuhefes) us impofeble.
+mheroe apedluν hine dumenfro thepaint Eto ihe superfieies A E faletb, o pab¬
+vn lle hne D A mhercforen faleibopon tbie lime D A. póncbmarrequired to be prousd.
+(ote».
+Capane mabeththis as a Corollary, folloving vpon the ry and very vell, with fman
+ayde oforher propofitions, he prorethit vhote demonftratió chere, eugfas hath inthis
+place, andnone otner chousi he faoyth mhat Crmrene orfucha propontió asof Erchidon.
+maketh no mention.
+EDITION
+the Parallelipipedon L C, ſo is the Parallelipipedon M E to the Parallelipipedon N G. Then I ſay, that as the right line A B is to the right line C D, ſo is the right line E F to the right line G H. For againe foraſmuch as the ſolide K A is to the ſolide L C in treble proportion of that which the ſide A B is to the ſide C D, and the ſolide M E alſo is to the ſolide N G in treble proportion of that which the line E F is to the line G H, and as the ſolide K A is to the ſolide L C, ſo is the ſolide M E to the ſolide N G. Wherefore alſo as the line A B is to the line C D, ſo is the line E F to the line G H. If therefore there be fower right lines proportionall: the Parallelipipedons deſcribed of thoſe lines, being like & in like ſort deſcribed, ſhall be proportionall. And if the Parallelipipedons deſcribed of them, and being like and in like ſort deſcribed, be proportionall: thoſe right lines alſo ſhall be proportionall. which was required to be proued.
+Demonſtration of the ſecond part, which is the conuerſe of the firſt part.
+¶ The 33. Theoreme. The 38. Propoſition.
+If a plaine ſuperficies be erected perpendicularly to a plaine ſuperficies, and from a point taken in one of the plaine ſuperficieces be drawen to the other plaine ſuperficies, a perpendicular line : that perpendicular line ſhall fall vpon the common ſection of thoſe plaine ſuperficieces.
+SVppoſe that the plaine ſuperficies C D be erected perpēdicularly to the plaine ſuperficies A B, and let their common ſection be the line D A : and in the ſuperficies C D take a point at all aduentures, and let the ſame be E. Then I ſay, that a perpendicular line drawen from the point E to the plaine ſuperficies A B, ſhall fall vpon the right line D A. For if not, then let it fall without the line D A, as the line E F doth, and let it fall vpon the plaine ſuperficies A B in the point F. And (by the 12. of the firſt) from the point F draw vnto the line D A, being in the ſuperficies A B a perpendicular line F G, which line alſo is erected perpendicularly to the plaine ſuperficies C D: by the third diffinitiō: by reaſon we preſuppoſe C D and A B to be perpendicularly erected ech to other. Draw a right line from the point E to the point G. And foraſmuch as the line F G is erected perpendicularly to the plaine ſuperficies C D, and the line E G toucheth it being in the ſuperficies C D. Wherefore the angle F G E is (by the 2. definition of the eleuenth) a right angle. But the line E F is alſo erected perpēdicularly to the ſuperficies A B : wherefore the angle E F G is a right angle. Now therefore two angles of the triangle E F G, are equall to two right angles : which (by the 17. of the firſt) is impoſsible. Wherfore a perpendicular line drawen frō the point E to the ſuperficies A B, falleth not without the line D A. Wherefore it falleth vpon the line D A : which was required to be proued.
+Demonſtration leading to an impoſsibilitie.
+¶ Note.
+Campane maketh this as a Corollary, following vpon the 13 : and very well, with ſmall ayde of other Propoſitions, he proueth it : whoſe demonſtratiō there, Fluſſas hath in this place, and none other : though he ſayth that Campane of ſuch a Propoſitiō, as of Euclides, maketh no mention.
+
+
+SCAN 313 high_confidence_control
+BASELINE
+dramen right lines touching the circle, then shall there be
+described about the circle an Hexagon figure equilater and
+equiangle, mhich may be demonstrated by that mhich hath
+bene spoken ofthe describing ofa Pentagon about a circle.
+And moreouer by those thinges which haue ben spokẽ of Pen¬
+tagons me mayin a Hexagon geuen either describe or circum¬
+scribe a circle: which mas required to be done.
+5The 16. Probleme. The 16. Proposition.
+In a circle geuen to describe a quindecagon or figure offiftene
+angles, equilater and equiangle.
+Vppose that the circle geuen be ABCDD.It is required in the circle A
+O to describe a figure of fiftene angles consisting of equall sides
+and of equall angles. Describe in the circle ACOthe sides of an e¬
+quilater triangle, and let the same be A C,and in y arhe AC describe
+Constructions
+the side of an equilater pentagon and let the same be AB. Now then of such e¬
+quall partes wherof the whole circle A BCD containeth fiftene, of such partes
+I say, the circumference A BC being the third parte of the circle shall contaye
+fiue. And the
+circumferenee
+ABbeingthe
+fift part of a
+circle shatl
+contain thre,
+vherefore the
+residue BC
+shall containe
+two. Deuide
+(bythe 30. of
+the first) the
+arke BCinto
+two equall
+partes in the
+point E.w'her
+fore either of
+Demonstra
+these circum¬
+tion.
+ferences BE
+G. ECis the fifiene part ofthe circle AB C D. Iftherfore there be drann riche
+EDITION
+drawen right lines touching the circle, then ſhall there be deſcribed about the circle an Hexagon figure equilater and equiangle, which may be demonſtrated by that which hath bene ſpoken of the deſcribing of a Pentagon about a circle. And moreouer by thoſe thinges which haue ben ſpokẽ of Pentagons we may in a Hexagon geuen either deſcribe or circumſcribe a circle: which was required to be done.
+¶ The 16. Probleme. The 16. Propoſition.
+In a circle geuen to deſcribe a quindecagon or figure of fiftene angles, equilater and equiangle.
+SVppoſe that the circle geuen be ABCD. It is required in the circle ABCD to deſcribe a figure of fiftene angles conſiſting of equall ſides and of equall angles. Deſcribe in the circle ABCD the ſides of an equilater triangle, and let the ſame be AC, and in ŷ arke AC deſcribe the ſide of an equilater pentagon and let the ſame be AB. Now then of ſuch equall partes wherof the whole circle ABCD containeth fiftene, of ſuch partes I ſay, the circumference ABC being the third parte of the circle ſhall contayne fiue. And the circumferenee [correction: circumference] AB being the fift part of a circle ſhall contain thre, wherefore the reſidue BC ſhall containe two. Deuide (by the 30. of the firſt) the arke BC into two equall partes in the point E. Wherfore either of theſe circumferences BE & EC is the fiftene part of the circle ABCD. If therfore there be drawn right
+Conſtruction.
+Demonſtration.

@@ -1,0 +1,322 @@
+[
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 60,
+    "quarter": 1,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/60?variant=preview",
+    "image_path": "data/Basel_1537/page-0060/image.jpg",
+    "crop": "data/Basel_1537/page-0060/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1149,
+      1152
+    ],
+    "image_size": [
+      1149,
+      1800
+    ]
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 171,
+    "quarter": 2,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/171?variant=preview",
+    "image_path": "data/Basel_1537/page-0171/image.jpg",
+    "crop": "data/Basel_1537/page-0171/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1151,
+      1152
+    ],
+    "image_size": [
+      1151,
+      1800
+    ]
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 336,
+    "quarter": 3,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/336?variant=preview",
+    "image_path": "data/Basel_1537/page-0336/image.jpg",
+    "crop": "data/Basel_1537/page-0336/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1096,
+      1152
+    ],
+    "image_size": [
+      1096,
+      1800
+    ]
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "page": 490,
+    "quarter": 4,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/490?variant=preview",
+    "image_path": "data/Basel_1537/page-0490/image.jpg",
+    "crop": "data/Basel_1537/page-0490/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1098,
+      1152
+    ],
+    "image_size": [
+      1098,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 70,
+    "quarter": 1,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/70?variant=preview",
+    "image_path": "data/Paris_1794/page-0070/image.jpg",
+    "crop": "data/Paris_1794/page-0070/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1068,
+      1152
+    ],
+    "image_size": [
+      1068,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 208,
+    "quarter": 2,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/208?variant=preview",
+    "image_path": "data/Paris_1794/page-0208/image.jpg",
+    "crop": "data/Paris_1794/page-0208/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1072,
+      1152
+    ],
+    "image_size": [
+      1072,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 244,
+    "quarter": 3,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/244?variant=preview",
+    "image_path": "data/Paris_1794/page-0244/image.jpg",
+    "crop": "data/Paris_1794/page-0244/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1054,
+      1152
+    ],
+    "image_size": [
+      1054,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "page": 403,
+    "quarter": 4,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/403?variant=preview",
+    "image_path": "data/Paris_1794/page-0403/image.jpg",
+    "crop": "data/Paris_1794/page-0403/reference_crop.png",
+    "crop_box": [
+      0,
+      532,
+      1800,
+      830
+    ],
+    "image_size": [
+      1800,
+      1298
+    ]
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 54,
+    "quarter": 1,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/54?variant=preview",
+    "image_path": "data/Strasbourg_1564/page-0054/image.jpg",
+    "crop": "data/Strasbourg_1564/page-0054/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1062,
+      1152
+    ],
+    "image_size": [
+      1062,
+      1800
+    ]
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 65,
+    "quarter": 2,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/65?variant=preview",
+    "image_path": "data/Strasbourg_1564/page-0065/image.jpg",
+    "crop": "data/Strasbourg_1564/page-0065/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1062,
+      1152
+    ],
+    "image_size": [
+      1062,
+      1800
+    ]
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 129,
+    "quarter": 3,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/129?variant=preview",
+    "image_path": "data/Strasbourg_1564/page-0129/image.jpg",
+    "crop": "data/Strasbourg_1564/page-0129/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1062,
+      1152
+    ],
+    "image_size": [
+      1062,
+      1800
+    ]
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "page": 194,
+    "quarter": 4,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/images/194?variant=preview",
+    "image_path": "data/Strasbourg_1564/page-0194/image.jpg",
+    "crop": "data/Strasbourg_1564/page-0194/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1062,
+      1152
+    ],
+    "image_size": [
+      1062,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 134,
+    "quarter": 1,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/134?variant=preview",
+    "image_path": "data/Paris_1814_vol1/page-0134/image.jpg",
+    "crop": "data/Paris_1814_vol1/page-0134/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1275,
+      1152
+    ],
+    "image_size": [
+      1275,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 284,
+    "quarter": 2,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/284?variant=preview",
+    "image_path": "data/Paris_1814_vol1/page-0284/image.jpg",
+    "crop": "data/Paris_1814_vol1/page-0284/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1279,
+      1152
+    ],
+    "image_size": [
+      1279,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 373,
+    "quarter": 3,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/373?variant=preview",
+    "image_path": "data/Paris_1814_vol1/page-0373/image.jpg",
+    "crop": "data/Paris_1814_vol1/page-0373/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1330,
+      1152
+    ],
+    "image_size": [
+      1330,
+      1800
+    ]
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "page": 549,
+    "quarter": 4,
+    "selection": "Seeded page within each quarter; central readable prose excerpt chosen from image before examining model output; diagrams excluded",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/images/549?variant=preview",
+    "image_path": "data/Paris_1814_vol1/page-0549/image.jpg",
+    "crop": "data/Paris_1814_vol1/page-0549/reference_crop.png",
+    "crop_box": [
+      0,
+      738,
+      1307,
+      1152
+    ],
+    "image_size": [
+      1307,
+      1800
+    ]
+  }
+]

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="522"></pb>
+      <div type="transcription" n="522">
+        <ab xml:id="transcription_anon_blk_page_522_1" type="running-title">
+          <l xml:id="line_page_522_1_1">EVCLID. ELEMENT.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_2" type="paragraph">
+          <l xml:id="line_page_522_2_1">contenta AF GH duobus pentagonis ſunt æqualia. &amp; quoniam GH eſt dupla HC, erit contentum AF GH duplum eius, quod AF HC continetur. ergo duo rectangula contenta AF HC ſunt æqualia vni, quod continetur AF GH, &amp; eorum quintupla, decem igitur rectangula contenta AF HC ſunt æqualia quinque, quæ AF GH continentur, hoc eſt duobus pentagonis. ergo quinque contenta AF HC vni pentagono ſunt æqualia. quinque autem contenta AF HC ſunt æqualia ei, quod continetur AF BH, quoniam BH quintupla eſt ipſius HC, &amp; communis altitudo eſt AF. quod igitur AF BH continetur vni pentagono eſt æquale.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_3" type="paragraph">
+          <l xml:id="line_page_522_3_1">Hoc demonſtrato nunc exponatur circulus comprehendens &amp; dodecaedri pentagonum, &amp; icoſaedri triangulum in eadem ſphæra deſcriptorum; &amp; in circulo ABC deſcribantur æquilateri pentagoni latera BA AC: &amp; iungatur BC. ſumatur præterea circuli centrum E, &amp; iuncta AE ad F producatur: ſitq; AE quidem dupla ipſius EG; KC vero ipſius CH tripla: &amp; per G ipſi AF ad rectos angulos ducatur DM. ergo DM eſt latus trianguli æquilateri; &amp; æquilaterum eſt ADM triangulum. &amp; quoniam rectangulum quidem contentum AG BH eſt æquale pentagono, contentum vero AGD æquale triangulo ADM; erit vt rectangulum contentum AG BH ad rectangulum AGD, ita pentagonum ad triangulum. vt autem rectangulum contentum AG BH ad rectangulum AGD, ita BH ad DG. &amp; vt igitur duodecim BH ad viginti DG, ita duodecim pentagona ad viginti triangula, hoc eſt dodecaedri ſuperficies ad ſuperficiem icoſaedri. &amp; duodecim quidem BH ſunt decem BC: etenim BH quintupla eſt ipſius HC; &amp; BC ipſius CH ſextupla: ideoq; duodecim BH ſunt æquales decem BC; viginti autem DG ſunt decem DM; dupla enim eſt DM ipſius DG. vt igitur decem BC ad decem DM, hoc eſt vt BC ad DM, ita dodecaedri ſuperficies ad ſuperficiem icoſaedri. atque eſt BC quidem cubi latus, DM vero latus icoſaedri. &amp; vt igitur dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita BC ad DM, hoc eſt cubi latus ad latus icoſaedri.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_4" type="diagram">
+          <l xml:id="line_page_522_4_1">circle with inscribed triangles and quadrilaterals, labelled A, B, C, D, E, F, G, H, K and M</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_5" type="margin">
+          <l xml:id="line_page_522_5_1">N</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_6" type="margin">
+          <l xml:id="line_page_522_6_1">O</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_7" type="margin">
+          <l xml:id="line_page_522_7_1">P</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_8" type="margin">
+          <l xml:id="line_page_522_8_1">Q</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_9" type="margin">
+          <l xml:id="line_page_522_9_1">R</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_10" type="margin">
+          <l xml:id="line_page_522_10_1">S</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_11" type="margin">
+          <l xml:id="line_page_522_11_1">T</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_12" type="margin">
+          <l xml:id="line_page_522_12_1">V</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_13" type="margin">
+          <l xml:id="line_page_522_13_1">X</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_14" type="header2">
+          <l xml:id="line_page_522_14_1">F. C. COMMENTARIVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_15" type="margin">
+          <l xml:id="line_page_522_15_1">A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_16" type="paragraph">
+          <l xml:id="line_page_522_16_1">Quoniam enim vtraque ſimul EB BC extrema, ac media ratione ſecta maior portio eſt EB] Ex nona tertijdecimi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_17" type="margin">
+          <l xml:id="line_page_522_17_1">B</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_18" type="paragraph">
+          <l xml:id="line_page_522_18_1">Et eſt vtriuſque dimidia EG] Ex prima huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_19" type="margin">
+          <l xml:id="line_page_522_19_1">C</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_20" type="paragraph">
+          <l xml:id="line_page_522_20_1">Ipſius vero BE dimidia EF] Ex ijs, quæ nos demonſtrauimus ad finem primæ huius.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_21" type="margin">
+          <l xml:id="line_page_522_21_1">D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_22" type="paragraph">
+          <l xml:id="line_page_522_22_1">Erit &amp; ipſius EF extrema, ac media ratione ſectæ maior portio EF] Ex 15 quinti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_23" type="margin">
+          <l xml:id="line_page_522_23_1">E</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_24" type="paragraph">
+          <l xml:id="line_page_522_24_1">Eſt autem &amp; ipſius H extrema, ac media ratione ſectæ maior portio CA, vt in dodecaedro oſtenſum fuit] In 17 tertijdecimi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_25" type="margin">
+          <l xml:id="line_page_522_25_1">F</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_26" type="paragraph">
+          <l xml:id="line_page_522_26_1">Vt igitur H ad CA, ita eſt GE ad EF.] Hoc autem ita eſſe ad finem huius libri demonſtrabitur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_27" type="margin">
+          <l xml:id="line_page_522_27_1">G</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_28" type="paragraph">
+          <l xml:id="line_page_522_28_1">Ideoque contentum H FE eſt æquale ei, quod CA EG continetur] Ex 16 ſexti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_29" type="margin">
+          <l xml:id="line_page_522_29_1">H</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_30" type="paragraph">
+          <l xml:id="line_page_522_30_1">Et quoniam eſt vt H ad CD, ita quod continetur H EF ad contentum CD EF] Ex prima ſexti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_31" type="margin">
+          <l xml:id="line_page_522_31_1">K</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_32" type="paragraph">
+          <l xml:id="line_page_522_32_1">Ei vero quod H EF continetur eſt æquale contentum CA EG] Quod proxime demonſtratum fuit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_33" type="margin">
+          <l xml:id="line_page_522_33_1">L</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_34" type="paragraph">
+          <l xml:id="line_page_522_34_1">Hoc eſt vt dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita H ad CD] Superius enim demonſtratum eſt vt dodecaedri ſuperficies ad ſuperficiem icoſaedri, ita eſſe quod continetur CA EG ad id, quod CD EF continetur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_35" type="margin">
+          <l xml:id="line_page_522_35_1">M</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_36" type="paragraph">
+          <l xml:id="line_page_522_36_1">Contentum autem AD BG eſt duo triangula vt ABD] Hoc eſt contentum AD BG eſt æquale duobus triangulis ABD. eſt enim trianguli ABD duplum ex 41 primi libri.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_37" type="margin">
+          <l xml:id="line_page_522_37_1">N</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_38" type="paragraph">
+          <l xml:id="line_page_522_38_1">Quinque autem contenta AF HC ſunt æqualia ei, quod continetur AF BH, quoniam BH eſt quintupla ipſius HC: &amp; communis altitudo eſt AF] Ex prima ſexti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_522_39" type="catchword">
+          <l xml:id="line_page_522_39_1">Ergo</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1565 @@
+[
+  {
+    "edition": "Oxford_1703",
+    "page": 112,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "left",
+    "crop": "reference_windows/Oxford_1703_0112.png",
+    "box": [
+      66.99052132701422,
+      619.9150428682775,
+      961.9129685480397,
+      1060.950116913484
+    ],
+    "line_ids": [
+      "line_page_112_1_1",
+      "line_page_112_1_2"
+    ],
+    "page_confidence": 0.9830418803418804,
+    "window_confidence": 1.0,
+    "reference": null
+  },
+  {
+    "edition": "Oxford_1703",
+    "page": 310,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "left",
+    "crop": "reference_windows/Oxford_1703_0310.png",
+    "box": [
+      85.06514657980456,
+      618.9998708927765,
+      520.4050646212041,
+      709.9395132657672
+    ],
+    "line_ids": [
+      "line_page_310_1_16",
+      "line_page_310_1_17",
+      "line_page_310_1_18"
+    ],
+    "page_confidence": 0.9625690161527165,
+    "window_confidence": 0.8871456953642385,
+    "reference": null
+  },
+  {
+    "edition": "Oxford_1703",
+    "page": 381,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "right",
+    "crop": "reference_windows/Oxford_1703_0381.png",
+    "box": [
+      134.11804102134784,
+      604.9079336505079,
+      1012.8534951862704,
+      652.9164202134499
+    ],
+    "line_ids": [
+      "line_page_381_1_1"
+    ],
+    "page_confidence": 0.973191055958792,
+    "window_confidence": 0.999,
+    "reference": null
+  },
+  {
+    "edition": "Oxford_1703",
+    "page": 599,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "right",
+    "crop": "reference_windows/Oxford_1703_0599.png",
+    "box": [
+      569.973144268987,
+      600.8881047093545,
+      1005.9775486088731,
+      724.9171050943154
+    ],
+    "line_ids": [
+      "line_page_599_2_19",
+      "line_page_599_2_20",
+      "line_page_599_2_21"
+    ],
+    "page_confidence": 0.9726094946401225,
+    "window_confidence": 0.9108795180722891,
+    "reference": null
+  },
+  {
+    "edition": "Oxford_1703",
+    "page": 711,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Oxford_1703_0711.png",
+    "box": [
+      702.5776917442712,
+      676.9006495987772,
+      1031.847755571832,
+      785.9575850210165
+    ],
+    "line_ids": [
+      "line_page_711_6_19",
+      "line_page_711_6_20",
+      "line_page_711_6_21"
+    ],
+    "page_confidence": 0.9532712721145751,
+    "window_confidence": 0.9650781249999999,
+    "reference": null
+  },
+  {
+    "edition": "Oxford_1703",
+    "page": 338,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "left",
+    "crop": "reference_windows/Oxford_1703_0338.png",
+    "box": [
+      87.89311139028476,
+      602.939448479784,
+      529.9675460636516,
+      707.9816802725461
+    ],
+    "line_ids": [
+      "line_page_338_3_15",
+      "line_page_338_3_16",
+      "line_page_338_3_17"
+    ],
+    "page_confidence": 0.9862351288056205,
+    "window_confidence": 0.9815348837209301,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 29,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0029.png",
+    "box": [
+      150.0,
+      604.0,
+      546.0,
+      682.0
+    ],
+    "line_ids": [
+      "line_page_29_2_15",
+      "line_page_29_2_16",
+      "line_page_29_2_17"
+    ],
+    "page_confidence": 0.9784797222222222,
+    "window_confidence": 0.9954146341463416,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 85,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0085.png",
+    "box": [
+      165.0,
+      612.0,
+      559.0,
+      691.0
+    ],
+    "line_ids": [
+      "line_page_85_3_20",
+      "line_page_85_3_21",
+      "line_page_85_3_22"
+    ],
+    "page_confidence": 0.9735814422592032,
+    "window_confidence": 0.9799374999999999,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 154,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0154.png",
+    "box": [
+      255.0,
+      607.0,
+      645.0,
+      692.0
+    ],
+    "line_ids": [
+      "line_page_154_2_11",
+      "line_page_154_2_12",
+      "line_page_154_2_13"
+    ],
+    "page_confidence": 0.9828119211588694,
+    "window_confidence": 0.9859545454545453,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 204,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0204.png",
+    "box": [
+      640.0,
+      608.0,
+      1027.0,
+      687.0
+    ],
+    "line_ids": [
+      "line_page_204_2_14",
+      "line_page_204_2_15",
+      "line_page_204_2_16"
+    ],
+    "page_confidence": 0.9778431179082386,
+    "window_confidence": 0.9973870967741935,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 91,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0091.png",
+    "box": [
+      539.0,
+      616.0,
+      932.0,
+      694.0
+    ],
+    "line_ids": [
+      "line_page_91_3_20",
+      "line_page_91_3_21",
+      "line_page_91_3_22"
+    ],
+    "page_confidence": 0.9696548868028712,
+    "window_confidence": 0.9986212121212122,
+    "reference": null
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "page": 14,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Strasbourg_1566_0014.png",
+    "box": [
+      279.1291905151267,
+      604.9470198675497,
+      668.6304170073589,
+      806.6423841059602
+    ],
+    "line_ids": [
+      "line_page_14_1_16",
+      "line_page_14_1_17",
+      "line_page_14_1_18"
+    ],
+    "page_confidence": 0.984550019462826,
+    "window_confidence": 0.997625,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 50,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0050.png",
+    "box": [
+      127.57360406091371,
+      585.8777555110221,
+      820.2825719120135,
+      733.4609218436874
+    ],
+    "line_ids": [
+      "line_page_50_1_11",
+      "line_page_50_1_12",
+      "line_page_50_1_13"
+    ],
+    "page_confidence": 0.9727699910152738,
+    "window_confidence": 0.9407931034482759,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 131,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0131.png",
+    "box": [
+      340.2250803858521,
+      570.7226277372263,
+      1022.274919614148,
+      754.5328467153284
+    ],
+    "line_ids": [
+      "line_page_131_1_10",
+      "line_page_131_1_11",
+      "line_page_131_1_12"
+    ],
+    "page_confidence": 0.968907002188184,
+    "window_confidence": 0.9814757281553398,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 259,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0259.png",
+    "box": [
+      368.6636880584891,
+      612.3467781603541,
+      1053.38342810723,
+      750.2700442695524
+    ],
+    "line_ids": [
+      "line_page_259_1_9",
+      "line_page_259_1_10",
+      "line_page_259_1_11"
+    ],
+    "page_confidence": 0.9821469534050179,
+    "window_confidence": 0.9945892857142856,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 343,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0343.png",
+    "box": [
+      351.54269293924466,
+      573.3503649635037,
+      1044.8431855500821,
+      741.3941605839416
+    ],
+    "line_ids": [
+      "line_page_343_1_11",
+      "line_page_343_1_12",
+      "line_page_343_1_13"
+    ],
+    "page_confidence": 0.9698509566968779,
+    "window_confidence": 0.9965046728971964,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 32,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0032.png",
+    "box": [
+      123.05328892589509,
+      603.2222222222222,
+      810.6686094920899,
+      752.3333333333333
+    ],
+    "line_ids": [
+      "line_page_32_1_10",
+      "line_page_32_1_11",
+      "line_page_32_1_12"
+    ],
+    "page_confidence": 0.9646776556776557,
+    "window_confidence": 0.9473410852713178,
+    "reference": null
+  },
+  {
+    "edition": "Antwerp_1654",
+    "page": 19,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Antwerp_1654_0019.png",
+    "box": [
+      329.8683774834437,
+      540.7314906219151,
+      1016.7110927152318,
+      679.9990128331688
+    ],
+    "line_ids": [
+      "line_page_19_1_11",
+      "line_page_19_1_12",
+      "line_page_19_1_13"
+    ],
+    "page_confidence": 0.9920923076923077,
+    "window_confidence": 0.9995794392523364,
+    "reference": null
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 46,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Glasgow_1756_0046.png",
+    "box": [
+      204.85167464114832,
+      606.5571838165021,
+      1058.8452950558212,
+      741.5791653392799
+    ],
+    "line_ids": [
+      "line_page_46_1_11",
+      "line_page_46_1_12",
+      "line_page_46_1_13"
+    ],
+    "page_confidence": 0.9673751044277359,
+    "window_confidence": 0.9889146341463414,
+    "reference": null
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 139,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Glasgow_1756_0139.png",
+    "box": [
+      392.5145590682197,
+      598.9071837253656,
+      911.5619800332779,
+      731.9256198347108
+    ],
+    "line_ids": [
+      "line_page_139_1_11",
+      "line_page_139_1_12",
+      "line_page_139_1_13"
+    ],
+    "page_confidence": 0.9821641883519207,
+    "window_confidence": 0.9986842105263157,
+    "reference": null
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 238,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Glasgow_1756_0238.png",
+    "box": [
+      167.71214642262896,
+      594.5055964182923,
+      1157.5657237936773,
+      737.5059162136232
+    ],
+    "line_ids": [
+      "line_page_238_1_7",
+      "line_page_238_1_8",
+      "line_page_238_1_9"
+    ],
+    "page_confidence": 0.9705374087591243,
+    "window_confidence": 0.9886985294117648,
+    "reference": null
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 429,
+    "selection": "probability",
+    "status": "No eligible OCR-located text window; retain as page diagnostic"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 418,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Glasgow_1756_0418.png",
+    "box": [
+      184.94956593633734,
+      597.7628734901463,
+      1043.4291029350973,
+      728.4926891290528
+    ],
+    "line_ids": [
+      "line_page_418_1_9",
+      "line_page_418_1_10",
+      "line_page_418_1_11"
+    ],
+    "page_confidence": 0.9544488703923898,
+    "window_confidence": 0.9604879227053139,
+    "reference": null
+  },
+  {
+    "edition": "Glasgow_1756",
+    "page": 207,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Glasgow_1756_0207.png",
+    "box": [
+      416.53918228279383,
+      591.6171099006729,
+      906.8977853492333,
+      727.95994873438
+    ],
+    "line_ids": [
+      "line_page_207_1_11",
+      "line_page_207_1_12",
+      "line_page_207_1_13"
+    ],
+    "page_confidence": 0.984166557805356,
+    "window_confidence": 0.9686470588235293,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 62,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0062.png",
+    "box": [
+      558.2694560669456,
+      609.8800099267899,
+      1234.7640167364016,
+      701.8708276461099
+    ],
+    "line_ids": [
+      "line_page_62_1_18",
+      "line_page_62_1_19",
+      "line_page_62_1_20"
+    ],
+    "page_confidence": 0.9802052364864866,
+    "window_confidence": 0.9851680327868853,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 100,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0100.png",
+    "box": [
+      602.3029605263157,
+      608.9865988336021,
+      1283.932236842105,
+      719.9624022831616
+    ],
+    "line_ids": [
+      "line_page_100_1_18",
+      "line_page_100_1_19",
+      "line_page_100_1_20"
+    ],
+    "page_confidence": 0.9702743119266052,
+    "window_confidence": 0.9901018518518517,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 203,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0203.png",
+    "box": [
+      94.90238976775497,
+      616.9899799599199,
+      781.4422753281724,
+      704.8286573146293
+    ],
+    "line_ids": [
+      "line_page_203_1_19",
+      "line_page_203_1_20",
+      "line_page_203_1_21"
+    ],
+    "page_confidence": 0.9669117082533591,
+    "window_confidence": 0.9717747035573123,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 234,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0234.png",
+    "box": [
+      654.9670174336422,
+      616.8039458989949,
+      1333.8675985550494,
+      710.8049385779873
+    ],
+    "line_ids": [
+      "line_page_234_1_19",
+      "line_page_234_1_20",
+      "line_page_234_1_21"
+    ],
+    "page_confidence": 0.9882675120772944,
+    "window_confidence": 0.9977361702127661,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 202,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0202.png",
+    "box": [
+      637.3992401456387,
+      596.9255490755677,
+      1327.7706189646985,
+      688.9163667948877
+    ],
+    "line_ids": [
+      "line_page_202_1_18",
+      "line_page_202_1_19",
+      "line_page_202_1_20"
+    ],
+    "page_confidence": 0.9641048766157461,
+    "window_confidence": 0.9993203125,
+    "reference": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 109,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Venice_1482_0109.png",
+    "box": [
+      117.83256730137886,
+      594.9782852864096,
+      791.8470124753776,
+      689.9337326843878
+    ],
+    "line_ids": [
+      "line_page_109_1_18",
+      "line_page_109_1_19",
+      "line_page_109_1_20"
+    ],
+    "page_confidence": 0.9834290668348045,
+    "window_confidence": 0.9559595141700404,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 66,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0066.png",
+    "box": [
+      202.71714743589743,
+      620.529411764706,
+      698.2431891025641,
+      727.8081841432225
+    ],
+    "line_ids": [
+      "line_page_66_2_15",
+      "line_page_66_2_16",
+      "line_page_66_2_17"
+    ],
+    "page_confidence": 0.9830446455505276,
+    "window_confidence": 0.9990091743119266,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 235,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0235.png",
+    "box": [
+      111.98669891172914,
+      597.8551881413912,
+      997.8476420798065,
+      719.8187001140251
+    ],
+    "line_ids": [
+      "line_page_235_1_18",
+      "line_page_235_1_19",
+      "line_page_235_1_20"
+    ],
+    "page_confidence": 0.9882586633663368,
+    "window_confidence": 0.9827159090909089,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 317,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0317.png",
+    "box": [
+      108.85908183632733,
+      597.5106382978723,
+      983.7796407185627,
+      690.8297872340426
+    ],
+    "line_ids": [
+      "line_page_317_1_12",
+      "line_page_317_1_13",
+      "line_page_317_1_15"
+    ],
+    "page_confidence": 0.9828927398759576,
+    "window_confidence": 0.9406878980891721,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 534,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0534.png",
+    "box": [
+      186.8992341797662,
+      603.4994298745725,
+      1089.6924627166466,
+      696.7286202964652
+    ],
+    "line_ids": [
+      "line_page_534_1_23",
+      "line_page_534_1_24",
+      "line_page_534_1_25"
+    ],
+    "page_confidence": 0.9840691956445378,
+    "window_confidence": 0.9918382352941175,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 530,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0530.png",
+    "box": [
+      219.93549648162625,
+      673.6423357664233,
+      775.3408913213448,
+      758.9797866367209
+    ],
+    "line_ids": [
+      "line_page_530_1_20",
+      "line_page_530_1_21",
+      "line_page_530_1_1"
+    ],
+    "page_confidence": 0.9741410748560461,
+    "window_confidence": 0.9882957746478873,
+    "reference": null
+  },
+  {
+    "edition": "Pesaro_1572",
+    "page": 522,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Pesaro_1572_0522.png",
+    "box": [
+      194.5957275292221,
+      627.6157354618016,
+      1090.7186618299072,
+      714.6875712656785
+    ],
+    "line_ids": [
+      "line_page_522_1_18",
+      "line_page_522_1_19",
+      "line_page_522_1_20"
+    ],
+    "page_confidence": 0.9921027568922307,
+    "window_confidence": 0.9990853658536585,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 16,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0016.png",
+    "box": [
+      692.5168481078279,
+      605.5005903187722,
+      1003.4758942457231,
+      732.6340023612751
+    ],
+    "line_ids": [
+      "line_page_16_1_12",
+      "line_page_16_1_13",
+      "line_page_16_1_14"
+    ],
+    "page_confidence": 0.8806506493506495,
+    "window_confidence": 0.9694218750000001,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 34,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0034.png",
+    "box": [
+      282.7024746906637,
+      672.924404272802,
+      991.6197975253094,
+      802.4248151191455
+    ],
+    "line_ids": [
+      "line_page_34_1_7",
+      "line_page_34_1_8",
+      "line_page_34_1_9"
+    ],
+    "page_confidence": 0.9881854166666668,
+    "window_confidence": 0.9983739837398375,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 64,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0064.png",
+    "box": [
+      442.8061224489796,
+      558.3861386138614,
+      788.4750566893424,
+      717.3564356435644
+    ],
+    "line_ids": [
+      "line_page_64_1_15",
+      "line_page_64_1_16",
+      "line_page_64_1_17"
+    ],
+    "page_confidence": 0.9964581151832459,
+    "window_confidence": 0.9842954545454545,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 75,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0075.png",
+    "box": [
+      603.9576510446076,
+      616.5142033758748,
+      1302.9243365330321,
+      749.9740634005764
+    ],
+    "line_ids": [
+      "line_page_75_1_4",
+      "line_page_75_1_5",
+      "line_page_75_1_6"
+    ],
+    "page_confidence": 0.9838710382513659,
+    "window_confidence": 0.9897723577235773,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 88,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0088.png",
+    "box": [
+      80.02721829069135,
+      585.6152603956399,
+      1136.516058791508,
+      729.6855066612839
+    ],
+    "line_ids": [
+      "line_page_88_1_12",
+      "line_page_88_1_13",
+      "line_page_88_1_14"
+    ],
+    "page_confidence": 0.9636748802190283,
+    "window_confidence": 0.9901464968152867,
+    "reference": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 4,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Lyon_1603_0004.png",
+    "box": [
+      180.75838926174498,
+      581.7603441212618,
+      936.7404921700224,
+      809.718557968046
+    ],
+    "line_ids": [
+      "line_page_4_1_3",
+      "line_page_4_1_4",
+      "line_page_4_1_5"
+    ],
+    "page_confidence": 0.9966223150357997,
+    "window_confidence": 0.9993124999999999,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 102,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0102.png",
+    "box": [
+      254.76663822525597,
+      597.0,
+      1281.3476962457337,
+      699.4497041420119
+    ],
+    "line_ids": [
+      "line_page_102_1_2",
+      "line_page_102_1_3",
+      "line_page_102_1_4"
+    ],
+    "page_confidence": 0.9758204667863554,
+    "window_confidence": 0.9673976377952755,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 137,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0137.png",
+    "box": [
+      114.9820895522388,
+      585.768472906404,
+      1080.7014925373135,
+      713.5418719211823
+    ],
+    "line_ids": [
+      "line_page_137_1_3",
+      "line_page_137_1_4",
+      "line_page_137_1_5"
+    ],
+    "page_confidence": 0.9672211111111114,
+    "window_confidence": 0.9815136986301369,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 220,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0220.png",
+    "box": [
+      249.92479587451655,
+      584.6349362119724,
+      1121.8414267296948,
+      654.8155053974484
+    ],
+    "line_ids": [
+      "line_page_220_1_6",
+      "line_page_220_1_10",
+      "line_page_220_1_7"
+    ],
+    "page_confidence": 0.9694944731024321,
+    "window_confidence": 0.9742179487179486,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 400,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0400.png",
+    "box": [
+      269.562551103843,
+      769.6857887874837,
+      1274.5584627964024,
+      916.4941329856584
+    ],
+    "line_ids": [
+      "line_page_400_1_2",
+      "line_page_400_1_3",
+      "line_page_400_1_4"
+    ],
+    "page_confidence": 0.9709357798165137,
+    "window_confidence": 0.9591999999999999,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 38,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0038.png",
+    "box": [
+      279.90037515631514,
+      601.729064039409,
+      810.6415172988745,
+      716.4975369458128
+    ],
+    "line_ids": [
+      "line_page_38_1_5",
+      "line_page_38_1_6",
+      "line_page_38_1_7"
+    ],
+    "page_confidence": 0.9398879003558719,
+    "window_confidence": 0.9445352112676058,
+    "reference": null
+  },
+  {
+    "edition": "The_Hague_1758",
+    "page": 126,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/The_Hague_1758_0126.png",
+    "box": [
+      263.6169665809769,
+      581.7775947281713,
+      1285.8226221079692,
+      718.8484349258648
+    ],
+    "line_ids": [
+      "line_page_126_1_2",
+      "line_page_126_1_3",
+      "line_page_126_1_4"
+    ],
+    "page_confidence": 0.9869763058696822,
+    "window_confidence": 0.991996015936255,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 21,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0021.png",
+    "box": [
+      137.89600000000002,
+      584.8779069767443,
+      879.6491428571429,
+      726.9244186046512
+    ],
+    "line_ids": [
+      "line_page_21_1_10",
+      "line_page_21_1_11",
+      "line_page_21_1_12"
+    ],
+    "page_confidence": 0.9710360866078588,
+    "window_confidence": 0.9780826446280991,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 158,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0158.png",
+    "box": [
+      423.74151857835216,
+      660.8117647058823,
+      1157.7191322409415,
+      806.8588235294118
+    ],
+    "line_ids": [
+      "line_page_158_1_13",
+      "line_page_158_1_14",
+      "line_page_158_1_15"
+    ],
+    "page_confidence": 0.9800068159688414,
+    "window_confidence": 0.9627394957983193,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 259,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0259.png",
+    "box": [
+      81.87115429100163,
+      591.7441217150761,
+      806.4832292389546,
+      733.8437067773168
+    ],
+    "line_ids": [
+      "line_page_259_1_9",
+      "line_page_259_1_10",
+      "line_page_259_1_11"
+    ],
+    "page_confidence": 0.9855595238095236,
+    "window_confidence": 0.9882735042735041,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 336,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0336.png",
+    "box": [
+      386.26215356656064,
+      607.9141791044775,
+      1133.726942298955,
+      766.9925373134328
+    ],
+    "line_ids": [
+      "line_page_336_1_9",
+      "line_page_336_1_10",
+      "line_page_336_1_11"
+    ],
+    "page_confidence": 0.9741997929606625,
+    "window_confidence": 0.9528666666666666,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 362,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0362.png",
+    "box": [
+      330.2129608426838,
+      620.9817629179331,
+      1083.7016258300894,
+      764.854103343465
+    ],
+    "line_ids": [
+      "line_page_362_1_11",
+      "line_page_362_1_12",
+      "line_page_362_1_13"
+    ],
+    "page_confidence": 0.9620099916736051,
+    "window_confidence": 0.999025641025641,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1685",
+    "page": 91,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1685_0091.png",
+    "box": [
+      96.83121387283236,
+      587.800833581423,
+      560.2480924855491,
+      732.8600774039892
+    ],
+    "line_ids": [
+      "line_page_91_1_10",
+      "line_page_91_1_11",
+      "line_page_91_1_12"
+    ],
+    "page_confidence": 0.992665009940358,
+    "window_confidence": 0.9961351351351351,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 191,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_0191.png",
+    "box": [
+      187.61840490797545,
+      603.8493150684931,
+      735.763190184049,
+      653.6849315068492
+    ],
+    "line_ids": [
+      "line_page_191_4_1"
+    ],
+    "page_confidence": 0.9835758122743684,
+    "window_confidence": 1.0,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 280,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_0280.png",
+    "box": [
+      203.7962962962963,
+      613.6666666666666,
+      753.6111111111111,
+      731.7037037037037
+    ],
+    "line_ids": [
+      "line_page_280_4_15",
+      "line_page_280_4_16",
+      "line_page_280_4_17"
+    ],
+    "page_confidence": 0.9661602373887243,
+    "window_confidence": 0.9380000000000001,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 564,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_0564.png",
+    "box": [
+      199.75712515489468,
+      620.8767650834403,
+      1074.5439900867411,
+      723.0
+    ],
+    "line_ids": [
+      "line_page_564_2_17",
+      "line_page_564_2_18",
+      "line_page_564_2_19"
+    ],
+    "page_confidence": 0.9857506592440666,
+    "window_confidence": 0.9834944237918216,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 1008,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_1008.png",
+    "box": [
+      197.70191134607563,
+      603.9444444444445,
+      1065.7141114274095,
+      680.7777777777778
+    ],
+    "line_ids": [
+      "line_page_1008_4_17",
+      "line_page_1008_4_18",
+      "line_page_1008_4_19"
+    ],
+    "page_confidence": 0.9827917090539168,
+    "window_confidence": 0.9776730769230769,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 867,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_0867.png",
+    "box": [
+      115.82064364207221,
+      601.6768921297461,
+      903.6883830455259,
+      757.9409102338446
+    ],
+    "line_ids": [
+      "line_page_867_1_16",
+      "line_page_867_1_17",
+      "line_page_867_1_18"
+    ],
+    "page_confidence": 0.9099320124320126,
+    "window_confidence": 0.9778049999999999,
+    "reference": null
+  },
+  {
+    "edition": "London_1570",
+    "page": 313,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/London_1570_0313.png",
+    "box": [
+      74.69801771404471,
+      579.5954198473282,
+      881.6781948544918,
+      730.7862595419847
+    ],
+    "line_ids": [
+      "line_page_313_1_8",
+      "line_page_313_1_9",
+      "line_page_313_1_10"
+    ],
+    "page_confidence": 0.9891432748538012,
+    "window_confidence": 0.9899877300613497,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 11,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0011.png",
+    "box": [
+      127.49343832020998,
+      601.6012269938651,
+      1024.647419072616,
+      776.558282208589
+    ],
+    "line_ids": [
+      "line_page_11_1_8",
+      "line_page_11_1_9",
+      "line_page_11_1_10"
+    ],
+    "page_confidence": 0.9859469928644241,
+    "window_confidence": 0.9792158273381294,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 102,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0102.png",
+    "box": [
+      242.5,
+      622.5,
+      1151.9375,
+      752.8125
+    ],
+    "line_ids": [
+      "line_page_102_1_15",
+      "line_page_102_1_16",
+      "line_page_102_1_17"
+    ],
+    "page_confidence": 0.9873089033659066,
+    "window_confidence": 1.0,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 161,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0161.png",
+    "box": [
+      110.8580814717477,
+      605.625,
+      1025.7884362680684,
+      784.875
+    ],
+    "line_ids": [
+      "line_page_161_1_10",
+      "line_page_161_1_11",
+      "line_page_161_1_12"
+    ],
+    "page_confidence": 0.9874022346368715,
+    "window_confidence": 0.9980709677419355,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 190,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0190.png",
+    "box": [
+      234.11087420042645,
+      612.5725190839695,
+      649.2251599147121,
+      745.5343511450382
+    ],
+    "line_ids": [
+      "line_page_190_1_13",
+      "line_page_190_1_14",
+      "line_page_190_1_15"
+    ],
+    "page_confidence": 0.9860733532934132,
+    "window_confidence": 0.967253164556962,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 215,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0215.png",
+    "box": [
+      47.88574040219378,
+      611.8125,
+      592.3692870201097,
+      741.0
+    ],
+    "line_ids": [
+      "line_page_215_1_12",
+      "line_page_215_1_13",
+      "line_page_215_1_14"
+    ],
+    "page_confidence": 0.9680615901455769,
+    "window_confidence": 0.9548971962616823,
+    "reference": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 30,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Seville_1576_0030.png",
+    "box": [
+      263.875,
+      593.8125,
+      757.625,
+      717.9375
+    ],
+    "line_ids": [
+      "line_page_30_1_10",
+      "line_page_30_1_11",
+      "line_page_30_1_12"
+    ],
+    "page_confidence": 0.9939713831478537,
+    "window_confidence": 0.9973495145631068,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 53,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0053.png",
+    "box": [
+      265.17128949301986,
+      602.9554234769688,
+      773.5704445260837,
+      691.9747399702823
+    ],
+    "line_ids": [
+      "line_page_53_1_17",
+      "line_page_53_1_18",
+      "line_page_53_1_19"
+    ],
+    "page_confidence": 0.9811019512195123,
+    "window_confidence": 0.932395061728395,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 131,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0131.png",
+    "box": [
+      237.96631171345595,
+      664.9889741131352,
+      1075.9713455953533,
+      772.9185043144776
+    ],
+    "line_ids": [
+      "line_page_131_1_19",
+      "line_page_131_1_20",
+      "line_page_131_1_21"
+    ],
+    "page_confidence": 0.9633354474982383,
+    "window_confidence": 0.9718926829268293,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 260,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0260.png",
+    "box": [
+      47.8939364773821,
+      613.9204336749808,
+      876.896823869105,
+      697.9819302091356
+    ],
+    "line_ids": [
+      "line_page_260_1_18",
+      "line_page_260_1_19",
+      "line_page_260_1_20"
+    ],
+    "page_confidence": 0.9704832904884317,
+    "window_confidence": 0.9587039711191337,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 404,
+    "selection": "probability",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0404.png",
+    "box": [
+      56.92809380753949,
+      611.9716177861874,
+      883.910747165423,
+      695.9872280037843
+    ],
+    "line_ids": [
+      "line_page_404_1_20",
+      "line_page_404_1_21",
+      "line_page_404_1_22"
+    ],
+    "page_confidence": 0.9632670976522626,
+    "window_confidence": 0.9759626168224299,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 84,
+    "selection": "low_confidence_challenge",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0084.png",
+    "box": [
+      71.98414205678473,
+      607.9738717339667,
+      661.5036558731364,
+      698.9501187648456
+    ],
+    "line_ids": [
+      "line_page_84_1_16",
+      "line_page_84_1_17",
+      "line_page_84_1_18"
+    ],
+    "page_confidence": 0.9385074626865672,
+    "window_confidence": 0.9663750000000001,
+    "reference": null
+  },
+  {
+    "edition": "Paris_1566",
+    "page": 267,
+    "selection": "high_confidence_control",
+    "status": "Pending image transcription",
+    "target_script_region": "OCR-located main text",
+    "crop": "reference_windows/Paris_1566_0267.png",
+    "box": [
+      241.14180929095355,
+      619.977655633887,
+      1079.9339853300733,
+      742.9808818257857
+    ],
+    "line_ids": [
+      "line_page_267_1_14",
+      "line_page_267_1_15",
+      "line_page_267_1_16"
+    ],
+    "page_confidence": 0.9788113804004216,
+    "window_confidence": 0.9922115384615384,
+    "reference": null
+  }
+]

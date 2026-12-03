@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="91"></pb>
+      <div type="transcription" n="91">
+        <ab xml:id="transcription_anon_blk_page_91_1" type="running-title">
+          <l xml:id="line_page_91_1_1">Elementum tertium.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_2" type="page-number">
+          <l xml:id="line_page_91_2_1">XXXIX</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_3" type="diagram">
+          <l xml:id="line_page_91_3_1">three intersecting circles labelled α, β, γ, δ, ε, ζ, η, θ and ν</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_4" type="paragraph">
+          <l xml:id="line_page_91_4_1">Ius αβγδ: qui tangit circulum εβζδ, primum intra, in punctis β, &amp; δ. ἡ κατασκευή. Sumatur circuli αβγδ, centrum punctum η. deinde circuli εβζδ, centrum punctum θ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_5" type="header3">
+          <l xml:id="line_page_91_5_1">ἡ ἀπόδειξις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_6" type="subhead">
+          <l xml:id="line_page_91_6_1">Syllogiſmi nouem.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_7" type="paragraph">
+          <l xml:id="line_page_91_7_1">Primus. Si duo circuli intra ſeſe mutuo tangunt: eorumq; ſumpta fuerint centra: recta quæ illorũ centra coniungit tranſit per contactum. Duo circuli αβδγ, εβζδ, ſeſe mutuo tangunt intra. Ergo, Recta quæ à centro η, ad centrum θ, ducitur cadet in puncta β, &amp; δ, contactus, &amp; eſt recta β̅η̅θ̅δ̅. Maior eſt propoſitio undecima libri huius. Minor nota ex hypotheſi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_8" type="paragraph">
+          <l xml:id="line_page_91_8_1">Secundus. In omni circulo, rectæ à centro ad circumferentiam ductæ: ſunt inter ſe æquales. Eſt circuli αβγδ, centrum punctum η, à quo ad circumferentiam ſunt ductæ rectæ, β̅η̅, η̅δ̅. Ergo, Rectæ β̅η̅, η̅δ̅, ſunt inter ſe æquales. Maior eſt definitio circuli. Minor nota ex delineatione.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_9" type="paragraph">
+          <l xml:id="line_page_91_9_1">Tertius. Totum eſt maius ſua parte. Recta η̅δ̅, eſt tota: eiuſque pars eſt recta θ̅δ̅. Ergo, η̅δ̅, maior eſt recta θ̅δ̅. Maior eſt κοινὴ ἔννοια. Minor nota per ſe.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_10" type="paragraph">
+          <l xml:id="line_page_91_10_1">Quartus. Si prima magnitudo fuerit æqualis magnitudini ſecundæ: &amp; ſecunda maior quam tertia erit etiam prima maior quam tertia. Recta β̅η̅, eſt æqualis rectæ η̅δ̅: &amp; recta η̅δ̅, eſt maior recta θ̅δ̅. Ergo, Recta β̅η̅, etiam eſt maior recta θ̅δ̅. Maior eſt lemma. Minor eſt concluſio ſyllogiſmi ſecundi &amp; tertij.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_11" type="paragraph">
+          <l xml:id="line_page_91_11_1">Quintus. Si magnitudo prima, maior eſt magnitudine ſecunda: &amp; ſecunda maior quam tertia: erit etiam prima longe maior quam tertia. Recta β̅θ̅, eſt maior quam β̅η̅, quia totum maius ſua parte: &amp; recta β̅η̅, eſt maior quam θ̅δ̅. Ergo, Recta β̅θ̅ longe erit maior quam recta θ̅δ̅. Maior eſt lemma. Minor nota ex ſyllogiſmis præcedentibus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_12" type="paragraph">
+          <l xml:id="line_page_91_12_1">Sextus. In omni circulo, rectæ à centro ad circumferentiam ductæ: ſunt inter ſe æquales. Circuli εβζδ, centrum eſt punctum θ: à quo ad circumferentiam ductæ ſunt duæ rectæ β̅θ̅, θ̅δ̅. Ergo, β̅θ̅, &amp; θ̅δ̅, rectæ: ſunt inter ſe æquales. Maior eſt definitio circuli. Minor per ſe manifeſta ex delineatione.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_13" type="paragraph">
+          <l xml:id="line_page_91_13_1">Septimus. Si circulus αβγδ, circulum εβζδ, in pluribus punctis ut in β, &amp; δ, quam in uno tangit: tum recta β̅θ̅, quæ fuit demonſtrata eſſe maior recta θ̅δ̅: erit æqualis eidem rectæ θ̅δ̅. Sed hoc nequit fieri. Ergo, Neque circulus αβδγ, circulum εβζδ, tangit in pluribus quam in uno punctis: idque demonſtratum eſt ſi ſeſe mutuo intra tangant. ὁ διορισμός. Dico quod etiamſi extra ſeſe mutuo tangant: tamẽ non in pluribus quam uno puncto tangent. Ἔνστασις. Poteſt fieri ut in pluribus quã uno pũctis ſeſe mutuo tangant: ſicuti circulus αγν circulum αβδγ, tangit in punctis α, &amp; γ. ἡ κατασκευή. Ducatur recta α̅γ̅. ἡ ἀπόδειξις.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_14" type="paragraph">
+          <l xml:id="line_page_91_14_1">Octauus. Si in circuli alicuius circumferentia, ſumpta fuerint duo puncta recta quæ ea coniungit: cadit intra circulum. In duorum circulorum αβδγ, αγν, circumferentia utriuſque ſumpta ſunt duo puncta α, &amp; γ. Ergo, Recta quæ hæc duo puncta coniungit: cadet intra circulum αβδγ, &amp; circulum αγν. Maior eſt propoſitio ſecunda huius libri. Minor nota ex delineatione &amp; hypotheſi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_15" type="paragraph">
+          <l xml:id="line_page_91_15_1">Nonus. Si circulus αβδγ, circulum αγν, in pluribus quam in uno punctis tangit: tum in uno circulo ut αβδγ, pũcta α, &amp; γ, coniungẽs recta cadet intra, &amp; in circulo αγν, extra. Sed hoc nequit fieri: &amp; pugnat cum propoſitione ſecunda huius libri. Ergo, Neque etiam in pluribus quam uno punctis circuli ſeſe mutuo tangent. Maior eſt hypotheſis. Minor per ſe manifeſta. τὸ συμπέρασμα. Circulus igitur circulum non tãget in pluribus, quam uno punctis, ſiue intus ſiue extra tangat. ὅπερ ἔδει δεῖξαι.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_16" type="header2">
+          <l xml:id="line_page_91_16_1">PROPOSITIO XIIII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_17" type="subhead">
+          <l xml:id="line_page_91_17_1">Theorema.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_18" type="paragraph">
+          <l xml:id="line_page_91_18_1">
+            <hi rend="dropcap lines=3 style=plain">Ἐ</hi>Ν κύκλῳ, αἱ ἴσαι εὐθεῖαι· ἴσον ἀπέχουσιν ἀπὸ τοῦ κέντρου. καὶ αἱ ἴσον ἀπέχουσαι ἀπὸ τοῦ κέντρου· ἴσαι ἀλλήλαις εἰσίν.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_19" type="paragraph">
+          <l xml:id="line_page_91_19_1">In circulo, rectæ æquales: æqualiter à centro diſtant, &amp; quæ æqualis</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_20" type="signature">
+          <l xml:id="line_page_91_20_1">K ij</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

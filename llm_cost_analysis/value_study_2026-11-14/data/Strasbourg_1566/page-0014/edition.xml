@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ANALYSEIS GEOmetricæ sex librorum Euclidis. PRIMI ET QVINTI FACTAE À CHRISTIANO HERLINO: RELIQUAE VNÀ&#xA;CVM COMmentariis, &amp; Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio. CVM Indice Πορισ[lάτων καl λη[l[lάτων: item aliarum rerum atque uerborum memorabilium. PRO SCHOLA ARGENTINENSI.</title>
+            <title type="short">Analyseis geometricae sex librorum Euclidis</title>
+            <title type="translated" xml:lang="en">ANALYSIS OF THE GEOMETRIC Books of Euclid. THE FIRST AND FIFTH MADE BY CHRISTIAN HERLIN: THE REMAINING TOGETHER WITH COMMENTARIES, &amp; Brief Notes on the same six Geometric books: by Conrad Dasypodius. WITH AN INDEX OF Propositions and Lemmas: also of other memorable things and words. FOR THE STRASBOURG SCHOOL.</title>
+            <editor>Conrad Dasypodius</editor>
+            <editor>Christian Herlin</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Strasbourg</pubPlace>
+            <date when="1566">1566</date>
+            <publisher>Josias Rihel</publisher>
+            <p>Imprint: CVM Gratia &amp; Priuilegio Cæsareo ad annos octo. EX-CVDEBAT IOSIAS RIHELIVS. M.D.LXVI.</p>
+            <p xml:lang="en">Imprint translation: With the Grace &amp; Privilege of the Emperor for eight years. PRINTED BY JOSIAS RIHELIUS. 1566.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10139475</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/868388084/7/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Strasbourg_1566</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">The source of our facsi pdf is unknown (From De Risi drive)</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">greek, latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Analyseis_geometric%C3%A6_sex_librorum_Eucli/BGXs-wxO3aIC</note>
+            <note type="shelfmark[0].titlePageImg">Strasbourg_1566_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10139475</note>
+            <note type="shelfmark[1].copyright">No Copyright https://www.digitale-sammlungen.de/en/details/bsb10139475</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/868388084/7/-/</note>
+            <note type="shelfmark[2].titlePageImg">strasbourg_1566_tp_1g0w5z.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="14"></pb>
+      <div type="transcription" n="14">
+        <ab xml:id="transcription_anon_blk_page_14_1" type="paragraph">
+          <l xml:id="line_page_14_1_1">εἶδος πρὸς τὸ ἀπὸ τῆς δευτέρας: τὸ ὅμοιον καὶ ὁμοίως ἀναγραφόμενον.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_2" type="paragraph">
+          <l xml:id="line_page_14_2_1">Sic etiam in figuris quatuor laterum demonſtrabitur: quod ſint in dupla ratione laterum comproportionalium. ſed &amp; in triangulis fuit demonſtratum. quare uniuerſaliter ſimiles figuræ rectilineæ, ſunt inter ſe dupla in ratione laterũ comproportionalium. Alterũ πόρισμα. Quare &amp; uniuerſaliter manifeſtum eſt, ſi fuerint tres lineæ rectæ proportionales quod ut ſe habet prima: ad tertiam: ita ſe habet figura à prima deſcripta ad figuram à ſecunda deſcriptam, ſimilem &amp; ſimiliter deſcriptam. Propoſ. 20. lib. ſexti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_3" type="paragraph">
+          <l xml:id="line_page_14_3_1">Καὶ δῆλον, ὅτι ὡς τομεὺς πρὸς τομέα: οὕτως καὶ ἡ γωνία πρὸς τὴν γωνίαν.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_4" type="paragraph">
+          <l xml:id="line_page_14_4_1">Vnde manifeſtum, ut ſe habet ſector ad ſectorem: ſic ſe habet angulus ad angulum. Prop. 33. lib. ſexti.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_5" type="header2">
+          <l xml:id="line_page_14_5_1">LEMMATA QVIbus in his ſex libris utimur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_6" type="paragraph">
+          <l xml:id="line_page_14_6_1">
+            <hi rend="dropcap lines=3 style=plain">S</hi>I fuerit magnitudo prima æqualis magnitudini ſecundæ: &amp; ſecunda maior tertia: erit etiam prima maior tertia.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_7" type="paragraph">
+          <l xml:id="line_page_14_7_1">Si fuerit magnitudo prima maior ſecunda: ſecunda æqualis tertiæ: erit etiam prima maior tertia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_8" type="paragraph">
+          <l xml:id="line_page_14_8_1">Si fuerit magnitudo prima maior ſecunda: ſecunda uero maior tertia: erit etiam prima maior tertia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_9" type="paragraph">
+          <l xml:id="line_page_14_9_1">Quadrata linearum æqualium: inter ſe ſunt æqualia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_10" type="paragraph">
+          <l xml:id="line_page_14_10_1">Aequalium quadratorum: æqualia ſunt latera.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_11" type="paragraph">
+          <l xml:id="line_page_14_11_1">Rectangula rectis lineis æqualibus contenta: &amp; ipſa inter ſe ſunt æqualia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_12" type="paragraph">
+          <l xml:id="line_page_14_12_1">Quæ lineæ rectæ duæ: duabus lineis rectis ſunt æquales altera alteri: illæ æqualia conſtituunt rectangula. Vel,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_13" type="paragraph">
+          <l xml:id="line_page_14_13_1">Aequalium linearum rectarum: æqualia ſunt rectangula.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_14" type="paragraph">
+          <l xml:id="line_page_14_14_1">Si prima magnitudo fuerit æqualis ſecundæ: ſecunda uero dupla tertiæ: etiam prima dupla erit tertiæ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_15" type="paragraph">
+          <l xml:id="line_page_14_15_1">Quæ eiuſdem ſunt quadrupla: inter ſe ſunt æque multiplicia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_16" type="paragraph">
+          <l xml:id="line_page_14_16_1">Quæ eiuſdem ſunt æqualiter multiplicia: illa inter ſe ſunt æqualia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_17" type="paragraph">
+          <l xml:id="line_page_14_17_1">Omnis angulus rectilineus, æqualis dimidio anguli recti: &amp; ipſe dimidium recti eſt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_18" type="paragraph">
+          <l xml:id="line_page_14_18_1">Omnis angulus rectilineus æqualis angulo recto: &amp; ipſe rectus eſt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_19" type="paragraph">
+          <l xml:id="line_page_14_19_1">Magnitudines æquales, eiuſdem magnitudinis ſunt æqualiter multiplices.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_20" type="paragraph">
+          <l xml:id="line_page_14_20_1">Aequalium dimidia, inter ſe ſunt æqualia, ſic &amp; dupla &amp;c.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_21" type="paragraph">
+          <l xml:id="line_page_14_21_1">Si æquale addatur æquali: conſtituunt duplum alterutrius eorum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_22" type="paragraph">
+          <l xml:id="line_page_14_22_1">Si fuerit magnitudo prima minor ſecunda: ſecunda uero æqualis tertiæ: etiam prima minor erit tertia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_23" type="paragraph">
+          <l xml:id="line_page_14_23_1">Si prima fuerit æqualis ſecundæ: ſecunda dupla tertiæ: etiam prima dupla eſt tertiæ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_24" type="paragraph">
+          <l xml:id="line_page_14_24_1">Si prima fuerit æqualis ſecundæ: ſecunda minor tertia: etiam prima minor erit tertia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_25" type="paragraph">
+          <l xml:id="line_page_14_25_1">Quæ eiuſdem magnitudinis ſunt eadem pars: illa inter ſe ſunt æqualia.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_26" type="paragraph">
+          <l xml:id="line_page_14_26_1">Sunt &amp; quædam alia hinc inde, in his ſex libris: quæ tamen ſtudioſus lector, facile ex his intelligere poterit: ſiquidem &amp; hæ propoſitiones λημματικαὶ, medium locum tenent inter ipſa principia, &amp; propoſitiones quæ principia ſequuntur.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_14_27" type="catchword">
+          <l xml:id="line_page_14_27_1">Euclidis</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

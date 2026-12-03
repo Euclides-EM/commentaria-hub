@@ -1,0 +1,62 @@
+[
+  {
+    "key": "Oxford_1703:310",
+    "before": "χονται τῷ ὑπὸ τῶν ΑΓ, ΓΒ· λέγω ὅτι τῇ ΑΒ ἑτέρα οὐ προσαρμόσει μέση δυνάμει μόνον σύμμετρος",
+    "after": "χουσαι τῷ ὑπὸ τῶν ΑΓ, ΓΒ· λέγω ὅτι τῇ ΑΒ ἑτέρα οὐ προσαρμόσει μέση δυνάμει μόνον σύμμετρος",
+    "basis": "Reinspection of the original scan crop after checking alignment; visible ending is χουσαι; initial draft misread the ending."
+  },
+  {
+    "key": "Oxford_1703:599",
+    "before": "τερον αὐτῷ τὸ Ζ ἀρξάμενον ἀπὸ τοῦ Κ τὴν ΚΝΛ περιφέρειαν διαπορεύεται, καὶ ἀνατέλλει τὸ ΕΒΖ ἡμικύκλιον",
+    "after": "τρον αὐτῷ τὸ Ζ ἀρξάμενον ἀπὸ τοῦ Κ τὴν ΚΝΛ περιφέρειαν διαπορεύεται, καὶ ἀνατέλλει τὸ ΕΒΖ ἡμικύκλιον",
+    "basis": "Reinspection of the original scan crop after checking alignment; remove an epsilon mistakenly added to the clipped initial word fragment."
+  },
+  {
+    "key": "Oxford_1703:338",
+    "before": "ΑΕ, ΕΒ, ἐδέχθησαν τῶν ΓΖ, ΖΔ· ἀποτομὴ ἄρα ἐστὶν ἡ ΓΔ καὶ τῇ τάξει ἡ αὐτὴ τῇ ΑΒ· ὅπερ ἔδει δεῖξαι.",
+    "after": "ΑΕ, ΕΒ, οὐδετέρα τῶν ΓΖ, ΖΔ· ἀποτομὴ ἄρα ἐστὶν ἡ ΓΔ καὶ τῇ τάξει ἡ αὐτὴ τῇ ΑΒ· ὅπερ ἔδει δεῖξαι.",
+    "basis": "Reinspection of the original scan crop after checking alignment; initial draft misread the historical type; image and repeated preceding construction support οὐδετέρα. This remains an assistant reference, not expert ground truth."
+  },
+  {
+    "key": "Antwerp_1654:259",
+    "before": "DG normalẽ ad BD & parem BA, iunganturq; DA, GA, GB. Rectæ BD, DG æquantur BD, a BA; & anguli BDG, b DBA ſunt",
+    "after": "DG normalẽ ad BD & parem BA, iunganturq; DA, GA, GB. Rectę BD, DG æquãtur BD, a BA; & anguli BDG, b DBA ſũt",
+    "basis": "Reinspection of the original scan crop after checking alignment; preserve visible e/ogonek and abbreviation marks instead of expanding them."
+  },
+  {
+    "key": "Lyon_1603:4",
+    "before": "Cancelario Magnifico, BOREBYS TOPARCHÆ: Almæ Haſnienſis Academiæ, Conſeruatori ſummo, Domino ſuo reuerenter colendo.",
+    "after": "Cancelario Magnifico, BORREBYS TOPARCHÆ: Almæ Hafnienſis Academiæ, Conſervatori ſummo, Domino ſuo reverenter colendo.",
+    "basis": "Reinspection of the original scan crop after checking alignment; reinspect spaced name and f/v letterforms; initial reference had four reading errors."
+  },
+  {
+    "key": "Paris_1685:158",
+    "before": "angles, & que leurs côtez compris entre ces paralleles ſont égaux, ils feront mêmes angles dans des eſpaces paralel",
+    "after": "angles, & que leurs côtez compris entre ces paralelles ſont égaux, ils feront mêmes angles dans des eſpaces paralel",
+    "basis": "Reinspection of the original scan crop after checking alignment; preserve the visible spelling paralelles."
+  },
+  {
+    "key": "London_1570:191",
+    "before": "The 2. Theoreme. The 2. Proposition.",
+    "after": "The 2. Theoreme. The 3. Proposition.",
+    "basis": "Reinspection of the original scan crop after checking alignment; the printed proposition digit is 3, not the initial draft 2."
+  },
+  {
+    "key": "Paris_1566:404",
+    "before": "la igitur ALM APE AMP PMQ, & cætera huiuſmodi æqualia, æquiangula, & æquilatera erunt, per quartam & octauam primi. Cum autem circa ſingulas cubi rectas ſectas, bina conueniant trian",
+    "after": "la igitur ALM APF AMP PMQ, & cætera huiuſmodi æqualia, æquiangula, & æquilatera erunt, per quartam & octauam primi. Cum autem circa ſingulas cubi rectas ſectas, bina conueniant trian",
+    "basis": "Reinspection of the original scan crop after checking alignment; the scan label is APF; initial draft confused F with E."
+  },
+  {
+    "key": "Paris_1685:336",
+    "before": "auſſi connu, on a une ſomme préciſement égale au quarré de y, ainſi y ſera connu. Cette equation yy = bb + ¼ dd ſe peut re",
+    "after": "auſſi connu, on a une ſomme préciſement égale au quarré de y, ainſi y ſera connu.",
+    "basis": "Reinspection of the original scan crop after checking alignment; omit the equation line because the historical equality glyph needs separate adjudication; do not assume = versus ∝ is a true error."
+  },
+  {
+    "key": "Glasgow_1756:238",
+    "before": "bus igitur rectis lineis ABC, ABD commune ſegmentum eſt AB, quod fieri non poteſt a. Non igitur rectae &c. Q. E. D.",
+    "after": "bus igitur rectis lineis ABC, ABD commune ſegmentum eſt AB, quod fieri non poteſt. Non igitur rectae &c. Q. E. D.",
+    "basis": "Reinspection of the original scan crop after checking alignment; exclude the superscript marginal-note call from the main-text reference."
+  }
+]

@@ -1,0 +1,65 @@
+
+SCAN 24 probability
+BASELINE
+
+EDITION
+Quæ ſunt eiusdem dupla, inter ſe ſunt æqualia.
+Quæ eiusdem ſunt dimidia, inter ſe ſunt æqualia.
+Quæ applicata inter ſe conueniunt, ſunt æqualia.
+Totum eſt maius ſua parte.
+Omnes recti anguli inter ſe ſunt æquales.
+Cum in duas rectas, recta incidens linea, duos internos ex vna parte angulos, duobus rectis facit minores: productæ iſtæ duæ lineæ rectæ in infinitum, ex ea parte concurrunt, vbi ſunt illi duo anguli duobus rectis minores.
+Duæ lineæ rectæ figuram non faciunt.
+
+
+SCAN 92 probability
+BASELINE
+
+EDITION
+ribus δε, δζ ſint æqualia, alterum alteri latus αβ, lateri δε, & latus αγ, lateri δζ: ſed angulus βαγ ſit maior angulo εδζ.
+(Explicatio quæſiti.) Dico quod baſis βγ, baſi εζ ſit maior. (Delineatio.) Quoniam angulus βαγ maior eſt angulo εδζ. Statuatur ad lineam rectam εδ, & ad punctum in ea δ, angulus εδη æqualis angulo βαγ: & fiat alterutri linearum αγ, δζ æqualis linea recta δη, & ducantur lineæ rectæ ηε, ζη.
+(Demonſtratio.) Quoniam latus αβ, æquale eſt lateri δε, & latus αγ æquale eſt lateri δη: duo igitur latera βα, αγ, duobus lateribus εδ, δη ſunt æqualia, alterum alteri, & angulus βαγ, æqualis eſt angulo εδη. Ergo baſis βγ, baſi εη eſt æqualis. Item quoniam latus δη, eſt æquale lateri δζ: erit etiã angulus δζη, æqualis angulo δηζ, ergo angulus δζη maior eſt angulo εηζ, quare angulus εζη, longè maior eſt angulo εηζ. Cum etiam triangulus εζη, habeat angulum
+
+
+SCAN 163 probability
+BASELINE
+
+EDITION
+νον ἀναγράψαι. (Κατασκευὴ.) Ἠχθω τῇ αβ εὐθείᾳ, ἀπὸ τοῦ πρὸς αὐτῇ σημείου τοῦ α, πρὸς ὀρθὰς ἡ αγ, καὶ κείσθω τῇ αβ ἴση, ἡ αδ, καὶ διὰ μὲν τοῦ δ σημείου, τῇ αβ παράλληλος ἤχθω, ἡ δε, διὰ δὲ τοῦ β σημείου τῇ αδ παράλληλος ἤχθω, ἡ βε.
+(Ἀπόδειξις.) Παραλληλόγραμμον ἄρα ἐστὶ τὸ αδεβ, ἴση ἄρα ἐστὶν ἡ μὲν αβ τῇ δε, ἡ δὲ αδ, τῇ βε. ἀλλὰ καὶ ἡ αβ, τῇ αδ ἐστὶν ἴση. αἱ τέσσαρες ἄρα αἱ βα, αδ, δε, βε, ἴσαι ἀλλήλαις εἰσὶν, ἰσόπλευρον ἄρα ἐστὶ τὸ αδεβ παραλληλόγραμμον. (Διορισμὸς δεύτερος.) Λέγω δὴ ὅτι καὶ ὀρθογώνιον. (Ἀπόδειξις.) Ἐπεὶ γὰρ εἰς παραλλήλους τὰς αβ, δε εὐθεῖα ἐνέπεσεν ἡ αδ, αἱ ἄρα ὑπὸ βαδ, αδε γωνίαι, δυσὶν ὀρθαῖς ἴσαι εἰσίν. ὀρθὴ δὲ ἡ ὑπὸ βαδ, ὀρθὴ ἄρα καὶ ἡ ὑπὸ αδε. τῶν δὲ παραλληλογράμμων χωρίων αἱ ἀπ’ ἐναντίον πλευραί τε καὶ γωνίαι, ἴσαι ἀλλήλαις εἰσίν. ὀρθὴ ἄρα καὶ ἑκατέρα τῶν ἀπεναντίων τῶν ὑ-
+
+
+SCAN 166 probability
+BASELINE
+
+EDITION
+oppoſitorum αβε, εδα eſt rectus: ideoq́; αδεβ parallelogrammon, eſt rectangulum, ſed & æquilaterum eſſe fuit demonſtratum. (Concluſio.) Quare αδεβ figura, eſt quadratũ: & eſt deſcriptum à linea recta data αβ. id quod erat faciendum.
+Propoſitio quadrageſima ſeptima. Theorema.
+IN triangulis rectangulis, quadratum lateris angulum rectum ſubtendentis, eſt æquale quadratis laterum, rectum angulum continentium.
+(Explicatio dati.) Sit triangulus rectangulus αβγ, habens angulum βαγ rectum. (Explicatio quæſiti.) dico quod quadratum lateris βγ, ſit æquale quadratis laterum βα, αγ. (Delineatio.) Deſcribatur à linea βγ, quadratum βδεγ: & à linea βα quadratum βη. Præterea à linea αγ quadratum γθ. Ducatur etiam per punctum α, alterutri linearum βδ, γε æquidistans recta linea αλ. demiq́; ducantur duæ lineæ rectæ αδ, ζγ. (De-
+
+
+SCAN 17 confidence_unavailable_challenge
+BASELINE
+
+EDITION
+Ἀμβλεῖα γωνία ἐστὶν, ἡ μείζων ὀρθῆς.
+Ὀξεῖα δὲ ἡ ἐλάττων ὀρθῆς.
+Ὅρος ἐστὶν, ὅ τινός ἐστι πέρας.
+Σχῆμα ἐστὶ, τὸ ὑπό τινος, ἢ τινῶν ὅρων περιεχόμενον.
+Κύκλος ἐστὶ, σχῆμα ἐπίπεδον, ὑπὸ μιᾶς γραμμῆς περιεχόμενον, ἣ καλεῖται περιφέρεια, πρὸς ἣν ἀφ᾽ ἑνὸς σημείου τῶν ἐντὸς τοῦ σχήματος κειμένων, πᾶσαι αἱ προσπίπτουσαι εὐθεῖαι, ἴσαι ἀλλήλαις εἰσί.
+Κέντρον δὲ, τοῦ κύκλου τὸ σημεῖον καλεῖται.
+Διάμετρος δὲ τοῦ κύκλου ἐστὶν, εὐθεῖά τις διὰ τοῦ κέντρου ἠγμένη, καὶ περατουμένη ἐφ᾽ ἑκάτερα μέρη ὑπὸ τῆς τοῦ κύκλου περιφερείας, ἥτις, καὶ δίχα τέμνει τὸν κύκλον.
+Ἡμικύκλιον δέ ἐστι, τὸ περιεχόμενον σχῆμα ὑπό τε τῆς διαμέτρου, καὶ τῆς ἀπολαμβανομένης ὑπ᾽ αὐτῆς τῆς τοῦ κύκλου περιφερείας.
+Τμήματα κύκλου ἐστὶ, τὸ περιεχόμενον ὑπό τε εὐθείας, καὶ κύκλου περιφερείας.
+Εὐθύγραμμα σχήματα ἐστὶ, τὰ ὑπὸ εὐθειῶν περιεχόμενα.
+
+
+SCAN 43 confidence_unavailable_challenge
+BASELINE
+
+EDITION
+τὸ δβγ, γωνίᾳ τῇ ὑπὸ αγβ ἐστὶν ἴση, βάσις ἄρα ἡ δγ, βάσει τῇ αβ ἴση ἐστίν. καὶ τὸ αβγ τρίγωνον, τῷ δγβ τριγώνῳ ἴσον ἔσται. τῷ ἐλάσσονι τὸ μεῖζον. ὅπερ ἄτοπον, οὐκ ἄρα ἄνισος ἐστὶν ἡ αβ, τῇ αγ· ἴση ἄρα. (Συμπέρασμα.) Ἐὰν ἄρα τριγώνου αἱ δύο γωνίαι ἴσαι ἀλλήλαις ὦσι, καὶ αἱ ὑπὸ τὰς ἴσας γωνίας ὑποτείνουσαι πλευραὶ, ἴσαι ἀλλήλαις ἔσονται. ὅπερ ἔδει δεῖξαι.
+Πρότασις ζ. Θεώρημα.
+Ἐπὶ τῆς αὐτῆς εὐθείας δύο ταῖς αὐταῖς εὐθείαις, ἄλλαι δύο εὐθεῖαι ἴσαι ἑκατέρα ἑκατέρᾳ οὐ συσταθήσονται, πρὸς ἄλλῳ, ϗ ἄλλῳ σημείῳ, ἐπὶ τὰ αὐτὰ μέρη, τὰ αὐτὰ πέρατα ἔχουσαι ταῖς ἐξ ἀρχῆς εὐθείαις.
+Ἔκθεσις.) Εἰ γὰρ δυνατὸν, ἐπὶ τῆς αὐτῆς εὐθείας τῆς αβ, δύο ταῖς αὐταῖς εὐθείαις ταῖς αγ, γβ, ἄλλαι δύο εὐθεῖαι, αἱ αδ, δβ, ἴσαι ἑκατέρα ἑκατέρᾳ συνεστάτωσαν, πρὸς ἄλλῳ, καὶ ἄλλῳ ση-

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LES&#xA;ELEMENS&#xA;DE&#xA;GEOMETRIE&#xA;OU&#xA;DE LA MESURE&#xA;DU CORPS.&#xA;Qui comprennent tout ce qu’Euclide, en a enseigné: Les plus belles propositions d’Archimede &amp; l’Analyse.&#xA;Par le R. P. BERNARD LAMY,&#xA;Prêtre de l’Oratoire.</title>
+            <title type="short">Les elemens de geometrie</title>
+            <title type="translated" xml:lang="en">THE&#xA;ELEMENTS&#xA;OF&#xA;GEOMETRY&#xA;OR&#xA;OF THE MEASUREMENT&#xA;OF THE BODY.&#xA;Which include all that Euclid has taught: The most beautiful propositions of Archimedes &amp; the Analysis.&#xA;By R. P. BERNARD LAMY,&#xA;Priest of the Oratory.</title>
+            <editor>Bernard Lamy</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1685">1685</date>
+            <publisher>André Pralard</publisher>
+            <p>Imprint: A PARIS ;&#xA;Chez ANDRE PRALARD, ruë S. Jacques,&#xA;à l’Occasion.&#xA;M. DC. LXXXV.&#xA;AVEC PRIVILEGE DU ROY.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS;&#xA;At ANDRE PRALARD&#39;s, St. Jacques Street,&#xA;at the Occasion.&#xA;M. DC. LXXXV.&#xA;WITH THE KING&#39;S PRIVILEGE.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1685</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, axiomatics_16, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1685_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</note>
+            <note type="shelfmark[1].titlePageImg">paris_1685_tp_b24cd2.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="158"></pb>
+      <div type="transcription" n="158">
+        <ab xml:id="transcription_anon_blk_page_158_1" type="page-number">
+          <l xml:id="line_page_158_1_1">130</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_2" type="running-title">
+          <l xml:id="line_page_158_2_1">ELEMENS DE GEOMETRIE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_3" type="paragraph">
+          <l xml:id="line_page_158_3_1">figures regulieres ſont celles dont tous les côtez &amp; tous les angles ſont égaux ; ſoient donc X &amp; Z deux figures regulieres de même nom, que je ſuppoſe exagones ; ayant mené des lignes paralelles qui renferment les côtez de ces figures : puiſque par l&#39;hipotheſe ces deux figures ont mêmes angles, &amp; que leurs côtez compris entre ces paralelles ſont égaux, ils feront mêmes angles dans des eſpaces paralelles égaux, par conſequent par le Th. 3, § 1 ſup. ils ont même raiſon entre eux, ainſi ces deux figures par la definition precedante ſont ſemblables, ce qu&#39;il faloit prouver.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_4" type="figure">
+          <l xml:id="line_page_158_4_1">two hexagons labelled X and Z with dotted parallel lines enclosing their sides</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_5" type="header2">
+          <l xml:id="line_page_158_5_1">Theorême ſecond.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_6" type="paragraph">
+          <l xml:id="line_page_158_6_1">Les circuits de deux figures ſemblables ſont entr&#39;eux en même raiſon que leurs côtez omologues.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_158_7" type="paragraph">
+          <l xml:id="line_page_158_7_1">Selon la defin. precedante ces deux figures ont mêmes angles, ainſi leurs côtez ſeront en même raiſon chacun à ſon omologue; partant ſelon la Propoſ. 24, L. 3 Gr. la ſomme de tous les côtez de l&#39;une, c&#39;eſt à dire, le circuit ſera à la ſomme de tous les cotez, ou au circuit de l&#39;autre, comme chaque côté de l&#39;une eſt à cha-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>
