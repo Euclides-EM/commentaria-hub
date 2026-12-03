@@ -1,0 +1,4 @@
+ocrflow/backups/*.db -diff
+
+# Frozen research inputs must retain their recorded SHA-256 bytes.
+llm_cost_analysis/report_2026-11-14/inputs/*.csv -text
