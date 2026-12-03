@@ -1,0 +1,79 @@
+[
+  {
+    "edition": "Basel_1537",
+    "provider": "Fable",
+    "tier": "raw",
+    "languages": "Latin",
+    "windows": 4,
+    "pages": 4,
+    "editions": 1,
+    "characters": 418,
+    "edits": 0
+  },
+  {
+    "edition": "Lyon_1603",
+    "provider": "OpenAI",
+    "tier": "raw",
+    "languages": "Latin",
+    "windows": 3,
+    "pages": 3,
+    "editions": 1,
+    "characters": 230,
+    "edits": 0
+  },
+  {
+    "edition": "Paris_1685",
+    "provider": "Fable",
+    "tier": "first import",
+    "languages": "French",
+    "windows": 4,
+    "pages": 4,
+    "editions": 1,
+    "characters": 340,
+    "edits": 0
+  },
+  {
+    "edition": "Paris_1794",
+    "provider": "OpenAI",
+    "tier": "raw",
+    "languages": "French",
+    "windows": 3,
+    "pages": 3,
+    "editions": 1,
+    "characters": 339,
+    "edits": 0
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "provider": "OpenAI",
+    "tier": "first import",
+    "languages": "French, Greek, Latin",
+    "windows": 7,
+    "pages": 4,
+    "editions": 1,
+    "characters": 608,
+    "edits": 0
+  },
+  {
+    "edition": "Seville_1576",
+    "provider": "Fable",
+    "tier": "raw",
+    "languages": "Spanish",
+    "windows": 4,
+    "pages": 4,
+    "editions": 1,
+    "characters": 427,
+    "edits": 0
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "provider": "OpenAI",
+    "tier": "first import",
+    "languages": "Greek, Latin",
+    "windows": 4,
+    "pages": 4,
+    "editions": 1,
+    "characters": 336,
+    "edits": 1
+  }
+]

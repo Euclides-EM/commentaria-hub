@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ann_gs583c",
+    "created_at": "2026-09-09T11:20:16.139700977+02:00",
+    "updated_at": "2026-09-09T11:20:16.139700977+02:00",
+    "name": "Base",
+    "pages": "1-396",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_j0l55w",
+    "applied_rules": null,
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

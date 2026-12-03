@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ann_zuwo6u",
+    "created_at": "2026-10-09T08:28:17.785044462+02:00",
+    "updated_at": "2026-10-09T14:25:58.020370274+02:00",
+    "name": "Base",
+    "pages": "1-882",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_w5j2g1",
+    "applied_rules": [
+      {
+        "type": "slice_pages",
+        "applicable_stages": [
+          "raw",
+          "zone_segmentation",
+          "text_line_segmentation",
+          "ocr"
+        ],
+        "pages": "1-882"
+      }
+    ],
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

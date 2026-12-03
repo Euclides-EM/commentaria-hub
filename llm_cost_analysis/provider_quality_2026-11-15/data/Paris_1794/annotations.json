@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ann_b5lg7w",
+    "created_at": "2026-09-06T09:59:58.754631285+02:00",
+    "updated_at": "2026-09-06T09:59:58.754631285+02:00",
+    "name": "Base",
+    "pages": "1-419",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_fcnxho",
+    "applied_rules": null,
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  },
+  {
+    "id": "ann_ju7a5q",
+    "created_at": "2026-09-06T20:39:48.793703327+02:00",
+    "updated_at": "2026-09-06T21:37:53.409349236+02:00",
+    "name": "Seg",
+    "pages": "1-419",
+    "segmented": true,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_fcnxho",
+    "applied_rules": [
+      {
+        "type": "model_detect",
+        "applicable_stages": [
+          "raw"
+        ],
+        "model": "mod_mod8_rp7wo8",
+        "model_type": "segment",
+        "use_gpu_farm": true,
+        "manual_run": false
+      },
+      {
+        "type": "remove_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "MainZone-P--Italics",
+          "MainZone-P--Enunciation",
+          "MainZone-P"
+        ]
+      },
+      {
+        "type": "rename_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "renames": {
+          "DropCapitalZone-Plane": "DropCapitalZone-Plain"
+        }
+      },
+      {
+        "type": "remove_overlap",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "CatchWord",
+          "DigitizationArtefactZone",
+          "DropCapitalZone",
+          "DropCapitalZone-Plain",
+          "GraphicZone-Decoration",
+          "GraphicZone-Diagram",
+          "GraphicZone-Table",
+          "MainZone",
+          "MainZone-Head--Book",
+          "MainZone-Head--Section",
+          "MarginTextZone-RomanNumerals",
+          "NumberingZone",
+          "QuireMarksZone",
+          "RunningTitleZone",
+          "MarginTextZone"
+        ],
+        "precision": 1000
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "RunningTitleZone",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "recategorize_by_alignment",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "original_category": "MainZone-Head--Section",
+        "target_category": "RunningTitleZone",
+        "relative_to": {
+          "category": "NumberingZone",
+          "alignment": "horizontal"
+        },
+        "tolerance_px": 2
+      },
+      {
+        "type": "limit_category_zones",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "category": "RunningTitleZone",
+        "max_count": 1,
+        "keep_position": "top"
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Diagram",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Decoration",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "MainZone-Head--Book",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      }
+    ],
+    "origin_annotation_id": "ann_b5lg7w",
+    "pipeline_stage": "zone_segmentation",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  },
+  {
+    "id": "ann_04k5w4",
+    "created_at": "2026-09-06T21:38:52.620379885+02:00",
+    "updated_at": "2026-09-06T22:43:12.2893043+02:00",
+    "name": "LineDetect",
+    "pages": "1-419",
+    "segmented": true,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": true,
+    "hidden": false,
+    "dataset_id": "ds_fcnxho",
+    "applied_rules": [
+      {
+        "type": "model_detect",
+        "applicable_stages": [
+          "raw"
+        ],
+        "model": "mod_mod8_rp7wo8",
+        "model_type": "segment",
+        "use_gpu_farm": true,
+        "manual_run": false
+      },
+      {
+        "type": "remove_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "MainZone-P--Italics",
+          "MainZone-P--Enunciation",
+          "MainZone-P"
+        ]
+      },
+      {
+        "type": "rename_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "renames": {
+          "DropCapitalZone-Plane": "DropCapitalZone-Plain"
+        }
+      },
+      {
+        "type": "remove_overlap",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "CatchWord",
+          "DigitizationArtefactZone",
+          "DropCapitalZone",
+          "DropCapitalZone-Plain",
+          "GraphicZone-Decoration",
+          "GraphicZone-Diagram",
+          "GraphicZone-Table",
+          "MainZone",
+          "MainZone-Head--Book",
+          "MainZone-Head--Section",
+          "MarginTextZone-RomanNumerals",
+          "NumberingZone",
+          "QuireMarksZone",
+          "RunningTitleZone",
+          "MarginTextZone"
+        ],
+        "precision": 1000
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "RunningTitleZone",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "recategorize_by_alignment",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "original_category": "MainZone-Head--Section",
+        "target_category": "RunningTitleZone",
+        "relative_to": {
+          "category": "NumberingZone",
+          "alignment": "horizontal"
+        },
+        "tolerance_px": 2
+      },
+      {
+        "type": "limit_category_zones",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "category": "RunningTitleZone",
+        "max_count": 1,
+        "keep_position": "top"
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Diagram",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Decoration",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "MainZone-Head--Book",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "lines_detect",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "include_categories": [
+          "MainZone",
+          "MarginTextZone",
+          "DropCapitalZone-Plain"
+        ],
+        "ignore_categories": [
+          "CatchWord",
+          "DigitizationArtefactZone",
+          "DropCapitalZone",
+          "GraphicZone-Decoration",
+          "GraphicZone-Diagram",
+          "GraphicZone-Table",
+          "NumberingZone",
+          "QuireMarksZone",
+          "RunningTitleZone"
+        ],
+        "use_gpu_farm": true,
+        "manual_run": false
+      },
+      {
+        "type": "reassign_text_lines_by_tolerance",
+        "applicable_stages": [
+          "text_line_segmentation"
+        ],
+        "from_category": "MainZone",
+        "to_category": "MainZone-Head--Book",
+        "precision_px": 5,
+        "min_overlap": 0.6
+      },
+      {
+        "type": "reassign_text_lines_by_tolerance",
+        "applicable_stages": [
+          "text_line_segmentation"
+        ],
+        "from_category": "MainZone",
+        "to_category": "MainZone-Head--Section",
+        "precision_px": 5,
+        "min_overlap": 0.85
+      }
+    ],
+    "origin_annotation_id": "ann_ju7a5q",
+    "pipeline_stage": "text_line_segmentation",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  },
+  {
+    "id": "ann_1eeww1",
+    "created_at": "2026-09-06T23:08:03.062426168+02:00",
+    "updated_at": "2026-09-06T23:43:14.71070925+02:00",
+    "name": "OCR",
+    "pages": "1-419",
+    "segmented": true,
+    "ground_truth": false,
+    "ocred": true,
+    "lines_detected": true,
+    "hidden": false,
+    "dataset_id": "ds_fcnxho",
+    "applied_rules": [
+      {
+        "type": "model_detect",
+        "applicable_stages": [
+          "raw"
+        ],
+        "model": "mod_mod8_rp7wo8",
+        "model_type": "segment",
+        "use_gpu_farm": true,
+        "manual_run": false
+      },
+      {
+        "type": "remove_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "MainZone-P--Italics",
+          "MainZone-P--Enunciation",
+          "MainZone-P"
+        ]
+      },
+      {
+        "type": "rename_categories",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "renames": {
+          "DropCapitalZone-Plane": "DropCapitalZone-Plain"
+        }
+      },
+      {
+        "type": "remove_overlap",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "categories": [
+          "CatchWord",
+          "DigitizationArtefactZone",
+          "DropCapitalZone",
+          "DropCapitalZone-Plain",
+          "GraphicZone-Decoration",
+          "GraphicZone-Diagram",
+          "GraphicZone-Table",
+          "MainZone",
+          "MainZone-Head--Book",
+          "MainZone-Head--Section",
+          "MarginTextZone-RomanNumerals",
+          "NumberingZone",
+          "QuireMarksZone",
+          "RunningTitleZone",
+          "MarginTextZone"
+        ],
+        "precision": 1000
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "RunningTitleZone",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "recategorize_by_alignment",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "original_category": "MainZone-Head--Section",
+        "target_category": "RunningTitleZone",
+        "relative_to": {
+          "category": "NumberingZone",
+          "alignment": "horizontal"
+        },
+        "tolerance_px": 2
+      },
+      {
+        "type": "limit_category_zones",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "category": "RunningTitleZone",
+        "max_count": 1,
+        "keep_position": "top"
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Diagram",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "DropCapitalZone",
+        "suppressed_category": "GraphicZone-Decoration",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "resolve_overlap_with_priority",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "dominant_category": "MainZone-Head--Book",
+        "suppressed_category": "MainZone-Head--Section",
+        "min_overlap": 0.8
+      },
+      {
+        "type": "lines_detect",
+        "applicable_stages": [
+          "zone_segmentation"
+        ],
+        "include_categories": [
+          "MainZone",
+          "MarginTextZone",
+          "DropCapitalZone-Plain"
+        ],
+        "ignore_categories": [
+          "CatchWord",
+          "DigitizationArtefactZone",
+          "DropCapitalZone",
+          "GraphicZone-Decoration",
+          "GraphicZone-Diagram",
+          "GraphicZone-Table",
+          "NumberingZone",
+          "QuireMarksZone",
+          "RunningTitleZone"
+        ],
+        "use_gpu_farm": true,
+        "manual_run": false
+      },
+      {
+        "type": "reassign_text_lines_by_tolerance",
+        "applicable_stages": [
+          "text_line_segmentation"
+        ],
+        "from_category": "MainZone",
+        "to_category": "MainZone-Head--Book",
+        "precision_px": 5,
+        "min_overlap": 0.6
+      },
+      {
+        "type": "reassign_text_lines_by_tolerance",
+        "applicable_stages": [
+          "text_line_segmentation"
+        ],
+        "from_category": "MainZone",
+        "to_category": "MainZone-Head--Section",
+        "precision_px": 5,
+        "min_overlap": 0.85
+      },
+      {
+        "type": "model_detect",
+        "applicable_stages": [
+          "text_line_segmentation"
+        ],
+        "model": "mod_mod_1598_1615_finetuned_gallicorpor_12042026_hqhhq4",
+        "model_type": "text",
+        "use_gpu_farm": true,
+        "manual_run": false
+      }
+    ],
+    "origin_annotation_id": "ann_04k5w4",
+    "pipeline_stage": "ocr",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

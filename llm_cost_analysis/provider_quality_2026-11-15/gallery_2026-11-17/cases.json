@@ -1,0 +1,1209 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 77,
+    "screening_rank": 1,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/77?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0077.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0077.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First top calculation, both named columns",
+    "review_status": "Human-confirmed scoped failure",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0077.png",
+    "crop_box": [
+      0,
+      144,
+      1322,
+      756
+    ],
+    "id": "Q01",
+    "provisional_assessment": "Fail",
+    "assessment_basis": "User E confirms loss of intermediate working, despite correct final value. Separate named calculation streams are detected, but retained results do not compensate for missing working.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 77,
+      "kind": "parallel calculations",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "Separate named calculations for triangle DBE and triangle CDE/DCE",
+        "Left calculation remains associated with DBE",
+        "Right calculation and its intermediate side computations remain associated with CDE/DCE"
+      ],
+      "uncertain": [
+        "Full exact fractional values require specialist validation"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "46ab0596d92f41fbc41ca9fb46641ef3457f8c8f8aff7c561307a8dcbcbf5fa0",
+    "artifact_sha256": "85b59506be0350503124487f081c632ad66235932de43fde3c31e14aa7a27bdf",
+    "ocr_candidates": [
+      {
+        "id": "ann_d0ffde",
+        "name": "OCR",
+        "created_at": "2026-10-01T11:20:07.1757199+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_d0ffde",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/annotations/ann_d0ffde/tei/77?image_variant=preview",
+    "ocr_text": "Ttiang. CDE.\n7\n4\n-—\nV8\n—\n1\n1\n—\n1172\n1\nV312)\n2\n2\narea DBE.\n45; area DCE.\n\nPROP. II1.\n\nSit AB 7 Q:ACOC: BCS G. Cum ergout\nBA ad ACita BD ad DC est, sed BA ad AC\nratio subsuperbipartiens septimas est, ergo BD\n★( 5 (D) erit, D C vero 4 G) 5 O. Vel ut BA,\nAC simul ad BA, ita BC ad BD, 5 (e) 5 (D).\n\n18. Quinri\n\nqua de BC ablata, erit DC4 O 5 O ut antea.\nQuia omnia ABC trianguli latera dantur, ergo & anguli, B nempe\n63 Grad. 6 Min. C. 57 Gr. 31.Min. Sed notis duobus lateribus Tut BA 7\nBD;! vel AC9 DC4! I cum uno angulo Cut B vel C iam inven¬\ntis ]anguli BAD, DA C invenientur, quilibet 29.Gr. 41. Min. 30.Sec.\nV\nROP.\nSit ACSOBC 6́ O ergo BA I0 O erit. Sit\n\n47. Primi.\n\nDE 4(: quare BE 3 Io) erit & DE 5 O. Sed\nAC ad DB ratio dupla est, & CB ad BE du¬\npla quoque erit. Sic & AB ad DE, ratio, du¬\npla est.\nA erit 36.Grad. 53. Min. æqualis D, & B 53. Grad.\n7.Min. æqualis E.",
+    "ocr_snapshot": "ocr/Q01.xml"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 31,
+    "screening_rank": 2,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/31?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0031.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0031.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Lower calculation and adjacent prose",
+    "review_status": "User H confirms an intermediate mathematical value is wrong",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0031.png",
+    "crop_box": [
+      0,
+      1044,
+      1316,
+      1692
+    ],
+    "id": "Q02",
+    "provisional_assessment": "Fail",
+    "assessment_basis": "The owner judges 4018612 ½ unfaithful to the displayed printed line. This establishes a material error in the target even though other values/columns may agree.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 31,
+      "kind": "stacked radical calculations",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "The displayed Quadrati sunt pair is followed by a Summa block",
+        "The Summa line contains 8039 with fraction 1/16, and a subtraction of 83 with fraction 3/4",
+        "Independent numerical working columns to its right remain distinguishable from that Summa expression"
+      ],
+      "uncertain": [
+        "Historical nested-radical scope requires specialist validation"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b48dc3694c6f48a9bc41e00cff0c3ee2af0ca6738bbd43e96d6d07933541d9a6",
+    "artifact_sha256": "481665bd6a8e0900c27e5a84bb45b8d0d6ed8744818e6ec2c4c12e6a88c7a646",
+    "ocr_candidates": [
+      {
+        "id": "ann_d0ffde",
+        "name": "OCR",
+        "created_at": "2026-10-01T11:20:07.1757199+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_d0ffde",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/annotations/ann_d0ffde/tei/31?image_variant=preview",
+    "ocr_text": "PROP. 111.\n\nDivisus sit quicunque numerus,ut ro in partes\nquascunque duas, ut 8 & 2: dico numerum\n80 ex io in 8 productum, æqualem esse 16,\nqui ex 8 in 2 producitur, una cum 64 qua¬\ndrato prioris partis 8, ut perspicuum est. Pari\nratione erit numerus 20, natus ex 10 in 2\næqualis numcro 1o ex 2 in 8 procreato, simul cum, 4 qua¬\ndrato prædicti numeri 2: quod res ipsa indicat.\n\nPROP. IV.\n\nSumatur numerus 1o, divisus utcunque in 7\n& 3. Manifestum est ro0 quadratum totius,\næquari 49 & 9 quadratis partium 7 & 3 una\ncum 21 numero, qui ex 7 in 3 ductu oritur,\nbis sumpto. Nam 49, 9, 21,21 compositi, effi¬\nciunt 100: tantum est quadratum 1o numeri.\nEx hoc theoremate surdorum Addito defluxit, cuius hic est\nCanon.\nProducti quadratorum lateri bis sumpto, summà quadra\ntorum apposità, collecti Radix quadrata, summam exhibet\ndati surdi. Addendi surdi dentur ut V. V ano - 20 binomium\ncum V. V 4784 \"- 63 ! binomio, Summâ erit V. V 2E1\"¬\n8i: praxis sequitur.\n478.\nQuadrati\nV4784 63 :\n4784\nV\nsunt.\n420\n420 - 20\n420\n–—.\n2009306,\nSumma.\nV 8039\" 83 4\n5204\"\n\nV 8039\n41\nS93r21s\n81315\n2",
+    "ocr_snapshot": "ocr/Q02.xml"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 69,
+    "screening_rank": 4,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/69?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0069.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0069.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First top numeric table and its explanatory prose",
+    "review_status": "User J accepts the bottom two table rows; first two rows remain provisional",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0069.png",
+    "crop_box": [
+      0,
+      90,
+      1317,
+      540
+    ],
+    "id": "Q03",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The 4×4 label/value pairs agree with the provisional image reference; the first G6 cell is faint. Table text is separate from the explanatory prose. Owner J confirms the eight label/value pairs in the bottom two rows only.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 69,
+      "kind": "numeric table",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_rows": [
+        [
+          "G",
+          6,
+          "A",
+          18,
+          "C",
+          6,
+          "E",
+          12
+        ],
+        [
+          "H",
+          4,
+          "B",
+          12,
+          "D",
+          4,
+          "F",
+          8
+        ],
+        [
+          "G",
+          14,
+          "A",
+          35,
+          "C",
+          7,
+          "E",
+          21
+        ],
+        [
+          "H",
+          10,
+          "B",
+          25,
+          "D",
+          5,
+          "F",
+          15
+        ]
+      ],
+      "expected": [
+        "Explanatory prose about E,F and G,H is a separate text block, not table cells"
+      ],
+      "uncertain": [
+        "First G6 cell is faint"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "52f7394310cc627828200dc194c06d9d7c8aa93ba49f7ce25dcbe8a311e3358a",
+    "artifact_sha256": "de27c79fcf6409e8cd5894594db22c02caeac9513393433b9b84ebc46f57e084",
+    "ocr_candidates": [
+      {
+        "id": "ann_d0ffde",
+        "name": "OCR",
+        "created_at": "2026-10-01T11:20:07.1757199+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_d0ffde",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/annotations/ann_d0ffde/tei/69?image_variant=preview",
+    "ocr_text": "E, F, eorundem C, D, æquemul¬\ntiplices: Reliqui GH; aut sunt æ¬\nquales eisdem C, D, ut in primo\nexemplo, aut eorundem aquemultipli¬\nces ut in altero videre est.\n\nP. VII.\n\nCum A sit B æqualis, habebit A ad C,\nut hic poniter ] rationem triplam supertri¬\npartientem quartas, & candem B ad C. Et Cad A rationem\nhabebit subiriplam supertripartionem quartas, ut quoque ad P.\n\nP.\nVIII\n\nSit A maior numerus, B minor, tertius\nquilibet C. Notum est rationem A ad C\nmaiorem esse Cutpote quadrudam in primo\nexemplo, & subsesquitertiam in secundo\nratione Bad C Cuempe dupla in primo, & subdupla in secundo:\ncum denominatores rationum maiores sint. 4 enim» maior est, & 1!\nmaior!. Notum quoque est è converso, rationem C ad B Cutpote\nsubduplam in primo & duplam in altero, ] maiorem esse ratione Cad\nA (nempe subquadrupla in priore, & sesquitertia in posteriore: cum\nvationum denominatores maiores sint. Est enim! maior quam, & 2\naaior quam I?.\n\nOP. IX.\n\nHec conuertit utramque septimæ propositionis partem.\n\nPROP. X.\n\nHæc totam octauam convertit.",
+    "ocr_snapshot": "ocr/Q03.xml"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 67,
+    "screening_rank": 8,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/67?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0067.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0067.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First numeric table and explanatory prose",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0067.png",
+    "crop_box": [
+      0,
+      270,
+      1320,
+      792
+    ],
+    "id": "Q04",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Both 4-cell rows preserve their eight label/value pairs; proposition prose continues logically after the table.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 67,
+      "kind": "numeric table with wrapping prose",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_rows": [
+        [
+          "A",
+          4,
+          "B",
+          2,
+          "E",
+          10,
+          "AE",
+          14
+        ],
+        [
+          "C",
+          6,
+          "D",
+          3,
+          "F",
+          15,
+          "CF",
+          21
+        ]
+      ],
+      "expected": [
+        "Proposition II prose begins to the table's right and continues underneath it in one logical sentence",
+        "Labels and values remain attached to the proper table cells"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "a5c49231dc5bd04e85c88551f6259c535126d640900feec4760c3b494b8da3a3",
+    "artifact_sha256": "556b88844d492719f596a10b9e3741bc5286b4a21d10100fe821f7fe6159009d",
+    "ocr_candidates": [
+      {
+        "id": "ann_d0ffde",
+        "name": "OCR",
+        "created_at": "2026-10-01T11:20:07.1757199+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_d0ffde",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/annotations/ann_d0ffde/tei/67?image_variant=preview",
+    "ocr_text": "tam sunt multiplices numerorum ABC simul sumptorum, quam\nest multiplex D ipsius A, vel E ipsius B, vel F ipsius C. Reci¬\npit enim, o novenarium quater, quoties & 8 binarium.\n\nPROP. 11.\n\nSit primus numerus A tam multi¬\nplex secundi B, quam est Ctertius,\nmultiplex quarti D, hoc est utrum¬\nque uterque bis contineat. Sit etiam\nquintæs E tam maltĩplex secundi B, quam est F sextus ipsius\nquinti ID, id est uterque utrumque quinquies recipiat. Primus &\nquintus compositi, toties secundum continebunt, quoties sextus &\ntertius aaditi, quartum. 14 namque in se 2 recipit septies, toties\n& 21 tria.\n\nIII.\nP.\n\nPrimus numerus A tam sit multiplex secun¬\ndi B, quam tertius C quarti D, nterque\nutrumque ter contineat. Primo & tertio\nequemultiplicibus E, F, sumptis, tam est E\nipsius B multiplex, quam F ipsius D. uterque namque utrum¬\nouc 12 ies continet.\n\nP.\n\nSit A ad B ut Cad D. Primi A\n& tertij C æquemultiplices FE, suman¬\ntur: item secundi B, & quarti D æ¬\nquemultiplices G & H, iuxta quamvis\nmultiplicationem. Ergo si E excedit G,\n\n«. Defin.\nQuinti.\n\netiam F excedit H. & si E æqualis est\nipsi G, etiam Fæqualis erit H, & si\nE deficit à G, etiam F deficiet ab H.\nAlioqui non esset eadem ratio A ad B",
+    "ocr_snapshot": "ocr/Q04.xml"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 93,
+    "screening_rank": 1,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/93?variant=preview",
+    "image_path": "pool_images/Paris_1794_0093.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0093.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First displayed triangle-area equality",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0093.png",
+    "crop_box": [
+      0,
+      828,
+      1095,
+      1260
+    ],
+    "id": "Q05",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Both equivalent triangle-area expressions retain the 1/2 coefficient and BC × AD products. This is a lower-complexity mathematical control.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 93,
+      "kind": "fraction and multiplication scope",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "Parallelogram surface = BC × AD",
+        "Triangle surface = (1/2) BC × AD, equivalently BC × (1/2) AD",
+        "The 1/2 coefficient must not apply only to BC's letter or turn AD into a denominator"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "ea00332dc2f81d949e589c6b35a997e2c89f6dce06882be4590c6ba240a95d2d",
+    "artifact_sha256": "4f62ec538693b1cd5607a127f729b4394c1d333918dbf0d7bc01eea46d2aeed7",
+    "ocr_candidates": [
+      {
+        "id": "ann_1eeww1",
+        "name": "OCR",
+        "created_at": "2026-09-06T23:08:03.062426168+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_1eeww1",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/annotations/ann_1eeww1/tei/93?image_variant=preview",
+    "ocr_text": "Paire de cette figure. Toute surface ou aire équivaut à\nun rectangle et se mesure par le produit de deux lignes.\n\nPROPOSITION V.\n\nTHÉ OREME.\nL’aire d’un parallelogramme quelconque est egale\nau produit de sa base par sa hauteur.\nCar le parallélogramme ABCD est equivalent au\n\nFig 0r.\n\nrectangle ABEF, qui a même base AB et méme hau¬\nteur BE; or celui-ci a pour mesure ABXBE. Donc, ete¬\nCorollaire. Donc les parallélogrammes de méme\nbase sont entre eux comme leurs hauteurs, et les paral¬\nlélogrammes de mé̂me hauteur sont entre eux comme\nleurs bases; car si les bases sont égales, les produits\ndes bases par les hauteurs seront comme les hauteurs;\net si les hauteurs sont égales, les produits des bases\npar les hauteurs seront comme les bases.\n\nPROPOSITION VI.\n\nTHEOREME.\nL’aire d’un criangle est egole au produit de so base\npar la moitie de sa hauteur.\nCar le triangle ABC est la moitie du parallelogramme\n\nF. 1o4.\n\nABCE, qui a méme base BCet méme hauteur AD:\nor la surface du parallélogramme -BCXAD; donc\ncelle du triangle BCXAD, ou BCX, AD.\nCorollaire. Donc deux triangles de même hauteur\nsont entre eux comme leurs bases, et deux triangles de\nmeme base sont entre eux comme leurs hauteurs.",
+    "ocr_snapshot": "ocr/Q05.xml"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 212,
+    "screening_rank": 6,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/212?variant=preview",
+    "image_path": "pool_images/Paris_1794_0212.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0212.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First numerical cube examples",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0212.png",
+    "crop_box": [
+      0,
+      126,
+      1066,
+      504
+    ],
+    "id": "Q06",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "All three displayed cube products and results agree. This is a lower-complexity numerical control.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 212,
+      "kind": "numerical products",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_products": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          8
+        ],
+        [
+          3,
+          3,
+          3,
+          27
+        ]
+      ],
+      "expected": [
+        "Sides 1,2,3 correspond to solidities 1,8,27 respectively"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "28ea3f4c3fb63568363602803d0b90a446beb77800d2e1ce0f6f6078283c99b0",
+    "artifact_sha256": "496e87f4befdb9eb874c8b5e8c39238459f490b611beadff6aa2816553e48f07",
+    "ocr_candidates": [
+      {
+        "id": "ann_1eeww1",
+        "name": "OCR",
+        "created_at": "2026-09-06T23:08:03.062426168+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_1eeww1",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/annotations/ann_1eeww1/tei/212?image_variant=preview",
+    "ocr_text": "si le coté est 1, la solidité sera 1XIXI, ou 1; si le cõté est\n2, la solidité sera aXaX2, ou 8; si le coté est 8, la soli¬\ndité sera SXSXS, ou a7, et ainsi de suite; ainsi les cotes\ndes cubes étant comme les nombres 1, a, S, etc., les\ncubes eux-mémes ou leurs solidités sont comme les\nnombres 1, 8, 27, etc. De là vient qu’on appelle en\narithmétique cube d’un nombre le produit qui résulte\nde trois facteurs égaux à ce nombre.\nSi on proposoit de faire un cube double d’un cube\ndonné, il faudroit que le coté du cube cherché fût au\neoté du cube donné comme la racine cube de a est à\nl’unité. Or on trouve facilement par une construction\ngéométrique la racine quarrée de a, mais on ne peut\npas trouver de méme sa racine cube, du moins par les\nopérations de la géométrie élémentaire, lesquelles con¬\nsistent à n’employer que des lignes droites dont on\nconnoit deux points, et des cercles dont les centres et les\nrayons sont déterminés.\nA raison de cette difficulté le problême de la dupli¬\ncation du cube a été célebre parmi les anciens géome¬\ntres, comme celui de la trisection de l’angle qui est à¬\npeu-près du méme ordre.\n\nPROPOSITION XIV.\nTHEOREME.\n\nLa solidité d’un parallelepipede et en genéral la\nsolidité d’un prisme quelconque est égale au produit\nde sa base par sa hauteur.\nCar 10. un parallélépipede quelconque est équivalent\nà un parallélépipede rectangle de méme hauteur et de\nbase équivalentez. Or la solidité de celui-ci est égale\nà sa base multipliée par sa hauteur; donc la solidité\ndu premier est pareillement égale au produit de sa base\npar sa hauteur.",
+    "ocr_snapshot": "ocr/Q06.xml"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 308,
+    "screening_rank": 9,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/308?variant=preview",
+    "image_path": "pool_images/Paris_1794_0308.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0308.md",
+    "categories": [
+      "footnote stream"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Footnote separator and footnote content",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0308.png",
+    "crop_box": [
+      0,
+      1224,
+      1087,
+      1548
+    ],
+    "id": "Q07",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The bibliographic footnote remains in a separate Footnote block rather than merging into the main argument.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 308,
+      "kind": "footnote versus main-text order",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "The footnote is separate from the preceding main-text argument",
+        "Footnote reads Voyez l’édition latine d’Euclide donnée par cet auteur. Glasguae, 1756.",
+        "Do not append the note as if part of the main sentence ending Nous"
+      ],
+      "uncertain": [
+        "Precise Latin place-name typography not part of content judgment"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "abb5c3256f6f372b61bd1b6bed88257d2a4be31993c655220cc7565ccc41aa23",
+    "artifact_sha256": "395427cc8a391e8c4e544ad7a828d0ac013c81b15d91c9fa3be896755ca3e003",
+    "ocr_candidates": [
+      {
+        "id": "ann_1eeww1",
+        "name": "OCR",
+        "created_at": "2026-09-06T23:08:03.062426168+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_1eeww1",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/annotations/ann_1eeww1/tei/308?image_variant=preview",
+    "ocr_text": "d’étre fort longues, devroient étre bannies de la géo¬\nmétrie. On pourroit leur substituer celles de rhombe et\nrhomboide, qui sont beaucoup plus commodes, et con¬\nserver, si on vouloit, le nom de lozcnge au quadrila¬\ntere dont les cotés sont égaux.\nEuclide et d’autres auteurs appellent assez souvent\ntriangles égauæ des triangles qui ne sont égaux qu’en\nSurface, et solidles egaus des solides qui ne sont égaux\nqu’en solidité. Il nous aparu plus convonable d’appe¬\nler ces triangles ou ces solides triangles ou solides\néquioalents, et de réscrver la denomination de trian¬\ngles égaux, solides égaus, à ceux qui peuvent coin¬\ncider par la superposition.\nIl est de plus necessaire de distinguer dans les solides\net les surfaces courbes deux sortes d’égalité qui sont\ndifférentes. En eſtet deux colides, deux angles solides,\ndeux triangles ou po.ygones sphériques, peuvent étre\négaux dans toutes leurs parties constituantes, sans néan¬\nmoins coincider par la superposition. Il ne paroit pas\nque cette observation ait été faite dans les autres ou¬\nvrages d’cléments; et cependant, faute de la faire, certai¬\nnes démonstrations fondées sur la coincidence des figures\nne sont pas exactes. Telles sont les démonstrations par\nlesquelles plusieurs auteurs prétendent prouver l’ega\nlité des triangles spnériques dans les mémes cas et de la\nméme maniere que celle des triangles rectilignes: et, pour\nciter un enemple plus frappant, Robert Simson (), qui\nattaque la démonstration de le prop.. 28, liv. XI. d’Eu¬\nclide, tombe lui-méme dans l’inconvénient de fonder sa\ndemonstration surune coincidence qui n’existe pas. Nons\n\nou, &cceon, aine dBuende donnee pr en\nvutour. Glasgne, 1786.",
+    "ocr_snapshot": "ocr/Q07.xml"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 191,
+    "screening_rank": 10,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/191?variant=preview",
+    "image_path": "pool_images/Paris_1794_0191.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0191.md",
+    "categories": [
+      "primed identifiers",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First primed geometric identifiers",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0191.png",
+    "crop_box": [
+      0,
+      180,
+      1075,
+      576
+    ],
+    "id": "Q08",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked single/double-prime identifiers and SB″ = SB′ are preserved.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 191,
+      "kind": "primed geometric identifiers",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "B′E",
+        "EAB",
+        "AB′",
+        "BO",
+        "SC",
+        "OCB″",
+        "B″",
+        "SB″ = SB′",
+        "CSB″"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "7f4cb0b397723540c1769b9fbb8fb0c51d7dd9fc791547d8fa4543f8b73bad46",
+    "artifact_sha256": "b666743d7bfa45b5921a94697821ec729e2918b64a69214a44b4bc9ccd1ead9a",
+    "ocr_candidates": [
+      {
+        "id": "ann_1eeww1",
+        "name": "OCR",
+        "created_at": "2026-09-06T23:08:03.062426168+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_1eeww1",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/annotations/ann_1eeww1/tei/191?image_variant=preview",
+    "ocr_text": "Ayant pris SBl à volonté, abaissez sur SA la perpen¬\ndiculaire indéfinie B’E, faites l’angle EAB egal à l’angle\ndes deux plans donnés, du point B où le coté AB ren¬\ncontre la circonférence décrite du centre A et du rayon\nABl abaissez sur AE la perpendiculaire BO, et du\npoint O abaissez sur SC la perpendiculaire indefinie\nOCBII, que vous terminerez en BIl de maniere que SBIl\nSB; l’angle CSBll sera le troisieme angle plan de¬\nD\nmandé.\nCar si on faisoit un angle solide avec les trois angles\nplans B’SA, ASC, CSBIl, l’inclinaison des plans où\nsont les angles donnés ASB’, ASC, seroit égale à l’an¬\ngle donné EAB.\nScholie. Si un angle solide est quadruple, ou for¬\nmé par quatre angles plans ASB, BSC, CSD,\nDSA, la connoissance de ces angles ne suffit pas pour\ndéterminer les inclinaisons mutuelles de leurs plans;\ncar avec les mêmes angles plans on pourroit former une\ninfinité d’angles solides. Mais si on ajoute une condi¬\ntion, par exemple, si on donne l’inclinaison des deux\nplans ASB, BSC, alors l’angle solide est entierement\ndéterminé, et on pourra trouver l’inclinaison de deux\nde ses plans quelconques. En effet imaginez un angle\nsolide triple ſormé par les angles plans ASB, BSC,\nASC; les deux premiers angles sont donnés, ainsi que\nl’inclinaison de leurs plans; on pourra donc déterminer\npar le probléme présent le troisieme angle ASC. Ensuite,\nsi on considere l’angle solide triple ſormé par les angles\nplans ASC, ASD, DSC, ces trois angles sont connus,\nainsi l’angle solide est entierement déterminé. Mais\nl’angle solide quadruple est formé par la réunion des\ndeux angles solides triples dont on vient de parier; donc,\npuisque ces angles partiels sont connus et déterminés,",
+    "ocr_snapshot": "ocr/Q08.xml"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 29,
+    "screening_rank": 1,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/29?variant=preview",
+    "image_path": "pool_images/Seville_1576_0029.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0029.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Text immediately before and after the first large diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0029.png",
+    "crop_box": [
+      0,
+      234,
+      1294,
+      1170
+    ],
+    "id": "Q09",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked construction labels, circle centres and radii are preserved; the prose beside the diagram continues below it in the model paragraph.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 29,
+      "kind": "diagram-wrapped construction",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Given point A and segment BC; construct equal segment from A",
+        "Draw AB; construct equilateral triangle DAB; extend DA and DB to AZ and BE",
+        "Circle CIT uses centre B and distance BC; circle IKL uses centre D and distance DI",
+        "The sentence beginning beside the figure continues below the figure in that order"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "27c3c1d8c0a1144ea2244983d01a4b5d451c83eeac7b919628c17393393fe96d",
+    "artifact_sha256": "3768b1365e6be20a496b871cde41d2432a486e2f810f8eb252362a21bac6f3a0",
+    "ocr_candidates": [
+      {
+        "id": "ann_mz29ot",
+        "name": "OCR-CATMuS-PrintLg",
+        "created_at": "2026-09-28T17:38:25.445682641+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_mz29ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/annotations/ann_mz29ot/tei/29?image_variant=preview",
+    "ocr_text": "Problema segundo. Proposstion secunda.\nHazer vna linea recta ygual a otra linea recta\ndada, desde vn punceo señalado.\nSca el puncto señalado. A.y. la linea recta dada. B C. es mene\nster desde el punto. A.tirar vna linea recta ygual a la linea\nrecta.BC.\nTirese desde el puncto.A.\nasta el puncto B. la lineare\ncta.A B. (por la primera\npetition) y haga se fobre\nella (por la primerapropo\nsicion) vn triangulo equi¬\nlatero, Y sea. D A B,y estiẽ\ndanse les a la D A. y a la.\nD B.las lineas. AZ.BE.\nDerechamente (por la fe¬\ngunda petition)y fobre el\ncentro. B. y en el espacio.\nB C.describase por la ter¬\nE\ncera petition) el circulo.\nCITY tambiẽ (por la misma) sobre el cẽtro. D.y ẽ el espacio\nD I. describase el circulo. IKL. Pues porque el puncto. B.\nes centro del circulo.C IT. fera (por la decima quinta defi¬\nnition) la linea. B C.ygual a la linea. B I.y porque el puncto.\nD. es centro del cir eulo. I K L.sera (por la misma) ygual la li¬\nnea. D L. a la linea. D I. de las quales. D A. es ygual ala misma\nDB. (por la proposition precedente) luego la linea restante.\nA L.es ygual a ’a linea. BI. que resta (por la tercera comun\nsententia) y esta demostrado que. B C.es Ygual a la.B L.luego\nla vna y la otra. A L. y B C.es ygual a la. B I. y las cosas que\na vna misma son Yguales (por la primera comun sententia)",
+    "ocr_snapshot": "ocr/Q09.xml"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 187,
+    "screening_rank": 2,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/187?variant=preview",
+    "image_path": "pool_images/Seville_1576_0187.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First main theorem and label-dependent statement",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0187.png",
+    "crop_box": [
+      0,
+      720,
+      1228,
+      1386
+    ],
+    "id": "Q10",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The total, removed and remaining segment pairs remain associated with their proper roles in the ratio argument.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 187,
+      "kind": "ratio statement and segment labels",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Theorem 19 / Proposition 19",
+        "Whole AB compared with whole CD; removed AE compared with CZ",
+        "Remainders EB and ZD are compared in the same ratio",
+        "The paragraph wrapped beside the long-segment diagram remains continuous"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "cd87e7575e0c9d0fcef696041f179537716882396b93176d2773a37232577634",
+    "artifact_sha256": "a565f572094aa31fbd490c7d2e51af542277b272428139c5baefe7a3955d6d1f",
+    "ocr_candidates": [
+      {
+        "id": "ann_mz29ot",
+        "name": "OCR-CATMuS-PrintLg",
+        "created_at": "2026-09-28T17:38:25.445682641+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_mz29ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/annotations/ann_mz29ot/tei/187?image_variant=preview",
+    "ocr_text": "a la-Dl, y las compuestas quantidades fon proporcionales,\npor lo qual tambien diuididas feran proporcionales (por la\n17. del quinto) luego como se ha la, A E, a la, EB. alli la. Cla\nla. 1 D.y presuponese que como la, A E, a la, 8 E, adfi la, (2, a\nla. Z D. luego (por la.1 1. del. 5,) como la, Chala. 1 D, assi la\nCZ.ala, 2 D, y es mayor la primera, Cl,q̃ la tercera. CZ lue¬\n80 (por la.14, del. 5.) mayor es la seguuda, 1D. que la quarta,\nZ D.y es menor. que es impoflible, luego no es qeomo la, A\nB.à la, B E. afst la. C D, a la menor que la.Z D. Dela mitma fu¬\nerte tambien d’emostraremos que ni a la mayor, luego à la\nmifina. luego si diuididas las quantida des fueren proporcto\nnales, tambien cõphestas feran proporcionales. Lo qual có\nuino demostrarse.\nTheorema.19. Proposición.19.\n§Si fuereque como el todo ai todo, assi loqui\ntado a lo quitado, tambien la resta a la resta\nfera como el todo altodo.\nSea que como toda la. A B, a soda la, CD, afli el\npedaço.A E, al pedaço, C Z, Digo quetambien la re\nfta.E B, a la resta, Z I.sera como toda, A B, a toda,\nC D, Porque es como toda, A B, a toda.C1), afli la\nA E. a la. C Z.tambié traRroca das(por la.16, del.5.)\nsera que como, A B, a la, AE, assi tambien la, D C.\na la, CZ, y porque las quancidades compuestas son\nproporcionales (por la. 17, y, 18, del, 5,) tambien di¬\nuididas seran proporctonales, luego como la, BE,\na la. E A, assi la, D Z, a la, CZ, luego tambien trastro\ncadas (por la deziseys del quinto) sera que com»\nla, BE.alla. D Z, assi la, E A, a la, Z C,y supone fe que\ncomo la. AE, à la, CZ, asst toda, A E, a toda, CD.lue\ngo la resta, E B, a la resta, Z D, sera como toda, A B\na toda, CD, luego si fuere como el todo altodo, assi\nlo quitado a lo quitado, cambien la resta a la resta fera",
+    "ocr_snapshot": "ocr/Q10.xml"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 69,
+    "screening_rank": 3,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/69?variant=preview",
+    "image_path": "pool_images/Seville_1576_0069.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0069.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First square construction wrapping diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0069.png",
+    "crop_box": [
+      0,
+      396,
+      1260,
+      1368
+    ],
+    "id": "Q11",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The square construction preserves AB,AC,AD,DE,BE and the equal-side statement; text wrapping around the square is read continuously.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 69,
+      "kind": "square construction and diagram wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Problem 14 / Proposition 46",
+        "Start from AB; construct AC; take AD equal to AB",
+        "Draw DE parallel to AB and BE parallel to AD",
+        "Sides AB,AD,DE,EB are equal; the same construction is rectangular",
+        "The line split beside the square resumes with Digo que también es rectangulo below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "4f91cbfcd6c2b25d0a5a70231a1c5316396cce08c064926c20a2ec0b27194734",
+    "artifact_sha256": "351b0eab4d1f954682a893f2d06214db63c35dbb96cd4813497d4bc342dfcee2",
+    "ocr_candidates": [
+      {
+        "id": "ann_mz29ot",
+        "name": "OCR-CATMuS-PrintLg",
+        "created_at": "2026-09-28T17:38:25.445682641+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_mz29ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/annotations/ann_mz29ot/tei/69?image_variant=preview",
+    "ocr_text": "luego las lineas. K M.Z L. (por la proposicion. 33.) fon ygüa¬\nles y palelas.luego. K 2.MLes pallelogramo, y porque por\nla 42.)el triangulo. A B D.es ygualal pa llelogramo Z T.y el\ntriãgulo. D B C.al pallelogramo. IM. luego todo elrectilineo\nA BCD.es ygual a todo el pallelogramo. K 2 L M.Luego el\nta hecho el pallelogrãmo. K Z L M.ygual al rectilinco dado\nA BCD.enel angulo. KML q por la. 34. es ygual al augulo\ndado. E. lo qual conuino hazerse.\nProblema14. Proposicion,46\n§ De vna linea recta hazer vn quadrado.\n“Sea la linea recta. A B.conuiene describir vn quadrado de\nla linea recta. A B. saquese, por la. 11. proposiciõ, é angulos re\nctos sobre la linea recta. A B.desde el punto dado.A. la linea\nA Cy cortese (por la. 3. propoficion) la\nlinea. A D.ygual ala. A B.y (por la pro¬\npoficiõ.¿1)porel punto. D. tirese. DE pa\nllela ala. A B.y por la misma, por el pun\nto. B.tiresse. B E.palela ala. A D. luego es\npallelogramo.A DE B.luego esygual la\nA B.ala-D E.y la A D. ala. B E. por la. 34\ny la. A B.es tambien ygual ala. A D. lue¬\ngo las quatro. A B.A D. DE.E B. son en¬\ntresi yguales luego el pallelogramo.AD\nE B.es equilatero. Digo que tambié es rectangnlo, porque e\nlas pallelas.A B. D E. cae la linea recta. A D.luego los angu¬\nlos.B A D.A D E por la propoficiõ,29. son yguales a dos re¬\nctos, y el angulo. B A D.es rect o.luego el angulo. A DE. tam\nbien es recto, y los lados y los angulos opuestos de los espa¬\ncios palelogramos sonyguales entre fi (por la.34. propoficiõ\nluege los angulos contrarios.A BE.BÉ D. ãbos tambiẽ son\nrectos.luego.A BE D.es rectangulo, y esta demostrado que\ntambien equilatero, luego es quadrado, y hecho dela linea.\nA B. que contiino hazerse.\nTheorema.33.\n\nProposicio. 47.",
+    "ocr_snapshot": "ocr/Q11.xml"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 233,
+    "screening_rank": 5,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/233?variant=preview",
+    "image_path": "pool_images/Seville_1576_0233.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0233.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First parallelogram construction wrapping diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0233.png",
+    "crop_box": [
+      0,
+      270,
+      1249,
+      1260
+    ],
+    "id": "Q12",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked AZ/ABCD, angle DAB, diagonal ATC and TK construction identifiers are retained across the diagram wrap.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 233,
+      "kind": "parallelogram identifiers and diagram wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Theorem 19 / Proposition 26",
+        "Remove similar similarly placed parallelogram AZ from ABCD with common angle DAB",
+        "Alternative diagonal ATC; through T construct TK parallel to AD and BC",
+        "The words split beside the figure resume with the relation involving A,AK below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b5720fbc55df33a324f855814028e4ec8ec33bb0093852c33b23650637075255",
+    "artifact_sha256": "ada3c5629c51171d40bbd7de4f3b27ab7c598cd4fb1fe8aae765029433b03e96",
+    "ocr_candidates": [
+      {
+        "id": "ann_mz29ot",
+        "name": "OCR-CATMuS-PrintLg",
+        "created_at": "2026-09-28T17:38:25.445682641+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_mz29ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/annotations/ann_mz29ot/tei/233?image_variant=preview",
+    "ocr_text": "mo.D.y es. K I T. semejante al mismo, A BC. luego hizo se el\nmismo. K l T femejante al rectilineo dado.A B C.y ygual avn\notro. D. lo qual conuenia hazerse.\n\nTheorema.19. Propoficion.26.\n\n(Si de vn parallelogramo se quita otro para\nllelogramo semejante al todo y semejantemẽ\nte puesto teniendo con el vn angulo comun.\nesta sobre la misma diagonal con el todo.\nèw De el parallelogrãmo.ABGD, quite se el parallelogram\nmo.A Z.semejante al mismo. A BCD.y semejantemễte pue\nsto teniendo comun con el el angulo D AB.Digo que el mis¬\nmo.ABC D.esta sobre vna misma diagonal con.A Z.porque\nsi no, si es possible sea su dia.\ngonal.A TC.y saquese, por\nla. 31.del.1, defde. T. la linea\nT K.parallela a cada vnade\nlos dos. A D.B C.Pues por¬\nque.ABCD. esta sobre vna\nmisma diagonal con. I K.es\nfemejante, por la. 24. del.6.\nAB CD. al mismo.! K.luego\nes que como. D A.con.AB.\nasli.! A. con.A K, por la cõuersion dela.1. difiniciõ del.6, y por\nla semejança de los dos. CBA D.E L.es que como. D A.Cõ. A\nB.assi.] A.con.A E. Luego, por la.9. del.5.1l A.tiene vna misma\nrazon con cada qual de las dos.AK.A E.luego la linea. AK.\nes ygual a la linea. A E.la menor a la mayor, lo qual es impo¬\nssible. Luego.A B.C D no esta sobre la misma diagonal que.K\nI, luego el parallelogrãmo. ABCD. esta sobre la misma dia¬\ngonal que el parallelogrãme. AZ. luego si de vn parallelogra",
+    "ocr_snapshot": "ocr/Q12.xml"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 187,
+    "screening_rank": 1,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/187?variant=preview",
+    "image_path": "pool_images/Venice_1482_0187.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First proposition statement and first geometric identifiers",
+    "review_status": "User I confirms lost diagram/proof association",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0187.png",
+    "crop_box": [
+      0,
+      180,
+      1350,
+      720
+    ],
+    "id": "Q13",
+    "provisional_assessment": "Fail",
+    "assessment_basis": "The owner judges placement before Proposition 103, after the preceding proposition ending without explicit linkage, a material loss of association.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 187,
+      "kind": "abbreviated statement and geometric labels",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition is 103",
+        "A medial surface is subtracted from a rational surface",
+        "The remainder-producing line is one of two irrationals: residuum or linea minor",
+        "First proof refers to rational total a.b, medial b, and remaining a"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b00ddd3335f19215b0d91bbcf8f576c25fb8f36df1d0fefc7ae0bfa21e139e48",
+    "artifact_sha256": "23a48292fd5255197a1847b290b21a7f840bed8cfee78f737027b86d420d994e",
+    "ocr_candidates": [
+      {
+        "id": "ann_3pg8ot",
+        "name": "OCR",
+        "created_at": "2026-08-31T08:58:47.155495978+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_3pg8ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/annotations/ann_3pg8ot/tei/187?image_variant=preview",
+    "ocr_text": "cõſcabunt cũ ouplo.l.cy. 1o. igitur ex.73.b. eſt cũ mediali cõponẽs mediale. quan\ntum antẽ ad ſcom modũ erit. d.c. reſiduũ ſerĩ cr. 97. ideoqy z.e.g. cy. ꝓs.quarc. b\neſt cu mediali cõponens mediale cr.91... Propoſitio.io3.\nJ de ſupficie rationali fuperficies medialis ablcindatur\nlinea i reliquã ſuperficiem potens erit alterutra ouarum\nirrarionalium aut reliduum aut linea minoz.\n¶Oit cni tota ſupcrficics conſtans cy. a. 2. b. ronalis a qua cetraba\nur.b, que ſit medialis: oico g linca porcns in. a. reſiduũ aut ẽ rclidu\num aat linca minor. Eſto nanay linca.c. d. rationalis ſupcrficiesqy.c.e. ſibi adiun\ncta ſit tãqs.a.z.f.g.tãdy.b.2. tota.c.g ſicur tota. a.b. critqs.c.g-ronalis. idcoq ꝑ\nis.linea. d.g-rõnalis in longitudine z.f.g-erit mcdialis. idcoqy per. 20.e.5-rõna?\nlis in porentia tm: eſt igit ey oiffinitiõe line a.de reſiduũ primũ aut quartũ: ergo\nper. 66.2.69 linea potens in ſupficiem.c.e. z iõ in ſupficiẽ. a. ſibi equalem eſt reſi\nduũ aut linca minor: qo ẽ ppoſitum., Propoſitio .ioa.\nJ oe ſuperficie mediali ſuperficies rõnalis detrabatur li\nnea in reliquã ſuperficiem potens erit alterutr a ouarum\nirrationalium lincarum aut reſiduum mediale p zimu :aut\ncum rationali componens medialc.\n¶Dec quoaz ſicut premiſſa pbar. Erit cni tora. a. b.m edialis. b. aũt\nrõnalis:z tunc oico qo in. a reſiduum põt: aur eſt rcſiduũ medialc primũ aut cum\nrõnali cõponens mediale. Cũ eni.c.g.cqualis ſir. a. b. crit per. 2o.linca. d.g. rõna?\nlis in potentia tm:z cũ ſit.f.g. cqualis.b. crit per.16. linca. c. g. rõnalis in longitu\ndine ergo a biffinitione erit linca. d.e. rcſiduũ ſcoi aut quinrũ quarc per. 87.4.70.\nlatus terragonicũ ſuperficici.c.c. idco ſupcrficici. a. eſt reſidnũ mediale primum\naut cum rationali componens medialc: quod eſt propoſitum noſirum.\n\nPropoſitio.io5.\n\nJ ſuperficies medialis luperficiei mediali oetrabatur lue\nritoz reliqua toti incõmenſurabilis que in ipſam reliquã\npoteſt: alterutra erit ouax irrõnalinz videlicet aut relidu\num mediale ſcom aut cum mediali componens mediale\n¶ Si a ouax premiſſax oemnõſtratione non vcuias concludcs ſine\noifficulrare propoſitũ. Sint eni tora.a.b. 2. b. mediales z ſit. a.reliqua incõmenſu\nrabilis toti: aliter eni eſſet. a. medialis ey. 21. z eius latꝰ tetragonicũ mediale cr.19\ntunc oico ꝙ linea potens in. a. eſt reſiduũ mediale ſcom aut cũ mediali cõponens\nmedialc. nam cũ ſit. c.g.equalis. a. b.erit p.2o.linca. d.g- rõnalis in potentia tãtũ\nper eandé quouz cum ſit.f. g.equalis. b. erit ctiã.e.g. rõnalis in potentia tm z cum\nfit. a. incõmenſurabilis tori.a.b.erit.f.g.incõmcnſurabilis. c.g. ideoy per primã\nfeyti . io.buius erit etiã.e.g.incõmenſurabilis. d.g. igit a oiffinitionc linca d.e.\nerit reſiduũ tertiũ aut ſextũ: qre p.8s.2.91 latus tetragonicũ ſupficiei. c.e. z iõ ſut\npficici.a. ẽ reſiduũ medialc ſcom aut cũ mediali compones mediale.\n\nPropoſitio.ios.\n\nJneax irrõnaliũ que ſunt reliduũ ⁊ poſt iplam ſubſecute\nvllam alij termino et ordine ſub eſſe impoſlibile eſt reſi,\nouo quoqz binomij terminũ vel ordinẽ cõnenire non eſt\npoſſibile. ¶Hult aut pbant. ios,.ꝙ reiduui alle qunas linee",
+    "ocr_snapshot": "ocr/Q13.xml"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 248,
+    "screening_rank": 2,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/248?variant=preview",
+    "image_path": "pool_images/Venice_1482_0248.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0248.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete proposition statement below page continuation",
+    "review_status": "User accepts diagram placement and recoverable association",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0248.png",
+    "crop_box": [
+      0,
+      774,
+      1436,
+      1224
+    ],
+    "id": "Q14",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Owner K accepts deferred diagram descriptions because descriptions and text identify figures sufficiently. Remaining positive feature checks are assistant-scoped, not whole-page certification.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 248,
+      "kind": "solid geometry and diagram association",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition below continuation is 15",
+        "An eight-faced body with equilateral triangular faces is placed in a circumscribable sphere",
+        "The sphere diameter has twice the power/square of a side",
+        "The line through diameter intersections e.g and f.h identifies point k"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "6e98d5e743c108d681612f8450ea67ec04a4a1e9cf9a671990a5990a834510c7",
+    "artifact_sha256": "7f2885a6cd2a1823e31eb5efb85523f1e90c751dcb24944507732d0f9a069d03",
+    "ocr_candidates": [
+      {
+        "id": "ann_3pg8ot",
+        "name": "OCR",
+        "created_at": "2026-08-31T08:58:47.155495978+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_3pg8ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/annotations/ann_3pg8ot/tei/248?image_variant=preview",
+    "ocr_text": "et docet.n2. vndecimi quatuor lince ppẽdiculares ad ſupficié ipſiꝰ q̃drati q̃x õlibr\nponatur etiã cqualis lince. b. d. ſintoy.c. l.f.l.5.m.b.n. cruntqy bec quatuor ppen\ndiculares ſingule ſingulis cquidiſtantes cy ſeya vndecimi: z anguli quos cõnnent\ncũ lateribus quadrati recti ey oiffinitione lince ppẽdicularis ad ſupficiẽ: cinde cõ\niungant eytremitates iſtax ppendiculariii ptractis lincis. le. l.l.m.mn.n.n. E, eritor\ncõpletꝰ cubꝰ ſer ſupficiebꝰ q̃dratis cõtentus. cõſtat eni er.⁊a pmi q q̃tuor ſuper,\nfices iplum ambientes c iple ſunt quay oppoſita latcra ſunt quamoi perpendi,\nculares ſint omnes quadrate: de baſi auté boc poſitũ eſt. at vero pe ſupprema clꝰ\nſupficie que ẽ. Elmn,. q ipla quog ſit quadrata. coſtat er.ya pnim e.to vndeci\nmi.ideooy er quarta vndecimi manifeſtĩ e ſingula latcra ciuſdẽ cubi ouab ipſius\noppolitis ſuperficiebus ortbogonaliter inſiſtere. It auté cubũ bunc ab aſſignata\nIpera circuſcriptibilem ce pemonſtremus: in vna ſuay lupficiey xtrabat oiagona\nlis. verbi gratia in baſi eius ſitqy-c.5.1.a.b. buius oiagonalis altera eytremitate\nptrabatur oiameter cubi.c.m eritoy ey penultima primi quadratii. c.5- ouplii ad\nquadratũ.f.g.idcogs zad quadratu.g.m.co ꝙ.s-m.é cqualis. f.g- ſũt eni omnia\nlarera cubi adiruicé cqualia.z qu rurſus ey penultima primi quadratui.c.m.é cqua\nIe quadratis puay lineay. c.g.a.gm. ppter boc q angulus. c. gam, é rectus er oif\nfinitione lince perpendicularis ad ſuperficiẽ: erit quadratui.e.m. triplnm ad qua\ndratui.m.g- conſtat eni cr ouplo z ſimplo. cungs er ſccũda pte conel.s. ſeri zer\nconel. iy.eiuſde q̃dratũ quoqz. a. b.ſit triplũ ad quadratui. b.d.co g linea. a. b. ini\npla ẽad lineã. b.c ſit aure. b. d.cqualis.⁊ ſcquitur cy coi ſcia ut.c.mn,q̃e oiameier\ncubi ſit equalis. a.b, que ẽ piamcter ſpcrc. itaz ſi ſup. e.m.lineet ſemicirc ulus cir ?\ncumiducaiz quouſqz ad locũ vnde fuit initiũ motus redeat ſpera deſcripta :erit er\noiffinitione ſpcray cqualiũ cqualis ſpere aſſignare. at vero qibie ſemicirculns tã\nfitũ faciet p punctũ.g.co q angulus. c. g.m.ẽ rectꝰ eadẽqz rõne ꝑ ceteros ſinglos\nrectos angulos cubi qo er antecedente ante bãc.ia imediate pniſſo maniſeſtu ẽ\nconſtat cõſtitutũ cubũ ab aſſignata ſpera eo ꝙ a ſua cquali circuſcriptibilẽ eſſe qo\ndcmonſtrare oportebat. conclarij vero bemõſtratio in iltiꝰ ocmõſtratiois pceſſu\npprepatuit.\n\nropoſitio .15.\n\nDrpns octo baſiũ triãgulariũ z cquilaterarũ a ſpera pl\npolira circũſcriptibile cõponere: critqz palã ciuſdez ſpere\niamcty lateri iplius corpis duplicem eſle potentialuter.\nI ¶ Diamcter ſpcre ppoſite ſit. a. b. que pinidai p cquslia i puncto.c.\nz ſup eã lincct ſemicirculus.a.d.b.z pducai.c.d-ppendicularis.ad.a. b.⁊ inngar\npunctꝰ. d.cũ.a.z cũ. b. oeſcribaiqz vnũ quadratĩ cuius ſingula latera ſint coualia\nlince.b.d ſitoy quadratui. hoc.e.f.g-h.in quo ptrabant ciamctri ouc. e.g.c. f.b¬\nfecantes ſc inuice in puncto. E oſtar igii er.a primi ꝙ vrragz iſtay oiametroy ſit\ncqualis lince. a. b, que ẽ diameter ſpere cũ angulns. d. ſit rectus er pma pte, ao ter\ntij z finguli quooy anguli.e.f.g. b. recti ey dionc q̃dratis oſtat rurius ꝙ cedei oue\noiamerri.e.g.z. f.h.oiuidũt ſe inuicé p equalia in puncto li. boc autc er. s, primi e\n32.⁊ ſerta einſdẽ facile ẽ clicere. erigar ttagz ſup punctũ. E. linea.l. l.ppendicularis\nad ſupficié qdrati q̃ ponat cq̃lis medicrate biameiri.e.g l'.f.h.a denitrat pporre\nmiſe l.e. l.f.l.g l.h. cruit er bis q̃ polita ſunt e penul pmi quorẽs oportuerit re,\npetita ſingule bay pporbemniſay eqlcs ſibi inuicẽ et cquales lateribꝰ q̃drari. babes\nago piramide quatuon cqulateray mrangulariuma baſius ſup quadran oliita.",
+    "ocr_snapshot": "ocr/Q14.xml"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 92,
+    "screening_rank": 3,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/92?variant=preview",
+    "image_path": "pool_images/Venice_1482_0092.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0092.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First proposition statement and associated diagram labels",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0092.png",
+    "crop_box": [
+      0,
+      216,
+      1358,
+      774
+    ],
+    "id": "Q15",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked corresponding-side proportions and named parallel lines agree with the scan; complex diagram text remains logically continuous.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 92,
+      "kind": "proportion and diagram association",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition is 4",
+        "Two equiangular triangles have proportional corresponding sides",
+        "The initial printed proportion compares d.e to a.b, d.f to a.c and e.f to b.c",
+        "The construction mentions a.f parallel to d.e, and d.f parallel to a.c"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "fbc91d91664da58ec6d2aa8be635c194884bca5b37427bc75d9ff7ed33c478e8",
+    "artifact_sha256": "9144ea68596b96155e0feba1bf7e14e44dd759cb9920c33baed8db3db8feaf5c",
+    "ocr_candidates": [
+      {
+        "id": "ann_3pg8ot",
+        "name": "OCR",
+        "created_at": "2026-08-31T08:58:47.155495978+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_3pg8ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/annotations/ann_3pg8ot/tei/92?image_variant=preview",
+    "ocr_text": "Propofitio.4\n\nninm ouorum triangulorum quoy anguli vnins an\ngulis alrerius ſunt equalcs: latera equos angnlos reſpici\nentia ſunt proportionalia.\n¶ Ount ouo trianguli. a.b.c. d.c.I. equianguli. ſit angulus.a. eq̃,\nlis angulo. d.z angulus. b. angulo.e. z angulus.c. angulo. f. oico ꝙ\npportio. d.e. ad.a. b.2. d.f.ad. a. c.eſt ſicut. e.f.ad.b.c. ponã enim ambos trian¬\ngulos ſup lincã vnã que ſit. e.c.ita ꝙ ouo anguli vnins qui erunt ſup banc lincam\nſint equales ouobus alterius qui crunt ſuper eandẽ. non quidẽ medius medio aut\nertremus ertremo. ſed medius vnius extremo altcrins.z ponã ouos corũ mcdios\nangnlos in eodẽ pũcto coire.ſit.a. f.c. ipſe idẽ triangulꝰ qͥ erat. a.b.c. zqr angu\nlus. a. f.c.ẽ cq̃lis angulo.c. ⁊ angulus. d.f.c. ãgulo. c.ꝑyporbeſiz: erit p primã par\ntem.2s. primi linca.a.f. equidiſtans. d.e.2. d.f. equidiſtans. a.c.cõplebo igitur ſu\nperficiem equidiſtantium laicrum que ſit.g.f. eritoz per.3 ⁊ primi.g.a. cqualis. d.\nf.2.g.d.equalis. a. f. quia. ergo pcr ſecũdum buius. g. a.ad.a.c.ſicut.e.f.ad.f.c.et\nper eandem.e. f.ad. f.c. ſicut.e. d.ad. d.g-erit per.7 quinti. d.f.ad.a.c. z per can\ndem. c.d.ad.f.a.ficut. c.f.ad.f.c.quod eſt propolitum.\n\nropoſitio 5.\n\nnium ouorum trianguloru quorũ cunctorũ larerũ ſe\nſe reſpicientiũ ẽ proporno vna anguli latcribus pportio\nnalibus contenti cqui ſibi inuicez elle probantur.\n¶hcc eſt conuerſa priors ncc fecit ey ea z premiſſa vnã cõdnſionem\nlficut fecit in ſecunda ⁊ icra buino: qu nec cadẽ figuratione ncc eisdẽ\nmedijs demonſtratur qnibus pcedens. Sint iia pus trianguli.a.b.c.d.e. f.ſitqy\nproportio. a. b.ad.d.e. 1.a.t.ad. d.f.ficut. b.c.ad.e.f.oico ꝙ angulus.a. ẽ cqualis\nangulo. d. z angulus. b.angulo.c. z angulus.c.angulo.f.conſtituã ſuper lincam.e.\nf.in oppoſita pre trianguli, d. c.f. angului.f.c.s. cqualemn angulo.b.t angnlui. c.f.g\ncqualem angulo.c.erit per.;z prmi:angnlus.g.cqualis angulo. a. ergo per pre\nmifam proporio. a. b.ad.e.5..a.c.ad.f.g-ſicut b.c.ad. e.f,quare.a.b. ad. d.es\nficut ad.e.g.2.a.c.ad. d.f.ſicut ad.f.g-igitur per ſecundam parem none quinti\nd.e.eſt cqualis.e g. c per candemn. d.f. cqualis.f.g quare pcr.s primi: ouo trian,,\nguli. d.e.f.e g-e.f.ſunt cquiangulisquare crgo trangulus. S.e.f.eſt etiom cquian\ngnlus triangulo.a.b.c. conltat propoſitum.\n\nPropolltio6.\n\nUOnes ouo trianguli quorum vnus angulns vniꝰ vni an\ngulo alterins eq̃lis. lateraos illos ouos equos angnlos\ncontinentia proportionalia ſuut inter ſe inuicem equian,\ngnli.\n¶ DHaneat prior biſpoſitio.z ſit ſolũ angnlus. b. cqualis angulo. d.\ne.f.⁊ proportio. a. b.ad. d.e. ſicut.b.c. ad.e. f.oico adbue duos triãgulos. a.bit, d\ne.t.eſſe cquianguloo: cum enim ſit per a buius propter moibeſes pmiſle condu?",
+    "ocr_snapshot": "ocr/Q15.xml"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 205,
+    "screening_rank": 4,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/205?variant=preview",
+    "image_path": "pool_images/Venice_1482_0205.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0205.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete proposition statement below page continuation",
+    "review_status": "User validates the previously uncertain e.f subfeature; other checks provisional",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0205.png",
+    "crop_box": [
+      0,
+      774,
+      1340,
+      1242
+    ],
+    "id": "Q16",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "User F confirms the e.f reading is faithful. Proposition 27 and the checked construction identifiers are preserved; no error is inferred from the segment one might mathematically expect.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 205,
+      "kind": "solid construction and identifiers",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition in the target is 27",
+        "On given line a.b construct a solid parallelepiped similar to given c.d",
+        "Three lines forming the given solid angle at c are c.e,c.f,c.g",
+        "The completed construction later refers to the solid m.p"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "415df4e72e5e8a5145ecc0300a8490f62a90926fc56b98a1fd3bf70ae47f6116",
+    "artifact_sha256": "44338499f23cbf8882c4f10d0bc3a474e324f175154ace63cc7eb771de93d3eb",
+    "ocr_candidates": [
+      {
+        "id": "ann_3pg8ot",
+        "name": "OCR",
+        "created_at": "2026-08-31T08:58:47.155495978+02:00"
+      }
+    ],
+    "ocr_annotation": "ann_3pg8ot",
+    "ocr_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/annotations/ann_3pg8ot/tei/205?image_variant=preview",
+    "ocr_text": "couale angulum ſolidũ cõſtituere qualiſcũz ſit ſitus lince.c.f.a puncto.⁊. vbicũqs\nolueris ſignato: pducito lincã.g.e. cruntoz ey ſcoa bꝰouc lince. c.f.2.5.c.i ſupli?\ncie vna. in bac itaz ſuperficic ſuper punctũ.e. batũ in aſſignara linca ſcom oſiliu\n23 primi conſtitue angulũ cquale angulo. b.a.c. z ipſe ſit.f.e.g.- bebinc cr linca.a.\nd.abſcinde lincant. a.b. ſicut volueris z a puncto. b. producito pcrpendicularem\nb.Ead ſuperficiẽ in qua ſunt ouc linee. a. b.2.a.c. qo qualiter faciendum ſit. 1 bu\nius pocuit: nec ſit igitur tibi cura de puncto. h. Nibil eni refert viy ppendicularis\nb.l. occurrat ſupficiei in qua ſunt oue lince. a.b. 2.a.c.inter ipſas lineas aut ertra\naut in eay altcra oucito tn lincã. a.R. poſitoaz puncto.l.in linca. a.b. vbicũz volu\neris ptrabe lineas. k.l.t.l.b.z ponc angulũ. f.e. m.in ſupficie lineay.c. f.2.e.⁊.\ncqualé angulo. b.a. R. lineã.e.m. equale linee. a.R.z cy linca.c.f. ſume lineã,.e.n.\nequale linee. a.l.z a puncto. m.educ lineã. m.n.ppendiculare ad ſuperficiẽ in qua\nſunt oue linee.e. f.2.c.g-z ponc eã equale.b.R.z protrabe lineas.e.n.n.p.2.p.m.\noico igit tres lineas. e.f.e.g.e.n.cõtinere angulu ſolidũ in puncto. e. equalẽ angu?\nlo.a.propoſito: cũ ſint eni ey yporbeſi ouo latera.a.k. 2.lt. b. triãguli.a.l.b.equa\nlia ouobns lateribus. e.m.z.m.n. trianguli.c.in.n.z anguli qui ſunt ad.k. z ad.m\nrecti ex oiffinitione lince perpendiculariter erecie ſupra ſupliciẽ erunt ex ouarta n̂̃l\nmi oue lince.a.b.z.e.n.cqualcs: per candé quouy erunt ouc lince. R.l.2.m.p.equa\nles.ideouz ctiã p eandẽ. b.l.2.n. p. equales: cum ſint.b. R. 2.l.I.equales.m.n..m\np.z anguli.b. R.l..m.n.p. recti p.S.igit primi erit angnlus. n.c.p. cqualis angu?\nlo.b. a.I. Simili quogy modo pbabis angulũ. g. c.n. eſſe equale angulo.c.a. d.con\nſtat ita nos effeciſle qo volumus: buic ſi ſtudioſus inſtiteris quorcũz lateribus\na.ſolidus angulus ꝓpolitus cõtincar qo a te petir ſine offẽdiculo perficere poieris\n\nPropoſitio . 27.\n\nAper aſſignatã lineam dato ſolido equidiſtantium ſupfici\nlerum ſimile ſolidum conſtituere. ¶ Sit aſſignata linea. a h ne¬\nlcuius ſitu vrrũ in plano iaccat vel ſurſum cyurgat nibil curet: ſitoz aſ\nI ſignatũ palcllogramũ ſolidũ corpus. c. d. cui ſup lineã. a. b. inbemur.\nllimle ſoudũ fabricare. Sint igit tres linee otinentes ſuperficialcs an\ngulos ex quibus ponit ſolidus angulus.c.inſcripte litteris. c.e.c.f.c.g. At ſcom pe¬\ncepta premiſſe ſuper punctũ. a.lince. a. b. cõſtituat angulus ſolidus equalis. c,ouẽ\ncõtineãt tres linec. a.b. a. h. a.k. z auyilio. io. ſcrti ſit pportio. c.e. ad.a.b. ze fad\n4.h. 2. 4. c.ad.a.k. pportio vna: ochinc a tribꝰ punctis. b.b. k. ptrabant ſer lince\nb. l. equidiſtans linee. a.b. 2. b. m. equidiſtans linec. a. R.iteꝑ.b.l. equidiſtãs linee.\na.h. 2.b. n. equidiſtans linee. a. R rurſus quoqz.l.n. equidiſtans. a.b. 2.R.m. eoui\ndiſtans. a.b. amplius aũt ptrabant. m.p. equidiſtans. b.l.2. p.l.equidiſtans. b. m\nptrabar quoqz z linea. p.n. eritqz cõpletũ ſolidũ palellogramũ. a. p. quod oico cẽ\nfimile ſolido.c. d. boc aũt ex bione ſilium ſupficleꝑ z oione ſilium corpoy ſi carumn\nmemineris facile cõcludes\n\nropoſitio .26.\n\nJ ſupficies aliqua lolidu palellogramũ ſup ouas quaſlibz\noppoſitas ſupficics eius terminales ⁊ ſup eax onas oiaͬ\nmetros ſecet eãdẽ ſupficiẽ corpꝰillnd p equalia ſecare ne\nceſſe eſt. TOit coipus. a. b. ſolidu palclogramu de quo ſit poſirum\nl ꝙ ſupficies. a. b. c. d. ſccet iplũ ſup oiametros ouax ſupcrficierũ op,\npolitay iplũ ſoiidu termninatiu q ſint. a. d.2.c.b,oico q ipla oiuidi iſtud ſoliduz",
+    "ocr_snapshot": "ocr/Q16.xml"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 72,
+    "screening_rank": 1,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/72?variant=preview",
+    "image_path": "pool_images/Basel_1537_0072.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0072.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First Campanus construction and Greek-letter counterpart",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0072.png",
+    "crop_box": [
+      0,
+      180,
+      1163,
+      774
+    ],
+    "id": "Q17",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The centre-joining argument preserves internal and external contact cases and the checked a.b.c.d identifiers; figure association is recoverable.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 72,
+      "kind": "Latin construction with figure wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First Campanus proposition in target is 11",
+        "A line through the centres of two touching circles necessarily passes through the contact",
+        "Proof has the centre-connecting line a.b.c.d",
+        "Both internal and external contact cases are retained"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "bce7f49d09a4e39c853683a2d401fe7632f016cc74265d00be423adc1fde83f9",
+    "artifact_sha256": "12a1960394b295fe8ece650145f126e73a4411f56e07687a4eead7a80c7c44a3",
+    "ocr_candidates": [],
+    "ocr_error": "No OCR annotation found in saved or current public annotation inventory"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 159,
+    "screening_rank": 3,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/159?variant=preview",
+    "image_path": "pool_images/Basel_1537_0159.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0159.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete theorem and first proof identifiers",
+    "review_status": "Human-confirmed scoped failure",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0159.png",
+    "crop_box": [
+      0,
+      180,
+      1147,
+      1026
+    ],
+    "id": "Q19",
+    "provisional_assessment": "Fail",
+    "assessment_basis": "Owner M confirms print e c ad c d but model e c ad d: c omitted from segment label in reciprocal-side proof.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 159,
+      "kind": "reciprocal-side theorem and proof wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Campanus Proposition 13",
+        "Two equal parallelograms with one equal angle have reciprocal sides around that angle",
+        "Conversely reciprocal sides around equal angles give equal surfaces",
+        "Both directions of the theorem must be preserved",
+        "The paragraph wraps to the left of the L-shaped figure then continues below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "969204c680b3a1f3b8542a720872b2174a2cc6fd795df0fb8d0c429bf3596123",
+    "artifact_sha256": "f9d90d2f6ce189328d203f9f91a466b916c8d8d3690f37e9b947cb745eafd635",
+    "ocr_candidates": [],
+    "ocr_error": "No OCR annotation found in saved or current public annotation inventory"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 366,
+    "screening_rank": 4,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/366?variant=preview",
+    "image_path": "pool_images/Basel_1537_0366.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0366.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete theorem and identifiers around diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0366.png",
+    "crop_box": [
+      0,
+      180,
+      1112,
+      972
+    ],
+    "id": "Q20",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Upper Latin-letter and lower Greek-letter angle arguments remain separate; the checked parallel-line roles are retained. Printed apparent errors are preserved with editorial notes rather than silently replaced.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 366,
+      "kind": "solid-angle theorem and two labeled figures",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Campanus Proposition 10",
+        "ab and ac meet at a; ed and df meet at d and are respectively parallel",
+        "The two line pairs are not in one plane; their included angles are equal",
+        "Lower Zamberti theorem gives the corresponding Greek-letter formulation",
+        "Do not combine labels from the upper Latin-letter figure with the lower Greek-letter figure"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "19f60e2799356126b6ca2a6e88f9598a08d079c04c5fc7ff026b43c758165f6a",
+    "artifact_sha256": "815808c60a907b13883a22c2fc94547549c1987b3aa2e470d5ab75e9fbddc98d",
+    "ocr_candidates": [],
+    "ocr_error": "No OCR annotation found in saved or current public annotation inventory"
+  }
+]

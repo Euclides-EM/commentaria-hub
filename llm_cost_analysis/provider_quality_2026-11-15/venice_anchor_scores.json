@@ -1,0 +1,122 @@
+[
+  {
+    "page": 62,
+    "reference": "Ceterarum autem figurarum",
+    "issue": "Word recognition: Ceterarum / autem",
+    "selection": "Prior probability page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 3,
+      "cer": 0.13043478260869565,
+      "start": 1132,
+      "end": 1156,
+      "matched_normalized": "leterarumauteinfigurarum"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 1128,
+      "end": 1151,
+      "matched_normalized": "ceterarumautemfigurarum"
+    }
+  },
+  {
+    "page": 100,
+    "reference": "g.c.est equalis.k.c.pars videlicet toti",
+    "issue": "Point k misread as R; mathematical point identification",
+    "selection": "Prior probability page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 2,
+      "cer": 0.06451612903225806,
+      "start": 990,
+      "end": 1021,
+      "matched_normalized": "gcestequalisrcparsvidclicettoti"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 981,
+      "end": 1012,
+      "matched_normalized": "gcestequaliskcparsvidelicettoti"
+    }
+  },
+  {
+    "page": 203,
+    "reference": "linee.d.h.sit equale eisdẽ ex penultima primi",
+    "issue": "Point h misread as b; geometric equality",
+    "selection": "Prior probability page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 3,
+      "cer": 0.08108108108108109,
+      "start": 1260,
+      "end": 1297,
+      "matched_normalized": "lineedbsitcqualeeisdeexpenulrimaprimi"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 1263,
+      "end": 1300,
+      "matched_normalized": "lineedhsitequaleeisdeexpenultimaprimi"
+    }
+  },
+  {
+    "page": 234,
+    "reference": "maiori spere corpus.72.basium",
+    "issue": "72 bases omitted in the earlier output",
+    "selection": "Prior probability page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 6,
+      "cer": 0.24,
+      "start": 1318,
+      "end": 1340,
+      "matched_normalized": "maionspereconpusbasuum"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 1320,
+      "end": 1345,
+      "matched_normalized": "maiorisperecorpus72basium"
+    }
+  },
+  {
+    "page": 202,
+    "reference": "primi linea.l.c.linea.h.k",
+    "issue": "Segment h.k misread as b.E",
+    "selection": "Prior low-confidence challenge page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 4,
+      "cer": 0.21052631578947367,
+      "start": 1112,
+      "end": 1131,
+      "matched_normalized": "primilincalclincabe"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 1101,
+      "end": 1120,
+      "matched_normalized": "primilinealclineahk"
+    }
+  },
+  {
+    "page": 109,
+    "reference": "quare per.16.diffinitionẽ erunt",
+    "issue": "Definition 16 garbled as is; reasoning reference",
+    "selection": "Prior high-confidence control page; post-hoc readable anchor",
+    "OpenAI_directory": {
+      "errors": 3,
+      "cer": 0.1111111111111111,
+      "start": 1006,
+      "end": 1033,
+      "matched_normalized": "quareperisoiffinitioneerunt"
+    },
+    "Fable_page": {
+      "errors": 0,
+      "cer": 0.0,
+      "start": 980,
+      "end": 1007,
+      "matched_normalized": "quareper16diffinitioneerunt"
+    }
+  }
+]

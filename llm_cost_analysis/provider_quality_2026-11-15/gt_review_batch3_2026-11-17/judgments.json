@@ -1,0 +1,32 @@
+[
+  {
+    "card": "K",
+    "challenge_id": "Q14",
+    "edition": "Venice_1482",
+    "page": 248,
+    "question": "Is moving all three diagram descriptions after Proposition 15, without explicitly associating the cube with the preceding proof, acceptable for your transcription?",
+    "answer": "Acceptable—the descriptions and text identify the figures sufficiently",
+    "scope": "Diagram placement and recoverable association only; not whole-page certification",
+    "date": "2026-11-17"
+  },
+  {
+    "card": "L",
+    "challenge_id": "Q18",
+    "edition": "Basel_1537",
+    "page": 61,
+    "question": "Does the AI faithfully preserve the printed construction labels: longer side βε; extension to ζ; εζ equal to εδ; βζ bisected at η?",
+    "answer": "Cannot tell",
+    "scope": "Construction labels; unresolved, neither accepted nor failed",
+    "date": "2026-11-17"
+  },
+  {
+    "card": "M",
+    "challenge_id": "Q19",
+    "edition": "Basel_1537",
+    "page": 159,
+    "question": "Is e c ad d faithful, or does the print say e c ad c d?",
+    "answer": "Wrong—the print says e c ad c d",
+    "scope": "Missing c in a segment label in the reciprocal-side proof; owner-confirmed scoped failure, not whole-page scoring",
+    "date": "2026-11-17"
+  }
+]

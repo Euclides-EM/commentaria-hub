@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-16",
+  "screened_images": 60,
+  "selected_challenges": 20,
+  "primary_regions": 16,
+  "owner_judgments_verified": 7,
+  "human_confirmed_failures": [
+    "A",
+    "E"
+  ],
+  "source_hash_checks": "passed",
+  "local_HTML_targets": 61,
+  "review_UI_javascript_syntax": "passed",
+  "isolated_rating_storage_and_display": "passed",
+  "pdf": {
+    "pages": 11,
+    "link_annotations": 7,
+    "text_characters": 15080
+  },
+  "visual_review": "All 11 rendered pages inspected in contact sheets; mathematical cards, focused crops, glyph substitution and diagram-wrap illustration checked at full rendered resolution."
+}

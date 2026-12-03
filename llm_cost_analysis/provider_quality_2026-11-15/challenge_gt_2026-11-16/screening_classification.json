@@ -1,0 +1,1148 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 77,
+    "screening_rank": 1,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/77?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0077.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0077.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 31,
+    "screening_rank": 2,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/31?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0031.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0031.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 35,
+    "screening_rank": 3,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/35?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0035.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0035.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 69,
+    "screening_rank": 4,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/69?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0069.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0069.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 37,
+    "screening_rank": 5,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/37?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0037.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0037.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 79,
+    "screening_rank": 6,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/79?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0079.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0079.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 63,
+    "screening_rank": 7,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/63?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0063.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0063.md",
+    "categories": [
+      "stacked calculations",
+      "parallel calculation streams"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 67,
+    "screening_rank": 8,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/67?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0067.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0067.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 38,
+    "screening_rank": 9,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/38?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0038.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0038.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 9,
+    "screening_rank": 10,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/9?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0009.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0009.md",
+    "categories": [
+      "marginal notes"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 8,
+    "screening_rank": 11,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/8?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0008.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0008.md",
+    "categories": [
+      "mixed-script prose",
+      "marginal notes"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 71,
+    "screening_rank": 12,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/71?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0071.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0071.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 93,
+    "screening_rank": 1,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/93?variant=preview",
+    "image_path": "pool_images/Paris_1794_0093.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0093.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 240,
+    "screening_rank": 2,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/240?variant=preview",
+    "image_path": "pool_images/Paris_1794_0240.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0240.md",
+    "categories": [
+      "mathematical labels",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 386,
+    "screening_rank": 3,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/386?variant=preview",
+    "image_path": "pool_images/Paris_1794_0386.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0386.md",
+    "categories": [
+      "blank or bleed-through only"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 218,
+    "screening_rank": 4,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/218?variant=preview",
+    "image_path": "pool_images/Paris_1794_0218.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0218.md",
+    "categories": [
+      "mathematical labels",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 309,
+    "screening_rank": 5,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/309?variant=preview",
+    "image_path": "pool_images/Paris_1794_0309.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0309.md",
+    "categories": [
+      "ordinary prose"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 212,
+    "screening_rank": 6,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/212?variant=preview",
+    "image_path": "pool_images/Paris_1794_0212.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0212.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 237,
+    "screening_rank": 7,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/237?variant=preview",
+    "image_path": "pool_images/Paris_1794_0237.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0237.md",
+    "categories": [
+      "mathematical labels",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 159,
+    "screening_rank": 8,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/159?variant=preview",
+    "image_path": "pool_images/Paris_1794_0159.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0159.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 308,
+    "screening_rank": 9,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/308?variant=preview",
+    "image_path": "pool_images/Paris_1794_0308.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0308.md",
+    "categories": [
+      "footnote stream"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 191,
+    "screening_rank": 10,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/191?variant=preview",
+    "image_path": "pool_images/Paris_1794_0191.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0191.md",
+    "categories": [
+      "primed identifiers",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 377,
+    "screening_rank": 11,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/377?variant=preview",
+    "image_path": "pool_images/Paris_1794_0377.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0377.md",
+    "categories": [
+      "blank or bleed-through only"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 246,
+    "screening_rank": 12,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/246?variant=preview",
+    "image_path": "pool_images/Paris_1794_0246.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0246.md",
+    "categories": [
+      "inequalities",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 29,
+    "screening_rank": 1,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/29?variant=preview",
+    "image_path": "pool_images/Seville_1576_0029.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0029.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 187,
+    "screening_rank": 2,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/187?variant=preview",
+    "image_path": "pool_images/Seville_1576_0187.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 69,
+    "screening_rank": 3,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/69?variant=preview",
+    "image_path": "pool_images/Seville_1576_0069.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0069.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 209,
+    "screening_rank": 4,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/209?variant=preview",
+    "image_path": "pool_images/Seville_1576_0209.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0209.md",
+    "categories": [
+      "mathematical labels"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 233,
+    "screening_rank": 5,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/233?variant=preview",
+    "image_path": "pool_images/Seville_1576_0233.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0233.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 103,
+    "screening_rank": 6,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/103?variant=preview",
+    "image_path": "pool_images/Seville_1576_0103.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0103.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 182,
+    "screening_rank": 7,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/182?variant=preview",
+    "image_path": "pool_images/Seville_1576_0182.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0182.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 149,
+    "screening_rank": 8,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/149?variant=preview",
+    "image_path": "pool_images/Seville_1576_0149.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0149.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 192,
+    "screening_rank": 9,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/192?variant=preview",
+    "image_path": "pool_images/Seville_1576_0192.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0192.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 74,
+    "screening_rank": 10,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/74?variant=preview",
+    "image_path": "pool_images/Seville_1576_0074.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0074.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 226,
+    "screening_rank": 11,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/226?variant=preview",
+    "image_path": "pool_images/Seville_1576_0226.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0226.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 229,
+    "screening_rank": 12,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/229?variant=preview",
+    "image_path": "pool_images/Seville_1576_0229.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0229.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 187,
+    "screening_rank": 1,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/187?variant=preview",
+    "image_path": "pool_images/Venice_1482_0187.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 248,
+    "screening_rank": 2,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/248?variant=preview",
+    "image_path": "pool_images/Venice_1482_0248.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0248.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 92,
+    "screening_rank": 3,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/92?variant=preview",
+    "image_path": "pool_images/Venice_1482_0092.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0092.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 205,
+    "screening_rank": 4,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/205?variant=preview",
+    "image_path": "pool_images/Venice_1482_0205.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0205.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 113,
+    "screening_rank": 5,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/113?variant=preview",
+    "image_path": "pool_images/Venice_1482_0113.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0113.md",
+    "categories": [
+      "mathematical labels",
+      "diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 15,
+    "screening_rank": 6,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/15?variant=preview",
+    "image_path": "pool_images/Venice_1482_0015.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0015.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 126,
+    "screening_rank": 7,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/126?variant=preview",
+    "image_path": "pool_images/Venice_1482_0126.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0126.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 154,
+    "screening_rank": 8,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/154?variant=preview",
+    "image_path": "pool_images/Venice_1482_0154.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0154.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 222,
+    "screening_rank": 9,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/222?variant=preview",
+    "image_path": "pool_images/Venice_1482_0222.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0222.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 27,
+    "screening_rank": 10,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/27?variant=preview",
+    "image_path": "pool_images/Venice_1482_0027.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0027.md",
+    "categories": [
+      "mathematical labels",
+      "diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 149,
+    "screening_rank": 11,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/149?variant=preview",
+    "image_path": "pool_images/Venice_1482_0149.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0149.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 69,
+    "screening_rank": 12,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/69?variant=preview",
+    "image_path": "pool_images/Venice_1482_0069.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0069.md",
+    "categories": [
+      "mathematical labels",
+      "handwritten margin",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 72,
+    "screening_rank": 1,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/72?variant=preview",
+    "image_path": "pool_images/Basel_1537_0072.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0072.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 61,
+    "screening_rank": 2,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/61?variant=preview",
+    "image_path": "pool_images/Basel_1537_0061.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0061.md",
+    "categories": [
+      "Latin and Greek labels",
+      "multiple diagram association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 159,
+    "screening_rank": 3,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/159?variant=preview",
+    "image_path": "pool_images/Basel_1537_0159.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0159.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 366,
+    "screening_rank": 4,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/366?variant=preview",
+    "image_path": "pool_images/Basel_1537_0366.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0366.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 215,
+    "screening_rank": 5,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/215?variant=preview",
+    "image_path": "pool_images/Basel_1537_0215.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0215.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 342,
+    "screening_rank": 6,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/342?variant=preview",
+    "image_path": "pool_images/Basel_1537_0342.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0342.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 109,
+    "screening_rank": 7,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/109?variant=preview",
+    "image_path": "pool_images/Basel_1537_0109.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0109.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 130,
+    "screening_rank": 8,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/130?variant=preview",
+    "image_path": "pool_images/Basel_1537_0130.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0130.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 420,
+    "screening_rank": 9,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/420?variant=preview",
+    "image_path": "pool_images/Basel_1537_0420.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0420.md",
+    "categories": [
+      "Latin and Greek labels",
+      "multiple diagram association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 138,
+    "screening_rank": 10,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/138?variant=preview",
+    "image_path": "pool_images/Basel_1537_0138.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0138.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 19,
+    "screening_rank": 11,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/19?variant=preview",
+    "image_path": "pool_images/Basel_1537_0019.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0019.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 293,
+    "screening_rank": 12,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/293?variant=preview",
+    "image_path": "pool_images/Basel_1537_0293.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0293.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison"
+  }
+]

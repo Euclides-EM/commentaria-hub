@@ -1,0 +1,26 @@
+[
+  {
+    "raw_page": 72,
+    "current_page": 72,
+    "whole_page_text_similarity": 93.37988826815642,
+    "basis": "Best whole-page text match; selected mathematical statement also visually checked against fetched scan"
+  },
+  {
+    "raw_page": 61,
+    "current_page": 61,
+    "whole_page_text_similarity": 96.82841738027275,
+    "basis": "Best whole-page text match; selected mathematical statement also visually checked against fetched scan"
+  },
+  {
+    "raw_page": 159,
+    "current_page": 159,
+    "whole_page_text_similarity": 94.489046128725,
+    "basis": "Best whole-page text match; selected mathematical statement also visually checked against fetched scan"
+  },
+  {
+    "raw_page": 366,
+    "current_page": 366,
+    "whole_page_text_similarity": 91.81652332551472,
+    "basis": "Best whole-page text match; selected mathematical statement also visually checked against fetched scan"
+  }
+]
