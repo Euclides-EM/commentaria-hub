@@ -23,6 +23,7 @@ import (
 
 type EditionCSV struct {
 	itemsMetadataDir string
+	imagesDir        string
 	cacheStore       *cache.Cache
 	onDelete         func(key string)
 }
@@ -50,9 +51,10 @@ var (
 	cacheWarmupError = fmt.Errorf("try again in a few moments when cache warmup is complete")
 )
 
-func NewEditionCSV(itemsMetadataDir string, onDelete func(key string)) *EditionCSV {
+func NewEditionCSV(itemsMetadataDir, imagesDir string, onDelete func(key string)) *EditionCSV {
 	return &EditionCSV{
 		itemsMetadataDir: itemsMetadataDir,
+		imagesDir:        imagesDir,
 		cacheStore:       cache.NewCache(),
 		onDelete:         onDelete,
 	}
@@ -586,19 +588,8 @@ func (s *EditionCSV) DeleteEdition(key string) error {
 	if !s.cacheStore.IsWarm() {
 		return cacheWarmupError
 	}
-	for _, rel := range []string{
-		relItemsManuscript, relItemsPrint, relMDManuscript, relMDPrint,
-		relReviews, relShelfmarks, relTranscriptions, relTranslations,
-		relCorpuses, relBibliography, relVisualElements,
-		relVisualElementsEx, relLocators,
-	} {
-		if err := csv.DeleteRows(s.csvPath(rel), "key", key); err != nil {
-			return fmt.Errorf("error deleting edition from %s: %w", rel, err)
-		}
-	}
-	// cluster_items uses item_key for edition membership
-	if err := csv.DeleteRows(s.csvPath(relClusterItems), "item_key", key); err != nil {
-		return fmt.Errorf("error deleting edition from cluster items: %w", err)
+	if err := s.removeEditionData(key); err != nil {
+		return fmt.Errorf("error deleting edition %s: %w", key, err)
 	}
 	s.cacheStore.Delete(key)
 	s.onDelete(key)

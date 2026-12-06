@@ -1010,3 +1010,8 @@ func cloneResultWithAnnotationID(res *feature.Result, annotationID string) *feat
 
 	return &clone
 }
+
+func (s *FeatureResultSql) DeleteEditionResults(editionID string) error {
+	_, err := s.db.Exec(`DELETE FROM edition_feature_results WHERE edition_id = ?`, editionID)
+	return err
+}

@@ -293,5 +293,8 @@ func (e *Edition) DeleteEdition(key string) error {
 	if err := e.editionStore.DeleteEdition(key); err != nil {
 		return fmt.Errorf("failed to delete edition %s: %w", key, err)
 	}
+	if err := e.featureResultStore.DeleteEditionResults(key); err != nil {
+		return fmt.Errorf("failed to delete feature results for edition %s: %w", key, err)
+	}
 	return nil
 }
