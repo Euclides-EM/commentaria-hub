@@ -1,0 +1,12 @@
+{
+  "cases": 19,
+  "images": 19,
+  "ocr_text_available": 16,
+  "missing_local_links": [],
+  "groups": {
+    "OpenAI success": 6,
+    "Fable success": 9,
+    "OpenAI fail": 2,
+    "Fable fail": 2
+  }
+}

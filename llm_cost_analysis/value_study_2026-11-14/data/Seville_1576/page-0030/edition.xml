@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="30"></pb>
+      <div type="transcription" n="30">
+        <ab xml:id="transcription_anon_blk_page_30_1" type="running-title">
+          <l xml:id="line_page_30_1_1">LIBRO PRIMERO DE</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_2" type="paragraph">
+          <l xml:id="line_page_30_2_1">ſon tambien entre ſi yguales,luego la linea. A L.es ygual a la B C.Haſe pues tirado deſde el punto dado. A.la linea recta. A L.ygual a la linea recta dada.B C. Lo qual cõuino hazerſe</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_3" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_30_3_1">Problema tercero,Propoſicion tercera.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_4" type="curated-heading" subtype="problems" n="2">
+          <l xml:id="line_page_30_4_1">Problema tercero,Propoſicion tercera.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_5" type="header2">
+          <l xml:id="line_page_30_5_1">Problema tercero,Propoſicion tercera.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_6" type="paragraph">
+          <l xml:id="line_page_30_6_1">¶Dadas dos lineas rectas deſiguales, cortar dela mayor vna linea recta ygual a la menor.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_7" type="paragraph">
+          <l xml:id="line_page_30_7_1">Sean dos lineas rectas dadas deſiguales. A B.y. C. de las quales ſea, A B.la mayor,conuiene cortar de la, A B.mayor vna linea recta ygual a la.C.menor Tireſe(por la.z.ppoſiciõ)deſde el puncto. A.vna linea ygual a la linea recta.C.y ſobre el cẽtro. A y la diſtantia, A D.deſe (por la tercera petitiõ)el circulo.D E Z Y porque el puncto. A.escentro del circulo. D E Z.es ygual la linea. A E.a la A D. y la linea. C. es ygual a la miſma. A.D, luego ambas. A E.y la,C. ſon yguales a la miſma. A D.por lo qual tãbien la linea,A E.es gual
+            <note ana="printer-error-correction"> [correction: ygual]</note> a la.C. Dadas pues las dos lineas retas deſiguales. A B.C. ſe ha cortado dela. A B.mayor,la. A E.ygual a la.C.menor lo qual cõuenia hazerſe.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_8" type="diagram">
+          <l xml:id="line_page_30_8_1">circle about centre A with Z at top, points D and E on the circumference, a line from A through E extended to B outside the circle, and a separate horizontal line labelled C below</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_9" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_30_9_1">Theorema primero, Propoſition quarta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_10" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_30_10_1">Theorema primero, Propoſition quarta.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_11" type="header2">
+          <l xml:id="line_page_30_11_1">Thorema
+            <note ana="printer-error-correction"> [correction: Theorema]</note> primero, Propoſition quarta.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_12" type="paragraph">
+          <l xml:id="line_page_30_12_1">Si dos triangulos tuuieren los dos lados yguales a los dos lados el vno y el otro al otro y al otro,y el angulo ygual al angulo cõtenido de bajo de yguales lineas rectas,tendran la baſis ygual ala baſis,y elvn triãgulo ſera ygual al o</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_30_13" type="catchword">
+          <l xml:id="line_page_30_13_1">tro</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

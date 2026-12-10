@@ -1,0 +1,16 @@
+[
+  {
+    "edition": "Strasbourg_1564",
+    "page": 194,
+    "edits": 1,
+    "reading": "Printed progrediatur; initial-import output progreditur",
+    "interpretation": "Diplomatic verb-form discrepancy; meaning remains recognizable; not a demonstrated broken proof"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 30,
+    "edits": 3,
+    "reading": "Reference 2.proposici\u00f5 versus raw z.ppo\u017fici\u00f5",
+    "interpretation": "Historical 2/z shape and abbreviation rendering; citation/glyph issue requires specialist adjudication; no demonstrated broken proof in this short window"
+  }
+]

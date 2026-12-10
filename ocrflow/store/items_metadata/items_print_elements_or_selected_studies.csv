@@ -1,0 +1,355 @@
+﻿key,in_study_Angela_metadata,in_study_axiomatics_16,in_study_dh,in_study_dotted_lines,in_study_origin_eip_csv,has_elements_metadata,has_public_domain_or_noc_nc_fac,transcription_status,reprint_of,author_or_editor,city,language,volumes,year
+London_1685a,false,false,false,false,true,true,false,,,"Claude-François Milliet Dechales, Reeve Williams",London,ENGLISH,1,1685
+London_1703,false,false,false,false,true,true,false,,,"Claude-François Milliet Dechales, Reeve Williams",London,ENGLISH,1,1703
+Leipzig_1577,false,false,false,false,true,true,true,,,"Joachim Kammermeister, Moritz Valentin Steinmetz",Leipzig,LATIN,1,1577
+Strasbourg_1570,false,false,false,false,true,true,true,,,Conrad Dasypodius,Strasbourg,"GREEK, LATIN",1,1570
+Strasbourg_1599,false,false,false,false,true,true,false,,,Conrad Dasypodius (?),Strasbourg,LATIN,1,1599
+Wittenberg_1609,false,false,false,true,true,true,false,,Wittenberg_1634,Ambrosius Rhode,Wittenberg,LATIN,1,1609
+Wittenberg_1634,false,false,false,true,true,true,false,,Wittenberg_1609,Ambrosius Rhode,Wittenberg,LATIN,1,1634
+Wittenberg_1661,false,false,false,false,true,true,false,,,Ambrosius Rhode,Wittenberg,LATIN,1,1661
+Basel_1550,true,true,true,true,true,true,true,Train to improve segmentation,,Johannes Scheubel,Basel,LATIN,1,1550
+Florence_1690,false,false,false,false,true,true,false,,,Vincenzio Viviani,Florence,ITALIAN,1,1690
+Bologna_1686,false,false,false,false,true,true,false,,Bologna_1651,Giovanni Ricci,Bologna,ITALIAN,1,1686
+Brussels_1688,false,false,false,false,true,true,false,,,Sebastián Fernández de Medrano,Brussels,SPANISH,1,1688
+Paris_1609,false,false,false,false,false,true,false,,,Didier Dounot,Paris,FRENCH,,1609
+Paris_1610,false,false,false,true,true,true,false,,Paris_1613,Didier Dounot,Paris,FRENCH,1,1610
+Kiel_and_Leipzig_1699,false,false,false,false,true,true,true,Completed,,Samuel Reyher,"Kiel, Leipzig",GERMAN,1,1699
+Lyon_1690,false,false,false,false,true,true,false,,,"Claude-François Milliet Dechales, Amatus Varcin",Lyon,LATIN,1,1690
+Cambridge_1655,true,true,true,false,true,true,true,Train to improve segmentation,,Isaac Barrow,Cambridge,LATIN,1,1655
+London_1659,false,false,false,false,true,true,false,,,Isaac Barrow,London,LATIN,1,1659
+Osnabrück_1676,false,false,false,false,true,true,false,,,Isaac Barrow,Osnabrück,LATIN,1,1676
+London_1678,false,false,false,false,true,true,true,,London_1685,Isaac Barrow,London,LATIN,1,1678
+London_1685,false,false,false,false,true,true,false,,London_1678,Isaac Barrow,London,LATIN,1,1685
+London_1687,false,false,false,false,true,true,false,,London_1678,Isaac Barrow,London,LATIN,1,1687
+Paris_1643,false,false,false,false,false,true,false,,,Pierre Bourdín,Paris,FRENCH,,1643
+Milan_1671,false,false,false,false,true,true,false,,,Pietro Paolo Caravaggi,Milan,ITALIAN,1,1671
+Paris_1683,false,false,false,false,true,true,false,,Paris_1682,Claude-François Milliet Dechales,Paris,FRENCH,1,1683
+Paris_1690,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Paris,FRENCH,1,1690
+Paris_1677a,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Paris,FRENCH,1,1677
+Augsburg_1555,false,false,false,true,true,true,true,,,Johannes Scheubel,Augsburg,GERMAN,1,1555
+Rotterdam_1661,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Rotterdam,DUTCH,1,1661
+Amsterdam_1700b,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Amsterdam,DUTCH,1,1700
+Amsterdam_1701,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Amsterdam,DUTCH,1,1701
+Ansbach_1610,false,false,false,true,true,true,true,,,Simon Marius,Ansbach,"GERMAN, LATIN",1,1610
+Amsterdam_1662,false,false,false,false,true,true,false,,,Frans van Schooten,Amsterdam,DUTCH,1,1662
+Oxford_1701,true,true,true,false,true,true,true,Train to improve segmentation,,John Keill,Oxford,LATIN,1,1701
+Paris_1598a,true,false,true,true,true,true,false,Open Questions,,Jean Errard,Paris,FRENCH,1,1598
+Paris_1605,false,false,false,false,true,true,true,,,Jean Errard,Paris,FRENCH,1,1605
+Paris_1629,false,false,false,false,true,true,false,,,Jean Errard,Paris,FRENCH,1,1629
+Paris_1640,false,false,false,false,false,true,false,,,Jacques-Alexandre Le Tenneur,Paris,FRENCH,,1640
+Paris_1565,false,false,false,true,true,true,false,,Paris_1565a,Pierre Forcadel,Paris,FRENCH,1,1565
+Paris_1564,true,true,true,true,true,true,false,Open Questions,,Pierre Forcadel,Paris,FRENCH,1,1564
+Paris_1654a,true,false,false,false,true,true,true,,,Georges Fournier,Paris,FRENCH,1,1654
+Brussels_1701,false,false,false,false,true,true,false,,,Sebastián Fernández de Medrano,Brussels,SPANISH,1,1701
+Seville_1576,true,true,true,true,true,true,true,Completed,,Rodorigo de Zamorano,Seville,SPANISH,1,1576
+Brussels_1689,false,false,false,false,true,true,true,,,Jacobo Kresa,Brussels,SPANISH,1,1689
+Lyon_1672,true,true,true,false,true,true,true,Manual Curation,,Claude-François Milliet Dechales,Lyon,FRENCH,1,1672
+Paris_1682,false,false,false,false,true,true,false,,Paris_1683,Claude-François Milliet Dechales,Paris,FRENCH,1,1682
+Amsterdam_1700,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Amsterdam,FRENCH,1,1700
+Madrid_1665,false,false,false,false,true,true,false,,,"Antonio de Nájera, Juan de la Rocha",Madrid,SPANISH,1,1665
+Paris_1566a,false,false,false,true,true,true,true,,,Pierre Forcadel,Paris,FRENCH,1,1566
+Amsterdam_1702,false,false,false,false,true,true,false,,,Henrick Coets,Amsterdam,DUTCH,1,1702
+Leiden_1617,false,false,false,false,true,true,false,,,Frans van Schooten,Leiden,DUTCH,1,1617
+Siena_1691,false,false,false,false,true,true,false,,,Elias Astorinus,Siena,LATIN,1,1691
+Paris_1551,false,false,false,true,true,true,false,,Paris_1544,Oronce Finé,Paris,"LATIN, GREEK",1,1551
+Paris_1536,true,true,true,true,true,true,true,Completed,,Oronce Finé,Paris,"LATIN, GREEK",1,1536
+Paris_1544,false,false,false,true,true,true,true,,Paris_1551,Oronce Finé,Paris,"LATIN, GREEK",1,1544
+London_1680–81,false,false,false,false,true,true,false,,,Jonas Moore,London,ENGLISH,2,1680/1681
+Pesaro_1619,false,false,false,false,true,true,false,,Pesaro_1572,"Federico Commandino, Valerio Spacciuoli",Pesaro,LATIN,1,1619
+Strasbourg_1564,false,true,true,false,true,true,true,OCR running,,Conrad Dasypodius,Strasbourg,"GREEK, LATIN",1,1564
+Strasbourg_1564b,false,false,false,false,true,true,true,,,Conrad Dasypodius,Strasbourg,LATIN,1,1564
+Strasbourg_1566,false,true,true,false,true,true,true,Run LLM Corrector,,"Conrad Dasypodius, Christian Herlin",Strasbourg,"GREEK, LATIN",1,1566
+Strasbourg_1564a,false,false,false,false,true,true,false,,,Conrad Dasypodius,Strasbourg,"GREEK, LATIN",1,1564
+Bologna_1651,false,false,false,false,true,true,false,,Bologna_1686,Giovanni Ricci,Bologna,ITALIAN,1,1651
+Bologna_1651a,false,true,false,false,true,true,false,,,Giovanni Ricci,Bologna,ITALIAN,1,1651
+Amsterdam_1683,false,false,false,false,true,true,false,,,André Tacquet,Amsterdam,LATIN,1,1683
+Amsterdam_1701b,false,false,false,false,true,true,false,,,André Tacquet,Amsterdam,LATIN,1,1701
+Cambridge_1703,false,false,false,false,true,true,false,,,"André Tacquet, William Whiston",Cambridge,LATIN,1,1703
+Rome_1574,true,true,true,true,true,true,true,Completed,,Christopher Clavius,Rome,LATIN,1,1574
+Cologne_1607,false,false,false,false,true,true,false,,,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1607
+Cologne_1627,false,false,false,false,true,true,false,,,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1627
+Lyon_1660,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Lyon,LATIN,1,1660
+Lyon_1675,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Lyon,LATIN,1,1675
+Frankfurt_1674,false,false,false,false,true,true,false,,,Gaspar Schott,Frankfurt,LATIN,1,1674
+Rome_1589,false,true,false,true,true,true,true,Train to improve segmentation,,Christopher Clavius,Rome,LATIN,1,1589
+Cologne_1591,false,false,false,true,true,true,true,,,Christopher Clavius,Cologne,LATIN,1,1591
+Rome_1603,false,false,false,false,true,true,false,,,Christopher Clavius,Rome,LATIN,1,1603
+Douai_1620,false,false,false,false,true,true,false,,,Charles Malapert de Mons,Douai,LATIN,1,1620
+Douai_1625,false,false,false,false,true,true,false,,Douai_1633,Charles Malapert de Mons,Douai,LATIN,1,1625
+Rome_1629,false,false,false,false,true,true,false,,Rome_1655,"Christopher Clavius, Christoph Grienberger",Rome,LATIN,1,1629
+Douai_1633,false,false,false,false,true,true,false,,Douai_1625,Charles Malapert de Mons,Douai,LATIN,1,1633
+Paris_1643b,false,false,false,false,true,true,false,,Paris_1644a,Georges Fournier,Paris,LATIN,1,1643
+Paris_1644a,false,false,false,false,true,true,false,,Paris_1643b,Georges Fournier,Paris,LATIN,1,1644
+Antwerp_1645,true,true,true,false,true,true,true,,,Claude Richard,Antwerp,LATIN,1,1645
+Frankfurt_1654,false,false,false,false,true,true,false,,,Christopher Clavius,Frankfurt,LATIN,2,1654
+Paris_1654,false,false,true,false,true,true,true,,,Georges Fournier,Paris,LATIN,1,1654
+Rome_1655,false,false,false,false,true,true,false,,Rome_1629,"Christopher Clavius, Christoph Grienberger",Rome,LATIN,1,1655
+Lyon_1674,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Lyon,LATIN,3,1674
+Frankfurt_1607,false,false,false,false,true,true,false,,,Christopher Clavius,Frankfurt,LATIN,1,1607
+London_1654,false,false,false,false,true,true,true,,,Georges Fournier,London,LATIN,1,1654
+Cambridge_1665,false,false,false,false,true,true,false,,,Georges Fournier,Cambridge,LATIN,1,1665
+Würzburg_1661,true,true,true,false,true,true,true,Seg running,,Gaspar Schott,Würzburg,LATIN,1,1661
+Graz_1636,false,true,false,false,true,true,false,,,"Christopher Clavius, Christoph Grienberger, Jacobus Honoratus Durandus",Graz,LATIN,1,1636
+Bamberg_1677,false,false,false,false,true,true,false,,,Gaspar Schott,Bamberg,LATIN,1,1677
+Ingolstadt_1617,false,false,false,true,true,true,false,,Bologna_1629,Johann Lanz,Ingolstadt,LATIN,1,1617
+Bologna_1629,false,false,false,true,true,true,false,,Ingolstadt_1617,Johann Lanz,Bologna,LATIN,1,1629
+Antwerp_1654,true,true,true,false,true,true,true,Completed,,André Tacquet,Antwerp,LATIN,1,1654
+Antwerp_1672,false,false,false,false,true,true,false,,,André Tacquet,Antwerp,LATIN,1,1672
+Padua_1694,false,false,false,false,true,true,false,,,André Tacquet,Padua,LATIN,1,1694
+Oxford_1685,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Oxford,ENGLISH,1,1685
+London_1696,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,London,ENGLISH,1,1696
+Oxford_London_1700,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,"Oxford, London",ENGLISH,1,1700
+Amsterdam_1634,false,false,false,false,true,true,true,,,"Jan Pietersz Dou, Sebastian Curtius",Amsterdam,"GERMAN, LATIN",1,1634
+London_1686,false,false,false,false,true,true,false,,,Isaac Barrow,London,ENGLISH,1,1686
+London_1660,false,false,false,false,true,true,false,,,Isaac Barrow,London,ENGLISH,1,1660
+Amsterdam_1618,false,false,false,false,true,true,false,,,"Jan Pietersz Dou, Sebastian Curtius",Amsterdam,GERMAN,1,1618
+Venice_1482,true,true,true,true,true,true,true,Completed,,Erhard Ratdolt,Venice,LATIN,1,1482
+Arnhem_1605,false,false,true,false,true,true,true,Train to improve segmentation,,Christoffer Dybvad,Arnhem,LATIN,1,1605
+Vicenza_1491,false,false,false,false,true,true,false,,,Leonardo Achati,Vicenza,LATIN,1,1491
+Venice_1498a,false,false,false,false,false,true,false,,,Giorgio Valla,Venice,LATIN,3,1498
+Venice_1505,true,true,true,true,true,true,true,Train to improve segmentation,Venice_1510,Bartolomeo Zamberti,Venice,LATIN,1,1505
+Frankfurt_1506,false,false,false,false,true,true,false,,,Ambrosius Lacher,Frankfurt,LATIN,1,1506
+Venice_1509,false,true,false,true,true,true,true,,,Luca Pacioli,Venice,LATIN,1,1509
+Venice_1510,false,false,false,true,true,true,false,,Venice_1505,Bartolomeo Zamberti,Venice,LATIN,1,1510
+Paris_1516,false,true,false,true,true,true,false,,,Jacques Lefèvre d'Étaples,Paris,LATIN,1,1516
+Basel_1533,true,true,true,true,true,true,false,Open Questions,,Simon Grynaeus,Basel,"GREEK, LATIN",1,1533
+Basel_1537,false,false,false,true,true,true,true,Completed,Basel_1546,Christian Herlin,Basel,LATIN,1,1537
+Strasbourg_1538,false,false,false,true,true,true,false,,,Josias Rihel (?),Strasbourg,"GREEK, LATIN",1,1538
+Venice_1543,true,true,true,true,true,true,true,Train to improve segmentation,Venice_1565,Niccolò Tartaglia,Venice,ITALIAN,1,1543
+Paris_1545,false,true,false,false,true,true,false,,,Pierre de la Ramée,Paris,LATIN,1,1545
+Rome_1545,false,false,false,true,true,true,false,,,Angelo Caiani,Rome,GREEK,1,1545
+Rome_1545a,false,true,false,true,true,true,true,,,Angelo Caiani,Rome,LATIN,1,1545
+Basel_1546,false,false,false,true,true,true,false,,Basel_1558,Christian Herlin,Basel,LATIN,1,1546
+Leipzig_1549,false,true,false,true,true,true,false,,,"Joachim Kammermeister, Georg Joachim Rhäticus",Leipzig,LATIN,1,1549
+Paris_1549,false,false,false,true,true,true,false,,Paris_1558a,Pierre de la Ramée,Paris,LATIN,1,1549
+Paris_1551a,false,false,false,true,true,true,true,,,Pierre de Montdoré,Paris,LATIN,1,1551
+Paris_1552,false,false,false,false,true,true,false,,,Pierre de Montdoré,Paris,LATIN,1,1552
+Cologne_1556,false,true,false,true,true,true,true,,,Valentin Naboth,Cologne,LATIN,1,1556
+Lyon_1557,true,true,true,true,true,true,true,Completed,Geneva_1610,Jacques Peletier,Lyon,LATIN,1,1557
+Paris_1557,false,true,false,false,true,true,false,,Cologne_1564,"Jean Magnien, Étienne Gracile",Paris,LATIN,1,1557
+Basel_1558,false,false,false,true,true,true,false,,Basel_1546,Christian Herlin,Basel,LATIN,1,1558
+Paris_1558,false,false,false,false,true,true,false,,,"Jean Magnien, Étienne Gracile",Paris,LATIN,1,1558
+Paris_1558a,false,false,false,true,true,true,false,,Paris_1549,Pierre de la Ramée,Paris,LATIN,1,1558
+Strasbourg_1559,false,false,false,true,true,true,false,,,,Strasbourg,"GREEK, LATIN",1,1559
+Basel_1562,true,true,true,true,true,true,true,Completed,,Wilhelm Xylander,Basel,GERMAN,1,1562
+Cologne_1564,false,false,false,true,true,true,true,,Paris_1557,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1564
+Wittenberg_1564,false,false,false,true,true,true,true,,,Joannes Sthen,Wittenberg,"GREEK, LATIN",1,1564
+Venice_1565,false,false,false,true,true,true,false,,Venice_1569,Niccolò Tartaglia,Venice,ITALIAN,1,1565
+Paris_1566,true,true,true,true,true,true,true,Completed,,François de Foix-Candale,Paris,LATIN,1,1566
+Venice_1569,false,false,false,false,true,true,true,,Venice_1565,Niccolò Tartaglia,Venice,ITALIAN,1,1569
+London_1570,true,true,true,true,true,true,true,Manual Curation,,"Henry Billingsley, John Dee",London,ENGLISH,1,1570
+Strasbourg_1570a,false,false,false,false,true,true,true,,,Conrad Dasypodius,Strasbourg,"GREEK, LATIN",1,1570
+Strasbourg_1571,false,false,false,false,true,true,false,,,Conrad Dasypodius,Strasbourg,LATIN,1,1571
+Strasbourg_1571a,false,false,false,false,true,true,false,,,Conrad Dasypodius,Strasbourg,LATIN,1,1571
+Pesaro_1572,true,true,true,true,true,true,true,Manual Curation,Pesaro_1619,Federico Commandino,Pesaro,LATIN,1,1572
+Paris_1573,false,false,false,false,true,true,true,,Paris_1598,"Jean Magnien, Étienne Gracile",Paris,LATIN,1,1573
+Urbino_1575,false,true,false,true,true,true,true,,Pesaro_1619a,"Federico Commandino, Valerio Spacciuoli",Urbino,ITALIAN,1,1575
+Venice_1575,false,false,false,true,true,true,false,,,Francesco Maurolico,Venice,LATIN,1,1575
+Paris_1578,false,false,false,false,true,true,true,,,François de Foix-Candale,Paris,LATIN,1,1578
+Cologne_1580,false,false,false,false,true,true,true,,Cologne_1587,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1580
+Venice_1585,false,false,false,true,true,true,false,,Venice_1565,Niccolò Tartaglia,Venice,ITALIAN,1,1585
+Venice_1586,false,false,false,true,true,true,false,,Venice_1565,Niccolò Tartaglia,Venice,ITALIAN,1,1586
+Cologne_1587,false,false,false,false,true,true,false,,Cologne_1580,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1587
+Rome_1594,false,true,false,false,true,true,false,,,Nasir al-Din al-Tusi,Rome,"ARABIC, LATIN",1,1594
+Paris_1598,false,false,false,false,true,true,false,,Paris_1573,"Jean Magnien, Étienne Gracile",Paris,LATIN,1,1598
+Cologne_1600,false,false,false,false,true,true,false,,Cologne_1612,"Jean Magnien, Étienne Gracile",Cologne,LATIN,1,1600
+Cologne_1602,false,false,false,false,true,true,false,,Paris_1602,François de Foix-Candale,Cologne,LATIN,1,1602
+Paris_1602,false,false,false,false,true,true,false,,Cologne_1602,François de Foix-Candale,Paris,LATIN,1,1602
+Arnhem_1603,false,false,false,true,true,true,false,,,Christoffer Dybvad,Arnhem,LATIN,1,1603
+Arnhem_1605a,false,false,true,false,true,true,true,Train to improve segmentation,,Christoffer Dybvad,Arnhem,LATIN,1,1605
+Leiden_1606,true,true,true,true,true,true,false,Open Questions,,Jan Pietersz Dou,Leiden,DUTCH,1,1606
+Beijing_1607,false,false,false,false,true,true,false,,Beijing_1611,"Xu Guangqi, Matteo Ricci",Beijing,CHINESE,1,1607
+Leiden_1607,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Leiden,DUTCH,1,1607
+Geneva_1610,false,false,false,true,true,true,false,,Lyon_1557,Jacques Peletier,Geneva,LATIN,1,1610
+Geneva_1611,false,false,false,false,true,true,false,,Geneva_1628,"Jacques Peletier, Jean de Tournes",Geneva,FRENCH,1,1611
+Beijing_1611,false,false,false,false,true,true,false,,Beijing_1607,"Xu Guangqi, Matteo Ricci",Beijing,CHINESE,1,1611
+Cologne_1612,false,false,false,false,true,true,false,,Cologne_1600,Étienne Gracile,Cologne,LATIN,1,1612
+Paris_1612,false,false,false,true,true,true,false,,,Florimond du Puy,Paris,LATIN,1,1612
+Paris_1613,false,false,false,true,true,true,false,,Paris_1610,Didier Dounot,Paris,FRENCH,1,1613
+Paris_1615,true,true,true,true,true,true,true,Completed,Paris_1621,Denis Henrion,Paris,FRENCH,1,1615
+Amsterdam_1616,false,false,false,false,true,true,false,,Amsterdam_1626,Jan Pietersz Dou,Amsterdam,DUTCH,1,1616
+Pesaro_1619a,false,false,false,true,false,true,false,,Urbino_1575,"Federico Commandino, Valerio Spacciuoli",Pesaro,ITALIAN,1,1619
+London_1620,false,false,false,false,true,true,true,,,Henry Briggs,London,"GREEK, LATIN",1,1620
+Paris_1621,false,false,false,true,true,true,false,,Paris_1631,Denis Henrion,Paris,FRENCH,1,1621
+Paris_1622,false,false,false,false,true,true,false,,,Pierre Le Mardelé,Paris,"FRENCH, LATIN",1,1622
+Paris_1623,false,false,false,false,true,true,false,,,Denis Henrion,Paris,FRENCH,1,1623
+Paris_1624,false,false,false,false,false,true,false,,Paris_1626,Honorat de Meynier,Paris,FRENCH,1,1624
+Amsterdam_1626,false,false,false,false,true,true,false,,Amsterdam_1616,Jan Pietersz Dou,Amsterdam,DUTCH,1,1626
+Paris_1626a,false,false,false,false,true,true,false,,,Marin Mersenne (?),Paris,LATIN,1,1626
+Ferrara_1628,false,false,false,false,true,true,false,,,Caterino Doino,Ferrara,LATIN,1,1628
+Geneva_1628,false,false,false,false,true,true,false,,Geneva_1611,"Jacques Peletier, Jean de Tournes",Geneva,FRENCH,1,1628
+Beijing_1629,false,false,false,false,true,true,false,,,"Xu Guangqi, Matteo Ricci, Li Zhizao",Beijing,CHINESE,1,1629
+Paris_1630,false,false,false,false,true,true,false,,,Denis Henrion,Paris,FRENCH,1,1630
+Paris_1631,false,false,false,true,true,true,false,,Paris_1621,Denis Henrion,Paris,FRENCH,1,1631
+Paris_1632,false,false,false,true,true,true,true,,,Denis Henrion,Paris,FRENCH,1,1632
+Paris_1632a,false,false,false,false,true,true,false,,,Pierre Le Mardelé,Paris,FRENCH,1,1632
+Rotterdam_1632,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Rotterdam,DUTCH,1,1632
+Hamburg_1633,false,false,false,false,true,true,false,,,Jacob Willemsz,Hamburg,DUTCH,1,1633
+Paris_1634,true,false,true,false,true,true,true,Completed,Paris_1644b,Pierre Hérigone,Paris,"FRENCH, LATIN",1,1634
+Alcala_1637,false,false,false,false,true,true,false,,,Luis Carducci,Alcala,"DUTCH, LATIN",1,1637
+Hamburg_1638,false,false,false,false,true,true,false,,,Jacob Willemsz,Hamburg,DUTCH,1,1638
+Paris_1639,false,false,false,false,true,true,true,Completed,Paris_1644,Pierre Hérigone,Paris,FRENCH,1,1639
+Venice_1641,false,false,false,false,true,true,false,,,Caterino Doino,Venice,LATIN,1,1641
+Paris_1644,false,false,false,false,true,true,true,,Paris_1639,Pierre Hérigone,Paris,FRENCH,1,1644
+Paris_1644b,false,false,false,false,true,true,false,,Paris_1634,Pierre Hérigone,Paris,"FRENCH, LATIN",6,1644
+Paris_1644c,false,false,false,false,true,true,false,,,Marin Mersenne,Paris,LATIN,1,1644
+Lyon_1645,false,false,false,false,true,true,false,,,Pierre Le Mardelé,Lyon,FRENCH,1,1645
+Lyon_1646,false,false,false,false,true,true,false,,,Pierre Le Mardelé,Lyon,FRENCH,1,1646
+Rotterdam_1647,false,false,false,false,true,true,false,,Utrecht_1647,Jan Pietersz Dou,Rotterdam,DUTCH,1,1647
+Utrecht_1647,false,false,false,false,true,true,false,,Rotterdam_1647,Jan Pietersz Dou,Utrecht,DUTCH,1,1647
+Venice_1647,false,false,false,false,true,true,false,,,Caterino Doino,Venice,LATIN,1,1647
+Rouen_1649,false,false,false,false,true,true,false,,,Denis Henrion,Rouen,FRENCH,1,1649
+London_1651,false,false,false,false,true,true,false,,,Thomas Rudd,London,ENGLISH,1,1651
+Paris_1652,false,false,false,false,false,true,false,,Paris_1624,Honorat de Meynier,Paris,FRENCH,1,1652
+Amsterdam_1660,false,false,false,false,true,true,false,,,Jacob Willemsz,Amsterdam,DUTCH,1,1660
+London_1661,false,false,false,false,true,true,false,,,"John Leeke, George Serle",London,ENGLISH,1,1661
+Leiden_and_Amsterdam_1673,false,false,false,false,true,true,false,,,Christian Melder,"Leiden, Amsterdam",LATIN,1,1673
+Rouen_1676,false,false,false,false,true,true,false,,,Denis Henrion,Rouen,FRENCH,2,1676
+Rouen_and_Paris_1677,false,false,false,false,true,true,false,,,Denis Henrion,"Rouen, Paris",FRENCH,1,1677
+Naples_1679,false,false,false,false,true,true,false,,,Leonardo Fioravanti,Naples,LATIN,1,1679
+Rotterdam_1681,false,false,false,false,true,true,false,,,Jan Pietersz Dou,Rotterdam,DUTCH,1,1681
+Paris_1682a,true,true,true,false,true,true,true,,,"Jacques Rohault, Claude Clerselier",Paris,FRENCH,1,1682
+Lausanne_1683,false,false,false,false,true,true,false,,,Claude-François Milliet Dechales,Lausanne,FRENCH,1,1683
+Rouen_and_Paris_1683,false,false,false,false,true,true,false,,,Denis Henrion,"Rouen, Paris",FRENCH,2,1683
+Bologna_1684,false,false,false,false,true,true,false,,,D. Joanni Franciso Polo,Bologna,LATIN,1,1684
+Rouen_and_Paris_1685,false,false,false,false,true,true,false,,,Denis Henrion,"Rouen, Paris",FRENCH,2,1685
+The_Hague_1690,false,false,false,false,true,true,false,,,Jacques Rohault,The Hague,FRENCH,3,1690
+Leiden_1691,false,false,false,false,true,true,true,,Leiden_1692,Henrick Coets,Leiden,LATIN,1,1691
+Leiden_1692,false,false,false,false,true,true,false,,Leiden_1691,Henrick Coets,Leiden,LATIN,1,1692
+Paris_1693,true,false,true,false,true,true,true,Train to improve segmentation,,Jacques Ozanam,Paris,FRENCH,1,1693
+Vienna_1694,true,false,true,false,true,true,true,Train to improve segmentation,Lübeck_and_Frankfurt_1699,Anton Ernst Burckhard von Pirckenstein,Vienna,GERMAN,1,1694
+Amsterdam_1695,false,false,false,false,true,true,false,,,Claas Janszen Vooght,Amsterdam,DUTCH,1,1695
+Amsterdam_1697,false,false,false,false,true,true,false,,,Jacques Ozanam,Amsterdam,FRENCH,5,1697
+Paris_1697,false,false,false,false,true,true,false,,,Jacques Ozanam,Paris,"FRENCH, LATIN",5,1697
+Lübeck_and_Frankfurt_1699,false,false,false,false,true,true,false,,Vienna_1694,Anton Ernst Burckhard von Pirckenstein,"Lübeck, Frankfurt",GERMAN,1,1699
+Naples_1701,false,false,false,false,true,true,false,,,Elias Astorinus,Naples,LATIN,1,1701
+Milan_1702,false,false,false,false,true,true,false,,,Pietro Paolo Caravaggi,Milan,ITALIAN,1,1702
+Naples_1702,false,false,false,false,true,true,false,,,Porpora,Naples,LATIN,1,1702
+London_1705,false,false,false,false,false,true,false,,,Isaac Barrow,London,ENGLISH,,1705
+Kiel_Hamburg_and_Leipzig_1697,false,false,false,false,true,true,false,,,Samuel Reyher,"Hamburg, Leipzig",GERMAN,,1697
+s.l_1650,false,false,false,false,true,true,false,,,,,LATIN,,1650
+Oxford_1703,true,true,true,false,true,true,true,Manual Curation,,David Gregory,Oxford,"LATIN, GREEK",1,1703
+Utrecht_n.d,false,false,false,false,true,true,false,,,Nienrode,Utrecht,DUTCH,,
+Lyon_1603,true,false,true,true,false,true,true,Completed,,Christoffer Dybvad,Lyon,LATIN,1,1603
+Paris_1667,true,true,true,false,false,true,true,Completed,D2WC9V,Antoine Arnauld,Paris,FRENCH,1,1667
+Lyon_1669,false,true,true,false,false,true,true,,,Honoré Fabri,Lyon,LATIN,1,1669
+Oxford_1705,true,true,true,false,false,true,true,,F2WVY3,Edmund Scarburgh,Oxford,ENGLISH,1,1705
+Livorno_1709,true,true,true,false,false,true,true,,,Angelo Marchetti,Livorno,LATIN,1,1709
+Lisbon_1735,false,true,true,false,false,true,true,,,Manoel de Campos,Lisbon,PORTUGUESE,1,1735
+Paris_1739,true,true,true,false,false,true,true,,,Abbé Deidier,Paris,FRENCH,1,1739
+Uppsala_1741,true,true,true,false,false,true,true,,,Samuel Klingenstierna,Uppsala,LATIN,1,1741
+Uppsala_1744,true,true,true,false,false,true,false,,,Mårten Strömer,Uppsala,SWEDISH,1,1744
+Pisa_1658,true,true,true,false,false,true,true,LineDetect running,Rome_1679,Giovanni Alfonso Borelli,Pisa,LATIN,1,1658
+Paris_1675,true,true,true,false,false,true,true,,,Jean Prestet,Paris,FRENCH,1,1675
+Rome_1680,true,true,true,false,false,true,true,,,Vitale Giordano da Bitonto,Rome,ITALIAN,1,1680
+Paris_1685,true,true,true,false,false,true,true,Run LLM Corrector,,Bernard Lamy,Paris,FRENCH,1,1685
+Nuremberg_1625,true,false,true,false,false,true,true,,,Lucas Brunn,Nuremberg,GERMAN,1,1625
+London_1747,true,true,true,false,false,true,false,Open Questions,,Thomas Simpson,London,ENGLISH,1,1747
+Glasgow_1756,true,true,true,false,false,true,true,Completed,,Robert Simson,Glasgow,LATIN,1,1756
+The_Hague_1758,true,true,true,false,false,true,true,Completed,,"A. Kuypers, Johann Samuel König",The Hague,FRENCH,1,1758
+Halle_1758,true,true,true,false,false,true,true,,QIG1E3,Johann Friedrich Lorenz,Halle,GERMAN,1,1773
+London_1789,true,true,true,false,false,true,true,,,John Bonnycastle,London,ENGLISH,1,1789
+Paris_1794,true,true,true,false,false,true,true,Completed,KVSFF1,Adrien-Marie Legendre,Paris,FRENCH,1,1794
+Edinburgh_1795,true,true,true,false,false,true,true,Train to improve segmentation,,John Playfair,Edinburgh,ENGLISH,1,1795
+Naples_1810,true,true,true,false,false,true,true,,HZ5UVJ,Vincenzo Flauti,Naples,ITALIAN,1,1810
+Paris_1814,true,true,true,false,false,true,true,"OCR running (vol1, vol3); Run LLM Corrector (vol2)",,François Peyrard,Paris,"LATIN, FRENCH, GREEK",1,1814
+Nuremberg_1821,true,false,true,false,false,true,true,Completed,,Johann Wolfgang Müller,Nuremberg,GERMAN,1,1821
+Berlin_1824,true,false,true,false,false,true,true,,,"Johann Wilhelm von Camerer, Karl Friedrich Hauber",Berlin,"GREEK, LATIN",1,1824
+Lund_1855,true,false,true,false,false,true,true,,,Abraham Rundbäck,Lund,SWEDISH,1,1855
+Leipzig_1883,true,false,true,false,false,true,true,,,"Johan Ludvig Heiberg, Heinrich Menge",Leipzig,"GREEK, LATIN",1,1883
+Antwerp_1665,false,false,false,false,false,true,false,,,André Tacquet,Antwerp,LATIN,1,1665
+Rome_1695,false,false,false,false,false,true,false,,,Giovanni Alfonso Borelli,Rome,LATIN,1,1695
+Uppsala_1642,false,false,false,true,false,true,true,,,Martinus Erici Gestrinius,Uppsala,LATIN,1,1642
+1496,false,true,false,false,false,false,false,,,Jacques Lefèvre d'Étaples,Paris,LATIN,1,1496
+Mainz_1611_1612,false,false,false,false,false,true,true,,,Christopher Clavius,Mainz,LATIN,1,1611/1612
+Paris_1532,false,true,false,false,false,false,false,,,Oronce Finé,Paris,LATIN,1,1532
+Paris_1557a,false,false,false,false,false,true,false,,,Jean de la Pène,Paris,LATIN,,1557
+Paris_1557b,false,false,false,false,false,true,false,,,Jean de la Pène,Paris,"GREEK, LATIN",,1557
+Strasbourg_1557,false,false,false,false,false,true,false,,,Conrad Dasypodius,Strasbourg,"GREEK, LATIN",,1557
+Messina_1558,false,false,false,false,false,true,false,,,Francesco Maurolico,Messina,LATIN,,1558
+Paris_1565a,false,false,false,true,false,true,false,,Paris_1565,Pierre Forcadel,Paris,FRENCH,1,1565
+Paris_1566b,false,false,false,false,false,true,false,,,Pierre Forcadel,Paris,FRENCH,1,1566
+Valencia_1569,false,true,false,false,false,false,false,,,Pedro Monçón,Valencia,LATIN,1,1569
+Florence_1573,false,false,false,false,false,true,false,,,Ignazio Danti,Florence,ITALIAN,,1573
+Madrid_1585,false,false,false,false,false,true,false,,,Pedro Ambrosio Ondériz,Madrid,SPANISH,,1585
+Ferrara_1587,false,true,false,false,false,false,false,,,Francesco Patrizi,Ferrara,ITALIAN,1,1587
+Leiden_1599,false,false,false,false,false,true,false,,,Jean de la Pène,Leiden,LATIN,,1599
+Paris_1604,false,false,false,false,false,true,false,,,Jean de la Pène,Paris,LATIN,,1604
+Bologna_1620,false,true,false,false,false,false,false,,8DP4C1,Pietro Antonio Cataldi,Bologna,ITALIAN,1,1620
+Le_Mans_1663,false,false,false,false,false,true,false,,,Roland Fréart,Le Mans,FRENCH,,1663
+Bologna_1663,false,true,false,false,false,false,false,,,Giovanni Alfonso Borelli,Bologna,ITALIAN,1,1663
+Florence_1674,false,true,false,false,false,false,false,,,Vincenzo Viviani,Florence,ITALIAN,1,1674
+London_1678a,false,true,true,false,false,false,false,Open Questions,London_1666,Nicholas Mercator,London,LATIN,1,1678
+Rome_1679,false,true,false,false,false,false,false,,Pisa_1658,Giovanni Alfonso Borelli,Rome,LATIN,1,1679
+The_Hague_1683,false,true,false,false,false,false,false,,Paris_1667,Antoine Arnauld,Paris,FRENCH,1,1683
+Paris_1689,false,true,false,false,false,false,false,,,Jean Prestet,Paris,FRENCH,1,1689
+Venice_1491,false,false,false,false,false,true,false,,,,Venice,LATIN,2,1491
+Venice_1498,false,false,false,false,false,true,false,,,Giorgio Valla,Venice,LATIN,3,1498
+Paris_1500,false,false,false,false,false,true,false,,,Johannes de Sacrobosco,Paris,LATIN,,1500
+Paris_1507,false,false,false,false,false,true,false,,Paris_1511,Johannes de Sacrobosco,Paris,LATIN,,1507
+Paris_1511,false,false,false,false,false,true,false,,Paris_1507,Johannes de Sacrobosco,Paris,LATIN,,1511
+Paris_1516a,false,false,false,false,false,true,false,,Paris_1507,Johannes de Sacrobosco,Paris,LATIN,,1516
+Paris_1521,false,false,false,false,false,true,false,,,Johannes de Sacrobosco,Paris,LATIN,,1521
+Paris_1527,false,false,false,false,false,true,false,,Paris_1531,Johannes de Sacrobosco,Paris,LATIN,,1527
+Paris_1531,false,false,false,false,false,true,false,,Paris_1527,Johannes de Sacrobosco,Paris,LATIN,,1531
+Paris_1534,false,false,false,false,false,true,false,,Paris_1527,Johannes de Sacrobosco,Paris,LATIN,,1534
+Paris_1538,false,false,false,false,false,true,false,,,Johannes de Sacrobosco,Paris,LATIN,,1538
+Basel_1546a,false,false,false,false,false,true,false,,,,Basel,"DUTCH, LATIN",,1546
+Strasbourg_1572,false,false,false,false,false,true,false,,,Conrad Dasypodius,Strasbourg,LATIN,,1572
+Rome_1591,false,false,false,false,false,true,false,,,Guiseppe Auria,Rome,LATIN,,1591
+Rome_1593,false,false,false,false,false,true,false,,,Antonio Possevino,Rome,LATIN,,1593
+Venice_1603,false,false,false,false,false,true,false,,,Antonio Possevino,Venice,LATIN,,1603
+Basel_1570,false,false,false,false,false,true,false,,,,Basel,"DUTCH, LATIN",,1570
+Cologne_1607a,false,false,false,false,false,true,false,,,Antonio Possevino,Cologne,LATIN,,1607
+Leipzig_1607,false,false,false,false,false,true,false,,,Christoph Meurer,Leipzig,LATIN,,1607
+Rome_1609,false,false,false,false,false,true,false,,,Guiseppe Auria,Rome,LATIN,,1609
+Paris_1625,false,false,false,false,false,true,false,,,Claude Hardy,Paris,"GREEK, LATIN",,1625
+Paris_1626b,false,false,false,false,false,true,false,,,,Paris,LATIN,,1626
+Amsterdam_1652,false,false,false,false,false,true,false,,,Marcus Meibom,Amsterdam,LATIN,2,1652
+Cambridge_1657,false,false,false,false,false,true,false,,,Isaac Barrow,Cambridge,LATIN,,1657
+MorisS-21-10,false,true,false,false,false,false,false,,,Marin Mersenne,Paris,LATIN,1,1644
+bib-35,false,true,false,false,false,false,false,,,Giovanni Battista Benedetti,Turin,LATIN,1,1585
+70Q8M8,false,true,false,false,false,true,false,,,"Thomas Bradwardine, Pedro Ciruelo",Paris,LATIN,1,1495
+IC4Y79,false,true,false,false,false,true,false,,,Giorgio Valla,Venice,LATIN,1,1501
+TTORPR,false,false,false,false,false,true,true,,,"Johannes Vögelin, Johann Alexander Brassicanus",Vienna,LATIN,1,1528
+FA6MQ0,false,true,false,false,false,true,false,,,Robert Recorde,London,ENGLISH,1,1551
+WWE4ON,false,true,false,false,false,true,false,,,André Tacquet,Leuven,LATIN,1,1656
+ZQA6JR,false,true,false,false,false,true,false,,,Gilles François Gottignies,Rome,LATIN,1,1669
+2L8L55,false,true,false,false,false,true,true,,,Geminiano Rondelli,Bologna,LATIN,1,1719
+473J72,false,true,false,false,false,true,false,,,Henry Hill,London,ENGLISH,1,1726
+RSEIPO,false,true,false,false,false,true,false,,,Guido Grandi,Florence,ITALIAN,1,1731
+QX7XH4,false,true,false,false,false,true,true,,,Robert Simson,Glasgow,ENGLISH,1,1756
+BQ96WF,false,true,false,false,false,true,false,,,Abraham Gotthelf Kästner,Göttingen,GERMAN,1,1758
+6XTAVU,false,true,false,false,false,true,false,,,Thomas Simpson,London,ENGLISH,1,1760
+KVSFF1,false,true,false,false,false,true,false,,Paris_1794,Adrien-Marie Legendre,Paris,FRENCH,1,1799
+ZNLALU,false,false,false,false,false,true,false,,D7OWCD,"Gemma Frisius, Pierre Forcadel",Paris,FRENCH,1,1560
+1QQS64,false,false,false,false,false,true,false,,RH6KEE,Simon Stevin,Rotterdam,FRENCH,1,1618
+6PMNRZ,false,false,false,true,false,false,false,,,"Juan Martínez Silíceo, Thomas Blaurer",Paris,LATIN,1,1526
+4ZSED7,false,false,false,false,false,true,false,,,"Michael, Joachim Tancke, Philipp Melanchthon",Leipzig,LATIN,1,1589
+JTZKPV,false,false,false,false,false,true,false,,,"Albrecht Dürer, Joachim Camerarius",Paris,LATIN,1,1532
+8DP4C1,true,false,false,false,false,true,true,,Bologna_1620,Pietro Antonio Cataldi,Bologna,ITALIAN,1,1613
+56DVN2,false,false,true,false,false,true,true,,QIG1E3,Johann Friedrich Lorenz,"Halle, Berlin",GERMAN,1,1818
+HZ5UVJ,false,false,true,false,false,true,false,Open Questions,Naples_1810,Vincenzo Flauti,Naples,ITALIAN,1,1814
+T4DFPF,false,false,false,false,false,true,true,,,Marinus Neapolitanus,Basel,LATIN,1,1558
+GY5QLD,false,false,false,false,false,true,true,,,Bartolomeo Zamberti,Basel,LATIN,1,1537
+SVEFW0,true,false,false,false,false,true,true,,,Johannes Vögelin,Wittenberg,LATIN,1,1536
+2JD3MV,false,false,false,false,false,true,true,,,Isaaci Monachi,Strasbourg,LATIN,1,1579
+BWQHZ4,false,false,false,false,false,true,false,,,"Baermann, Georg Friedrich",Leipzig,LATIN,1,1743
+I0K162,false,false,false,false,false,true,true,,,Bartolomeo Zamberti,Paris,LATIN,1,1544
+5YC2QW,false,false,false,false,false,true,true,,,Anton Ernst Burckhard von Pirckenstein,Vienna,GERMAN,1,1744
+Y94A8Q,false,false,false,false,false,true,true,,,Nicolò Martino,Naples,LATIN,1,1758
+97ADCZ,false,false,false,false,false,true,true,,,"Elrington, Thomas",Dublin,LATIN,1,1802
+W1C39X,false,false,false,false,false,true,true,,,Isaac Barrow,London,ENGLISH,1,1722
+DJ1VA3,false,false,false,false,false,true,true,,,"Warius, Pieter",Amsterdam,DUTCH,1,1763
+YH90GA,false,false,false,false,false,true,true,,,Nicolo Tartalea Brisciano,Venice,ITALIAN,1,1565
+JCMXU9,false,false,false,false,false,true,true,,,P. Ramus,Paris,LATIN,1,1549
+VHZU5L,false,false,false,false,false,true,false,,,Bartolomeo Zamberti,Paris,LATIN,1,1516
+C77QQO,false,false,false,false,false,true,false,,ZZLQPY,Joannes Loots,Amsterdam,DUTCH,1,1717
+ZZLQPY,false,false,false,false,false,true,false,,C77QQO,Joannes Loots,Amsterdam,DUTCH,1,1704
+7K77S6,false,false,false,false,false,true,false,,LC4IXG,Joannes Loots,Amsterdam,DUTCH,1,1735
+LC4IXG,false,false,false,false,false,true,false,,7K77S6,Joannes Loots,Amsterdam,DUTCH,1,1751
+YKGJWH,false,false,false,false,false,true,false,,,Claes Janszoon Vooght,Amsterdam,DUTCH,1,1717
+8GP0HN,false,false,false,false,false,true,false,,,Lambert Fockens,Groningen,DUTCH,1,1737
+V5VWUQ,false,false,false,false,false,true,false,,,Pybo Steenstra,Leiden,DUTCH,1,1767
+JBU149,false,false,false,false,false,true,false,,,Pybo Steenstra,Leiden,DUTCH,1,1797
+2ZBLJD,false,false,false,false,false,true,false,,,S. J. de Puyt,Leiden,DUTCH,1,1784

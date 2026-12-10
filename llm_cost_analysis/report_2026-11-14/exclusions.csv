@@ -1,0 +1,24 @@
+edition,provider,reason
+Basel_1537,OpenAI,No recorded cost
+Basel_1537,Fable,No recorded cost
+Kiel_and_Leipzig_1699,OpenAI,No recorded cost
+Kiel_and_Leipzig_1699,Fable,No recorded cost
+Lyon_1557,OpenAI,No recorded cost
+Lyon_1557,Fable,Partial log has a conflicting output-path edition; excluded
+Lyon_1603,Fable,No recorded cost
+Lyon_1672,Fable,Unique provider page count unresolved
+Nuremberg_1821,OpenAI,No recorded cost
+Paris_1615,OpenAI,No recorded cost
+Paris_1615,Fable,No recorded cost
+Paris_1634,OpenAI,No recorded cost
+Paris_1634,Fable,No recorded cost
+Paris_1639,OpenAI,No recorded cost
+Paris_1639,Fable,No recorded cost
+Paris_1667,OpenAI,No recorded cost
+Paris_1685,OpenAI,No recorded cost
+Paris_1794,Fable,No recorded cost
+Paris_1814_vol1,Fable,No recorded cost
+Rome_1574_vol1,Fable,Tiny cost fragment cannot be paired with 734 pages
+Seville_1576,OpenAI,No recorded cost
+Strasbourg_1564,Fable,No recorded cost
+Venice_1482,OpenAI,No recorded cost

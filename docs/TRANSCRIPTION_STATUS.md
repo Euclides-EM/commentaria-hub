@@ -32,21 +32,21 @@
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_737a7n
 
-637/945
+764/945
 
 ## Rome_1589_vol2
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_8e08i6
 
-589/1063
+702/1063
+
+# Manual Curation
 
 ## Pisa_1658
 
 https://euclides.huma-num.fr/hub/?datasetId=ds_469aie
 
-438/509
-
-# Manual Curation
+Skipped Kraken, run OCR with Opus.
 
 ## Venice_1505
 
@@ -545,33 +545,6 @@ Codex — GPT-5.6 Sol
 - **Reasoning tokens:** 0
 - **Total tokens:** 1,757,102
 
-## Basel_1562
-
-The OCR stage has already been completed on an old facsimile, that has been replaced since with a public domain facsimile.
-
-Re-aligned ALTOs (-1 offset) then run LLM.
-
-Fable:
-
-- **Requests:** 39
-- **Input tokens:** 170
-- **Cached tokens:** 844,396
-- **Cache creation tokens:** 349,874
-- **Output tokens:** 126,374
-- **Reasoning tokens:** 0
-- **Total tokens:** 1,320,814
-- **Cost:** $14.30
-
-Codex:
-
-- **Requests:** 174
-- **Input tokens:** 16,423,825
-- **Cached tokens:** 13,554,432
-- **Cache creation tokens:** 0
-- **Output tokens:** 838,437
-- **Reasoning tokens:** 0
-- **Total tokens:** 17,262,262
-
 ## Glasgow_1756
 
 Data set is public domain. I run the full OCR pipeline.
@@ -723,6 +696,35 @@ Curation reviewed, no action item identified.
 To remember: Clavius mentions that the marginal Roman numerals refer to Campanus’s numbering immediately before the propositions of Book I:
 > “Primum cuilibet propositioni duos numeros affiximus, quorum alter in margine depictus significat ordinem, quem Campanus ex traditione Arabum est secutus in Euclidis propositionibus…”
 > (English: “First, we have attached two numbers to each proposition, one of which, printed in the margin, indicates the order that Campanus followed in Euclid’s propositions, according to the Arabic tradition…”)
+
+## Basel_1562
+
+The OCR stage has already been completed on an old facsimile, that has been replaced since with a public domain facsimile.
+
+Re-aligned ALTOs (-1 offset) then run LLM.
+
+Fable:
+
+- **Requests:** 39
+- **Input tokens:** 170
+- **Cached tokens:** 844,396
+- **Cache creation tokens:** 349,874
+- **Output tokens:** 126,374
+- **Reasoning tokens:** 0
+- **Total tokens:** 1,320,814
+- **Cost:** $14.30
+
+Codex:
+
+- **Requests:** 174
+- **Input tokens:** 16,423,825
+- **Cached tokens:** 13,554,432
+- **Cache creation tokens:** 0
+- **Output tokens:** 838,437
+- **Reasoning tokens:** 0
+- **Total tokens:** 17,262,262
+
+Curation reviewed, no action item identified.
 
 # Open Questions
 

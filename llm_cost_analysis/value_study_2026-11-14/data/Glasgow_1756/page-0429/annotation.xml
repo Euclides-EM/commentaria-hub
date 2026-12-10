@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EUCLIDIS&#xA;ELEMENTORUM  &#xA;&#xA;LIBRI PRIORES SEX,  &#xA;ITEM  &#xA;UNDECIMUS ET DUODECIMUS,  &#xA;&#xA;EX VERSIONE LATINA  &#xA;FEDERICI COMMANDINI;  &#xA;&#xA;Sublatis iis quibus olim Libri hi a THEONE, aliisve, Vitiati sunt,  &#xA;Et quibusdam EUCLIDIS Demonstrationibus Restitutis,  &#xA;&#xA;A ROBERTO SIMSON, M.D.  &#xA;In Academia Glasguensi Matheseos Professore.</title>
+            <title type="short">Euclidis Elementorum libri priores sex item undecimus et duodecimus ex versione latina Federici Commandini</title>
+            <title type="translated" xml:lang="en">EUCLID’S&#xA;ELEMENTS&#xA;&#xA;THE FIRST SIX BOOKS,&#xA;TOGETHER WITH&#xA;THE ELEVENTH AND TWELFTH,&#xA;&#xA;From the Latin version of&#xA;FEDERICO COMMANDINO;&#xA;&#xA;With those corruptions removed with which these Books were once vitiated by THEON and others,&#xA;And with some of Euclid’s demonstrations restored,&#xA;&#xA;By ROBERT SIMSON, M.D.&#xA;Professor of Mathematics in the University of Glasgow.</title>
+            <editor>Robert Simson</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Glasgow</pubPlace>
+            <date when="1756">1756</date>
+            <publisher>Robert Foulis; Andrew Foulis</publisher>
+            <p>Imprint: GLASGUAE,  &#xA;IN AEDIBUS ACADEMICIS  &#xA;EXCUDEBANT ROBERTUS ET ANDREAS FOULIS  &#xA;ACADEMIAE TYPOGRAPHI  &#xA;M.DCC.LVI.</p>
+            <p xml:lang="en">Imprint translation: GLASGOW,  &#xA;At the Academic Press,  &#xA;Printed by Robert and Andrew Foulis,  &#xA;Printers to the University.  &#xA;1756.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</p>
+            <p>Digital scan: https://dlc.mpg.de/!image/554627701/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Glasgow_1756</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Public domain facsimile is missing these pages: Printed pages 166–167 of Book V are missing from the scan, should be between pages 180 and 181 of the facsimile.</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_Elementorum_libri_priores_sex_i/sioVAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Glasgow_1756_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://babel.hathitrust.org/cgi/pt?id=mdp.39015009241483</note>
+            <note type="shelfmark[1].copyright">Public Domain by Google Digitalised https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd-us-google</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/!image/554627701/5/-/</note>
+            <note type="shelfmark[2].titlePageImg">glasgow_1756_tp_7nfb3d.jpg</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_main">main</interp>
+      </interpGrp>
+      <certainty target="#line_page_429_1_1" locus="value" degree="0.998"></certainty>
+      <certainty target="#line_page_429_1_2" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_429_1_3" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_429_1_4" locus="value" degree="0.836"></certainty>
+      <certainty target="#line_page_429_1_5" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_429_1_6" locus="value" degree="0.974"></certainty>
+      <certainty target="#line_page_429_1_7" locus="value" degree="0.569"></certainty>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_429" facs="/data/euclides/commentaria-hub/store/data/ds_ii8nbl/imgs/page-0429.png" n="429" ulx="0" uly="0" lrx="1426.0000000000002" lry="1800">
+      <zone xml:id="zone_blk_page_429_1" type="text-block" ana="#zone_cat_main" ulx="300.36051159072747" uly="0" lrx="1426.0000000000002" lry="1719.6581196581196" corresp="alto:textblock:d7cadc9e-faf5-4b19-b68b-0a821aec53fb"></zone>
+      <zone xml:id="z_line_page_429_1_1" type="text-line" ulx="294.66107114308556" uly="636.4672364672365" lrx="383.0023980815348" lry="735.6125356125357" corresp="alto:textline:eSc_line_8b1176ca3294"></zone>
+      <zone xml:id="z_line_page_429_1_2" type="text-line" ulx="432.01758593125504" uly="542.4501424501425" lrx="507.8201438848921" lry="577.7777777777778" corresp="alto:textline:eSc_line_f0c4c0a70131"></zone>
+      <zone xml:id="z_line_page_429_1_3" type="text-line" ulx="437.14708233413273" uly="596.5811965811965" lrx="475.33333333333337" lry="685.4700854700855" corresp="alto:textline:eSc_line_7a7ee15ff858"></zone>
+      <zone xml:id="z_line_page_429_1_4" type="text-line" ulx="781.3932853717027" uly="724.7863247863248" lrx="786.5227817745804" lry="758.974358974359" corresp="alto:textline:eSc_line_46797d8f07df"></zone>
+      <zone xml:id="z_line_page_429_1_5" type="text-line" ulx="797.3517186251" uly="510.54131054131057" lrx="900.5115907274181" lry="585.7549857549858" corresp="alto:textline:eSc_line_d6e00664524c"></zone>
+      <zone xml:id="z_line_page_429_1_6" type="text-line" ulx="926.1590727418067" uly="717.948717948718" lrx="978.593924860112" lry="795.4415954415955" corresp="alto:textline:eSc_line_193658362335"></zone>
+      <zone xml:id="z_line_page_429_1_7" type="text-line" ulx="715.2797761790569" uly="1690.5982905982905" lrx="781.3932853717027" lry="1727.6353276353277" corresp="alto:textline:eSc_line_859d403ee738"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_429" n="429"></pb>
+      <div type="transcription" n="429">
+        <ab xml:id="transcription_anon_blk_page_429_1" facs="#zone_blk_page_429_1" type="transcription-block">
+          <l xml:id="line_page_429_1_5" facs="#z_line_page_429_1_5">A</l>
+          <l xml:id="line_page_429_1_2" facs="#z_line_page_429_1_2">2</l>
+          <l xml:id="line_page_429_1_3" facs="#z_line_page_429_1_3">D</l>
+          <l xml:id="line_page_429_1_1" facs="#z_line_page_429_1_1">2</l>
+          <l xml:id="line_page_429_1_6" facs="#z_line_page_429_1_6">A</l>
+          <l xml:id="line_page_429_1_4" facs="#z_line_page_429_1_4">l</l>
+          <l xml:id="line_page_429_1_7" facs="#z_line_page_429_1_7">A.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

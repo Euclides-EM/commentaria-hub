@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ann_zek5ny",
+    "created_at": "2026-07-15T12:47:49.988508677+02:00",
+    "updated_at": "2026-07-15T12:47:49.988508677+02:00",
+    "name": "Base",
+    "pages": "1-482",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_lysuca",
+    "applied_rules": null,
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

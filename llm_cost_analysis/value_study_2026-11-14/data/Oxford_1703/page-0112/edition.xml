@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ&#xA;ΤΑ ΣΩΖΟΜΕΝΑ.&#xA;&#xA;EUCLIDIS&#xA;QUAE SUPERSUNT&#xA;OMNIA.&#xA;&#xA;Ex Recensione DAVIDIS GREGORII M. D.&#xA;Astronomiae Professoris Saviliani, &amp; R. S. S.</title>
+            <title type="short">Eukleidou Ta Swzomena, Euclidis quae supersunt omnia</title>
+            <title type="translated" xml:lang="en">OF EUCLID&#xA;THE SURVIVING WORKS.&#xA;&#xA;OF EUCLID&#xA;ALL THAT SURVIVES.&#xA;&#xA;From the edition of DAVID GREGORY, M.D.&#xA;Savilian Professor of Astronomy, &amp; Fellow of the Royal Society.</title>
+            <editor>David Gregory</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Oxford</pubPlace>
+            <date when="1703">1703</date>
+            <p>Imprint: OXONIAE,&#xA;E THEATRO SHELDONIANO, An. Dom. MDCCIII.</p>
+            <p xml:lang="en">Imprint translation: OXFORD,&#xA;From the Sheldonian Theatre, A.D. 1703.</p>
+            <p>Frontispiece: Aristippus Philosophus Socraticus, naufragio cum ejectus ad Rhodiensium&#xA;litus animadvertisset Geometrica schemata descripta, exclamavisse ad&#xA;comites ita dicitur. Bene speremus, Hominum enim vestigia video.&#xA;Vitruvius Architect. lib. 6. Praef.&#xA;&#xA;Joh. Meyssens figuravit, Paul. Pontius sculpsit.</p>
+            <p xml:lang="en">Frontispiece translation: Aristippus, the Socratic philosopher, when shipwrecked and cast ashore on the coast of the Rhodians,&#xA;is said to have noticed geometrical diagrams drawn there, and exclaimed to his companions:&#xA;“Let us take heart, for I see the traces of men.”&#xA;— Vitruvius, *Architecture*, Book 6, Preface&#xA;&#xA;Drawn by Johannes Meyssens, engraved by Paulus Pontius.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10209645</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Oxford_1703</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Printed at &#34;Theatro Sheldoniano&#34;. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin, greek</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="additionalContent">Optica | Catoptrica | Introductio harmonica | Sectio canonis | Phaenomena | Data | De Divisionibus | De levi et ponderoso</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Oxford_1703_tp.png</note>
+            <note type="shelfmark[0].frontispieceImg">Oxford_1703_frontispiece.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10209645</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="112"></pb>
+      <div type="transcription" n="112">
+        <ab xml:id="transcription_anon_blk_page_112_1" type="running-title">
+          <l xml:id="line_page_112_1_1">LIBER QUARTUS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_2" type="page-number">
+          <l xml:id="line_page_112_2_1">87</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_3" type="paragraph">
+          <l xml:id="line_page_112_3_1">Νενοήσθω δὲ ἐγγεγραμμένου πενταγώνου τὰ γωνιῶν σημεῖα, τὰ Α, Β, Γ, Δ, Ε, ὥστε ἴσας εἶναι τὰς ΑΒ, ΒΓ, ΓΔ, ΔΕ, ΕΑ περιφερείας· καὶ διὰ τῶν Α, Β, Γ, Δ, Ε ἤχθωσαν τοῦ κύκλου ἐφαπτόμεναι αἱ ΗΘ, ΘΚ, ΚΛ, ΛΜ, ΜΗ· εἰλήφθω δὲ ΑΒΓΔΕ κύκλου κέντρον τὸ Ζ, καὶ ἐπεζεύχθωσαν αἱ ΖΒ, ΖΚ, ΖΓ, ΖΛ, ΖΔ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_4" type="paragraph">
+          <l xml:id="line_page_112_4_1">Καὶ ἐπεὶ ἡ μὲν ΚΛ εὐθεῖα ἐφάπτεται τοῦ ΑΒΓΔΕ κύκλου κατὰ τὸ Γ, ἀπὸ δὲ τοῦ Ζ κέντρου ἐπὶ τὴν κατὰ τὸ Γ ἐπαφὴν ἐπεζεύχθη ἡ ΖΓ· ἡ ΖΓ ἄρα κάθετός ἐστιν ἐπὶ τὴν ΚΛ· ὀρθὴ ἄρα ἑκατέρα τῶν πρὸς τῷ Γ γωνιῶν. διὰ τὰ αὐτὰ δὴ καὶ αἱ πρὸς τοῖς Β, Δ σημείοις γωνίαι ὀρθαί εἰσι. καὶ ἐπεὶ ὀρθή ἐστιν ἡ ὑπὸ ΖΓΚ γωνία, τὸ ἄρα ἀπὸ τῆς ΖΚ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΖΓ, ΓΚ. διὰ τὰ αὐτὰ δὴ καὶ τοῖς ἀπὸ τῶν ΖΒ, ΒΚ τὸ ἀπὸ τῆς ΖΚ ἴσον· τὰ ἄρα ἀπὸ τῶν ΖΓ, ΓΚ τοῖς ἀπὸ τῶν ΖΒ, ΒΚ ἐστιν ἴσα, ὧν τὸ ἀπὸ τῆς ΖΓ τῷ ἀπὸ τῆς ΖΒ ἐστιν ἴσον· λοιπὸν ἄρα τὸ ἀπὸ τῆς ΓΚ λοιπῷ τῷ ἀπὸ τῆς ΒΚ ἐστιν ἴσον, ἴση ἄρα ἡ ΒΚ τῇ ΓΚ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΖΒ τῇ ΖΓ, καὶ κοινὴ ἡ ΖΚ, δύο δὴ αἱ ΒΖ, ΖΚ δυσὶ ταῖς ΓΖ, ΖΚ ἴσαι εἰσίν, καὶ βάσις ἡ ΒΚ βάσει τῇ ΓΚ ἐστιν ἴση· γωνία ἄρα ἡ ὑπὸ ΒΖΚ γωνίᾳ τῇ ὑπὸ ΚΖΓ ἐστιν ἴση· ἡ δὲ ὑπὸ ΒΖΓ τῆς ὑπὸ ΚΖΓ ἐστὶ διπλῆ· ὡσαύτως ἄρα ἡ μὲν ὑπὸ ΒΖΓ τῆς ὑπὸ ΚΖΓ, ἡ δὲ ὑπὸ ΒΚΓ τῆς ὑπὸ ΖΚΓ ἐστὶ διπλῆ. διὰ τὰ αὐτὰ δὴ καὶ ἡ μὲν ὑπὸ ΓΖΔ τῆς ὑπὸ ΓΖΛ ἐστὶ διπλῆ, ἡ δὲ ὑπὸ ΓΛΔ τῆς ὑπὸ ΓΛΖ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΓ περιφέρεια τῇ ΓΔ, ἴση ἐστὶ καὶ γωνία ἡ ὑπὸ ΒΖΓ τῇ ὑπὸ ΓΖΔ. καί ἐστιν ἡ μὲν ὑπὸ ΒΖΓ τῆς ὑπὸ ΚΖΓ διπλῆ, ἡ δὲ ὑπὸ ΔΖΓ διπλῆ τῆς ὑπὸ ΛΖΓ· ἴση ἄρα καὶ ἡ ὑπὸ ΚΖΓ τῇ ὑπὸ ΓΖΛ. δύο δὴ τρίγωνά ἐστι τὰ ΖΚΓ, ΖΛΓ τὰς δύο γωνίας ταῖς δυσὶ γωνίαις ἴσας ἔχοντα ἑκατέραν ἑκατέρᾳ, καὶ μίαν πλευρὰν μιᾷ πλευρᾷ ἴσην, κοινὴν αὐτῶν τὴν ΖΓ, καὶ τὰς λοιπὰς ἄρα πλευρὰς ταῖς λοιπαῖς πλευραῖς ἴσας ἕξει, καὶ τὴν λοιπὴν γωνίαν τῇ λοιπῇ γωνίᾳ ἴσην· ἴση ἄρα ἡ μὲν ΚΓ εὐθεῖα τῇ ΓΛ, ἡ δὲ ὑπὸ ΖΚΓ γωνία τῇ ὑπὸ ΖΛΓ. καὶ ἐπεὶ ὀρθή ἐστιν ἡ ΚΓΛ, διπλῆ ἄρα ἡ ΚΛ τῆς ΚΓ. διὰ τὰ αὐτὰ δὴ δειχθήσεται καὶ ἡ ΘΚ τῆς ΒΚ διπλῆ. καὶ ἐπεὶ ἐδείχθη ἴση ἡ ΒΚ τῇ ΚΓ, καὶ ἔστι διπλῆ ἡ μὲν ΚΛ τῆς ΚΓ, ἡ δὲ ΘΚ τῆς ΒΚ· καὶ ΘΚ ἄρα τῇ ΚΛ ἐστιν ἴση. ὁμοίως δὴ δειχθήσεται καὶ ἑκάστη τῶν ΗΘ, ΗΜ, ΜΛ ἑκατέρᾳ τῶν ΘΚ, ΚΛ ἴση· ἰσόπλευρον ἄρα ἐστὶ τὸ ΗΘΚΛΜ πεντάγωνον. λέγω δὴ ὅτι καὶ ἰσογώνιον. ἐπεὶ γὰρ ἴση ἐστὶν ἡ ὑπὸ ΖΚΓ γωνία τῇ ὑπὸ ΖΛΓ, καὶ ἐδείχθη ἡ μὲν ὑπὸ ΖΚΓ διπλῆ τῆς ὑπὸ ΘΚΛ, ἡ δὲ ὑπὸ ΖΛΓ διπλῆ τῆς ὑπὸ ΚΛΜ· καὶ ἡ ὑπὸ ΘΚΛ ἄρα τῇ ὑπὸ ΚΛΜ ἐστὶν ἴση. ὁμοίως δὴ δειχθήσεται καὶ ἑκάστη τῶν ὑπὸ ΚΘΗ, ΘΗΜ, ΗΜΛ ἑκατέρᾳ τῶν ὑπὸ ΘΚΛ,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_5" type="diagram">
+          <l xml:id="line_page_112_5_1">a circle ΑΒΓΔΕ with centre Ζ, circumscribed pentagon ΗΘΚΛΜ, radii and intersecting lines</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_6" type="paragraph">
+          <l xml:id="line_page_112_6_1">Intelligantur pentagoni in circulo [per 11.4.] deſcripti angulorum puncta Α, Β, Γ, Δ, Ε, ita ut circumferentiæ ΑΒ, ΒΓ, ΓΔ, ΔΕ, ΕΑ ſint æquales; &amp; per puncta Α, Β, Γ, Δ, Ε ducantur [per 17.3.] circulum contingentes ΗΘ, ΘΚ, ΚΛ, ΛΜ, ΜΗ: &amp; ſumpto circuli ΑΒΓΔΕ centro Ζ, jungantur ΖΒ, ΖΚ, ΖΓ, ΖΛ, ΖΔ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_7" type="paragraph">
+          <l xml:id="line_page_112_7_1">Quoniam igitur recta linea ΚΛ contingit circulum ΑΒΓΔΕ in puncto Γ, &amp; à centro Ζ ad contactum qui eſt ad Γ ducta eſt ΖΓ; erit [per 18.3.] ΖΓ ad ipſam ΚΛ perpendicularis: rectus igitur eſt uterque angulorum qui ſunt ad Γ. eadem ratione &amp; anguli qui ad puncta Β, Δ ſunt recti. &amp; quoniam rectus eſt angulus ΖΓΚ, quadratum quod fit ex ΖΚ [per 47.1.] æquale eſt quadratis ex ΖΓ, ΓΚ. &amp; ob eandem cauſam quadratis ex ΖΒ, ΒΚ æquale eſt ex ΖΚ quadratum: quadrata igitur ex ΖΓ, ΓΚ quadratis ex ΖΒ, ΒΚ ſunt æqualia; è quibus quod fit ex ΖΓ ei quod fit ex ΖΒ eſt æquale: ergo reliquum quod fit ex ΓΚ reliquo ex ΒΚ æquale erit; æqualis igitur eſt ΒΚ ipſi ΓΚ. &amp; quoniam ΖΒ eſt æqualis ΖΓ, communis autem ΖΚ: duæ ΒΖ, ΖΚ duabus ΓΖ, ΖΚ ſunt æquales, &amp; baſis ΒΚ eſt æqualis baſi ΓΚ; erit igitur [per 8.1.] angulus ΒΖΚ æqualis angulo ΚΖΓ, &amp; angulus ΒΚΖ angulo ΖΚΓ æqualis: duplus igitur eſt angulus ΒΖΓ anguli ΚΖΓ, &amp; angulus ΒΚΓ duplus ipſius ΖΚΓ. eadem ratione &amp; angulus ΓΖΔ duplus eſt anguli ΓΖΛ, angulus vero ΓΛΔ duplus anguli ΓΛΖ. &amp; quoniam circumferentia ΒΓ circumferentiæ ΓΔ eſt æqualis, &amp; angulus ΒΖΓ [per 27.3.] angulo ΓΖΔ æqualis erit. atque eſt angulus quidem ΒΖΓ anguli ΚΖΓ duplus, angulus vero ΔΖΓ duplus ipſius ΛΖΓ: æqualis igitur eſt angulus ΚΖΓ angulo ΓΖΛ. ſunt igitur ΖΚΓ, ΖΛΓ duo triangula habentia duos angulos duobus angulis æquales alterum alteri, &amp; unum latus uni lateri æquale, quod ipſis commune eſt nempe ΖΓ; ergo [per 26.1.] &amp; reliqua latera reliquis lateribus æqualia habent, &amp; reliquum angulum reliquo angulo æqualem: recta igitur linea ΚΓ eſt æqualis rectæ ΓΛ, &amp; angulus ΖΚΓ æqualis angulo ΖΛΓ. &amp; quoniam ΚΓ eſt æqualis ΓΛ, erit ΚΛ ipſius ΚΓ dupla. eadem ratione &amp; ΘΚ ipſius ΒΚ dupla oſtendetur. rurſus, quoniam ΒΚ oſtenſa eſt æqualis ipſi ΚΓ, atque eſt ΚΛ quidem dupla ΚΓ, ΘΚ vero ipſius ΒΚ dupla; erit ΘΚ ipſi ΚΛ æqualis. ſimiliter &amp; unaquæque ipſarum ΗΘ, ΗΜ, ΜΛ oſtendetur æqualis alterutri ΘΚ, ΚΛ: æquilaterum igitur eſt ΗΘΚΛΜ pentagonum. dico etiam æquiangulum eſſe. quoniam enim angulus ΖΚΓ eſt æqualis angulo ΖΛΓ, &amp; oſtenſus eſt ipſius quidem ΖΚΓ duplus angulus ΘΚΛ; ipſius vero ΖΛΓ duplus ΚΛΜ: erit &amp; ΘΚΛ angulus angulo ΚΛΜ æqualis. ſimili ratione oſtendetur &amp; unuſquiſque ipſorum ΚΘΗ, ΘΗΜ, ΗΜΛ alterutri ΘΚΛ,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_8" type="signature">
+          <l xml:id="line_page_112_8_1">N 2</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_112_9" type="catchword">
+          <l xml:id="line_page_112_9_1">ΚΛΜ</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+{
+  "owner_judgments": 10,
+  "owner_failures": [
+    "A",
+    "E",
+    "H",
+    "I"
+  ],
+  "owner_accepted": [
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "J"
+  ],
+  "owner_by_provider": {
+    "OpenAI": {
+      "checked": 5,
+      "accepted": 2,
+      "wrong": 3
+    },
+    "Fable": {
+      "checked": 5,
+      "accepted": 4,
+      "wrong": 1
+    }
+  },
+  "screening_images": 60,
+  "selected_regions": 20,
+  "primary_regions": 16,
+  "sensitivity_regions": 4,
+  "edition_results": [
+    {
+      "edition": "Lyon_1603",
+      "provider": "OpenAI",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "no_material_error_found": 2,
+      "confirmed_failure": 2,
+      "partial": 0
+    },
+    {
+      "edition": "Paris_1794",
+      "provider": "OpenAI",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "no_material_error_found": 4,
+      "confirmed_failure": 0,
+      "partial": 0
+    },
+    {
+      "edition": "Seville_1576",
+      "provider": "Fable",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "no_material_error_found": 4,
+      "confirmed_failure": 0,
+      "partial": 0
+    },
+    {
+      "edition": "Venice_1482",
+      "provider": "Fable",
+      "cohort": "Primary individual-page artifacts",
+      "regions": 4,
+      "no_material_error_found": 2,
+      "confirmed_failure": 1,
+      "partial": 1
+    },
+    {
+      "edition": "Basel_1537",
+      "provider": "Fable",
+      "cohort": "Execution settings unknown: sensitivity only",
+      "regions": 4,
+      "no_material_error_found": 2,
+      "confirmed_failure": 0,
+      "partial": 2
+    }
+  ],
+  "warning": "Selected scoped judgments and provisional inspection statuses; not provider-wide accuracy rates. Source sets overlap and must not be summed."
+}

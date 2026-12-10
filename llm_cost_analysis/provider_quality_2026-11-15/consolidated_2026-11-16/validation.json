@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-16",
+  "source_reports_and_records_unchanged": 20,
+  "independent_prior_hashes_verified": 6,
+  "owner_judgments": 10,
+  "owner_failures": [
+    "A",
+    "E",
+    "H",
+    "I"
+  ],
+  "updated_regions": 20,
+  "primary_regions": 16,
+  "local_HTML_targets": 86,
+  "artifact_and_crop_hashes": "passed",
+  "counts_and_nonduplication": "passed",
+  "pdf": {
+    "pages": 12,
+    "hyperlinks": 20,
+    "text_characters": 18353
+  },
+  "visual_QA": "All 12 rendered PDF pages inspected in contact sheets; no clipping, overlapping text, blank pages or unsupported symbol boxes observed."
+}

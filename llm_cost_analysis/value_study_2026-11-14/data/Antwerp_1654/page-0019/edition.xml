@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENTA GEOMETRIÆ PLANÆ AC SOLIDÆ. QVIBVS ACCEDVNT SELECTA EX ARCHIMEDE THEOREMATA. AVCTORE ANDREA TACQVET SOCIETATIS IESV Sacerdote &amp;&#xA;Matheseos Professore. Quid noui in utrisque præstitum sit, præfatio ad Lectorem indicabit.</title>
+            <title type="short">Elementa geometriae planae et solidae</title>
+            <title type="translated" xml:lang="en">ELEMENTS OF PLANE AND SOLID GEOMETRY. TO WHICH ARE ADDED SELECT THEOREMS FROM ARCHIMEDES. BY ANDREW TACQUET, PRIEST OF THE SOCIETY OF JESUS &amp; Professor of Mathematics. What new has been accomplished in both will be indicated in the preface to the Reader.</title>
+            <editor>André Tacquet</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Antwerp</pubPlace>
+            <date when="1654">1654</date>
+            <publisher>Jacob Meursius</publisher>
+            <p>Imprint: ANTVERPIÆ, Apud IACOBVM MEVRSIVM. ANNO&#xA;M. DC. LIV.</p>
+            <p xml:lang="en">Imprint translation: ANTWERP, By JACOB MEURSIUS. YEAR&#xA;1654.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae_Qu/0PD97TBimBcC</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae/HBjO5i7DpcoC</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5323607736</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Antwerp_1654</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">-</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae_Qu/0PD97TBimBcC</note>
+            <note type="shelfmark[0].titlePageImg">Antwerp_1654_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae/HBjO5i7DpcoC</note>
+            <note type="shelfmark[1].titlePageImg">antwerp_1654_tp_b7jepf.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5323607736</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="19"></pb>
+      <div type="transcription" n="19">
+        <ab xml:id="transcription_anon_blk_page_19_1" type="paragraph">
+          <l xml:id="line_page_19_1_1">pertam, ab æquilatero cono eidem ſphæræ circumſcripto, tam in ſoliditate, quam in ſuperficie continuari. Euclidi porro Archimedea illa ſubnexui; non quaſi adhuc elementa, ſed quia ſubtilitate pariter atque vſu eximia ſunt: tum deinde vt Geometriæ candidatus intelligat, cum maximi Geometræ inuenta admiranda aſſequi ſeſe viderit, nihil in Matheſi futurum tam ſubtile vel arduum, quod his inſtructus elementis percipere non poßit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_19_2" type="paragraph">
+          <l xml:id="line_page_19_2_1">Tu hæc habe; &amp;, ſi placuerint, lege ac diſce: inuenturus in his principia nobilißimæ &amp; fortè omnium antiquißimæ ſcientiæ; quod oſtendet tibi, quam ſubnecto,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_19_3" type="catchword">
+          <l xml:id="line_page_19_3_1">HISTO-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

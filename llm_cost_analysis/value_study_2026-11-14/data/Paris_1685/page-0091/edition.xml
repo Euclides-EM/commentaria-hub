@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LES&#xA;ELEMENS&#xA;DE&#xA;GEOMETRIE&#xA;OU&#xA;DE LA MESURE&#xA;DU CORPS.&#xA;Qui comprennent tout ce qu’Euclide, en a enseigné: Les plus belles propositions d’Archimede &amp; l’Analyse.&#xA;Par le R. P. BERNARD LAMY,&#xA;Prêtre de l’Oratoire.</title>
+            <title type="short">Les elemens de geometrie</title>
+            <title type="translated" xml:lang="en">THE&#xA;ELEMENTS&#xA;OF&#xA;GEOMETRY&#xA;OR&#xA;OF THE MEASUREMENT&#xA;OF THE BODY.&#xA;Which include all that Euclid has taught: The most beautiful propositions of Archimedes &amp; the Analysis.&#xA;By R. P. BERNARD LAMY,&#xA;Priest of the Oratory.</title>
+            <editor>Bernard Lamy</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1685">1685</date>
+            <publisher>André Pralard</publisher>
+            <p>Imprint: A PARIS ;&#xA;Chez ANDRE PRALARD, ruë S. Jacques,&#xA;à l’Occasion.&#xA;M. DC. LXXXV.&#xA;AVEC PRIVILEGE DU ROY.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS;&#xA;At ANDRE PRALARD&#39;s, St. Jacques Street,&#xA;at the Occasion.&#xA;M. DC. LXXXV.&#xA;WITH THE KING&#39;S PRIVILEGE.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1685</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, axiomatics_16, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1685_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</note>
+            <note type="shelfmark[1].titlePageImg">paris_1685_tp_b24cd2.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="91"></pb>
+      <div type="transcription" n="91">
+        <ab xml:id="transcription_anon_blk_page_91_1" type="running-title">
+          <l xml:id="line_page_91_1_1">LIVRE II. SECTION II.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_2" type="page-number">
+          <l xml:id="line_page_91_2_1">63</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_3" type="header2">
+          <l xml:id="line_page_91_3_1">Theorême ſecond.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_4" type="paragraph">
+          <l xml:id="line_page_91_4_1">Les trois angles d’un triangle ſont égaux à deux droits.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_5" type="paragraph">
+          <l xml:id="line_page_91_5_1">Soit un triangle A B C, pour prouver le Theorême propoſé je mene par le ſommet d’un des angles la ligne DE paralelle à la baſe BC , par le Theor. 4, § 1 ſup. les trois angles EAB, BAC , CAD ſont égaux à deux droits : or par le Theor. 8, § 1 ſup. l’angle ABC eſt égal à EAB, &amp; A C B à l’angle D A C : donc les trois angles de ABC ſont égaux à deux angles droits, ce qu’il faloit démontrer.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_6" type="figure">
+          <l xml:id="line_page_91_6_1">a triangle with A at the apex and B and C at the base, with a dashed line through A ending in E on the left and D on the right</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_7" type="header2">
+          <l xml:id="line_page_91_7_1">Corollaire premier.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_8" type="paragraph">
+          <l xml:id="line_page_91_8_1">Donc connoiſſant les deux angles d’un triangle on connoit le troiſiéme.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_9" type="paragraph">
+          <l xml:id="line_page_91_9_1">Car les trois valant cent quatre vingts , ſi deux valent cent ſoixante , le troiſiéme vaudra vingt.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_10" type="header2">
+          <l xml:id="line_page_91_10_1">Corollaire ſecond.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_11" type="paragraph">
+          <l xml:id="line_page_91_11_1">L’angle exterieur ACD eſt égal aux deux interieurs oppoſez.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_12" type="paragraph">
+          <l xml:id="line_page_91_12_1">Par le Theor. 3, § ſup. A C B + ACD valent deux droits, Or ACB plus les deux angles interieurs CAB &amp; CBA valent auſſi deux droits , comme nous venons de le démontrer, donc les deux interieurs ſont égaux à l’exterieur A C D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_13" type="figure">
+          <l xml:id="line_page_91_13_1">a triangle with A at the apex and B and C at the base, the base extended beyond C to D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_14" type="header2">
+          <l xml:id="line_page_91_14_1">Corollaire troiſiéme.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_91_15" type="paragraph">
+          <l xml:id="line_page_91_15_1">Les trois angles d’un triangle peuvent être aigus.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

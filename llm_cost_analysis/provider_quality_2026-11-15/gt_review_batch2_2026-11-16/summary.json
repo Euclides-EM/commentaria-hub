@@ -1,0 +1,33 @@
+{
+  "batch": "H\u2013J",
+  "previous_outputs_preserved": 6,
+  "new_judgments": 3,
+  "cumulative_judgments": 10,
+  "cumulative_failures": [
+    "A",
+    "E",
+    "H",
+    "I"
+  ],
+  "cumulative_accepted": [
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "J"
+  ],
+  "primary_statuses": {
+    "OpenAI": {
+      "Scoped pass": 6,
+      "Partial check": 0,
+      "Fail": 2
+    },
+    "Fable": {
+      "Scoped pass": 6,
+      "Partial check": 1,
+      "Fail": 1
+    }
+  },
+  "warning": "Purposive, scoped judgments; not provider accuracy-rate estimates. Original reports remain unchanged."
+}

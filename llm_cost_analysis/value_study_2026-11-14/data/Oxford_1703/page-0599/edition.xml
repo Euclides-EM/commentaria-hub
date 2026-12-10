@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ΕΥΚΛΕΙΔΟΥ&#xA;ΤΑ ΣΩΖΟΜΕΝΑ.&#xA;&#xA;EUCLIDIS&#xA;QUAE SUPERSUNT&#xA;OMNIA.&#xA;&#xA;Ex Recensione DAVIDIS GREGORII M. D.&#xA;Astronomiae Professoris Saviliani, &amp; R. S. S.</title>
+            <title type="short">Eukleidou Ta Swzomena, Euclidis quae supersunt omnia</title>
+            <title type="translated" xml:lang="en">OF EUCLID&#xA;THE SURVIVING WORKS.&#xA;&#xA;OF EUCLID&#xA;ALL THAT SURVIVES.&#xA;&#xA;From the edition of DAVID GREGORY, M.D.&#xA;Savilian Professor of Astronomy, &amp; Fellow of the Royal Society.</title>
+            <editor>David Gregory</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Oxford</pubPlace>
+            <date when="1703">1703</date>
+            <p>Imprint: OXONIAE,&#xA;E THEATRO SHELDONIANO, An. Dom. MDCCIII.</p>
+            <p xml:lang="en">Imprint translation: OXFORD,&#xA;From the Sheldonian Theatre, A.D. 1703.</p>
+            <p>Frontispiece: Aristippus Philosophus Socraticus, naufragio cum ejectus ad Rhodiensium&#xA;litus animadvertisset Geometrica schemata descripta, exclamavisse ad&#xA;comites ita dicitur. Bene speremus, Hominum enim vestigia video.&#xA;Vitruvius Architect. lib. 6. Praef.&#xA;&#xA;Joh. Meyssens figuravit, Paul. Pontius sculpsit.</p>
+            <p xml:lang="en">Frontispiece translation: Aristippus, the Socratic philosopher, when shipwrecked and cast ashore on the coast of the Rhodians,&#xA;is said to have noticed geometrical diagrams drawn there, and exclaimed to his companions:&#xA;“Let us take heart, for I see the traces of men.”&#xA;— Vitruvius, *Architecture*, Book 6, Preface&#xA;&#xA;Drawn by Johannes Meyssens, engraved by Paulus Pontius.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</p>
+            <p>Digital scan: https://www.digitale-sammlungen.de/en/view/bsb10209645</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Oxford_1703</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="notes">Printed at &#34;Theatro Sheldoniano&#34;. </note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin, greek</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, Angela_metadata, tps_experiment, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="additionalContent">Optica | Catoptrica | Introductio harmonica | Sectio canonis | Phaenomena | Data | De Divisionibus | De levi et ponderoso</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_quae_supersunt_omnia/mJNBAAAAcAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Oxford_1703_tp.png</note>
+            <note type="shelfmark[0].frontispieceImg">Oxford_1703_frontispiece.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.digitale-sammlungen.de/en/view/bsb10209645</note>
+            <note type="shelfmark[1].copyright">https://rightsstatements.org/vocab/NoC-NC/1.0/</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5326679405</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="599"></pb>
+      <div type="transcription" n="599">
+        <ab xml:id="transcription_anon_blk_page_599_1" type="running-title">
+          <l xml:id="line_page_599_1_1">EUCLIDIS</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_2" type="page-number">
+          <l xml:id="line_page_599_2_1">574</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_3" type="paragraph">
+          <l xml:id="line_page_599_3_1">Ν. ἐπεὶ μείζων ἐστὶν ἡ ὁμοία ἡ ΑΔ περιφέρεια τῆς ΗΜΘ περιφερείας, ἡ δὲ ΗΜΘ τῆς ΚΖΛ, καὶ ἔτι ἡ ΚΖΛ τῆς ΒΓ· ἐν πλείονι ἄρα χρόνῳ τὸ Δ σημεῖον ἀρξάμενον ἀπὸ τοῦ Α τὴν ΑΔ περιφέρειαν διαπορεύεται, ἤπερ τὸ Ε ἀρξάμενον ἀπὸ τοῦ Θ τὴν ΗΜΘ περιφέρειαν διαπορεύεται· καὶ τὸ Ε ἀρξάμενον ἀπὸ τοῦ Θ ἐν πλείονι χρόνῳ τὴν ΘΜΗ περιφέρειαν διαπορεύεται, ἤπερ τὸ Ν ἀρξάμενον ἀπὸ τοῦ Λ τὴν ΛΖΚ περιφέρειαν διαπορεύεται· ἤπερ τὸ Β ἀρξάμενον ἀπὸ τοῦ Γ τὴν ΓΒ περιφέρειαν διαπορεύεται. ἀλλὰ ἐν ᾧ μὲν χρόνῳ Δ σημεῖον τὴν ΔΑ περιφέρειαν διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Β σημεῖον τὴν ἐναλλὰξ τὴν ΒΓ περιφέρειαν διαπορεύεται, καὶ ἀνατέλλει τὸ ΔΕΒ ἡμικύκλιον· ἐν ᾧ δὲ χρόνῳ τὸ Ε ἀρξάμενον ἀπὸ τοῦ Θ τὴν ΘΜΗ περιφέρειαν διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Ζ ἀρξάμενον ἀπὸ τοῦ Κ τὴν ΚΝΛ περιφέρειαν διαπορεύεται, καὶ ἀνατέλλει τὸ ΕΒΖ ἡμικύκλιον· ἐν ᾧ δὲ χρόνῳ τὸ Ν ἀρξάμενον ἀπὸ τοῦ Λ τὴν ΛΖΚ διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Μ ἀρξάμενον ἀπὸ τοῦ Η τὴν ΗΕΘ διαπορεύεται, καὶ ἀνατέλλει ΝΒΜ ἡμικύκλιον· ἐν ᾧ δὲ χρόνῳ τὸ Β ἀρξάμενον ἀπὸ τοῦ Γ τὴν ΓΒ διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Δ ἀρξάμενον ἀπὸ τοῦ Α τὴν ἐναλλὰξ τὴν ΑΔ διαπορεύεται, καὶ ἀνατέλλει τὸ ΒΖΔ ἡμικύκλιον· ἐν πλείστῳ ἄρα χρόνῳ ἀνατέλλει τὸ μετὰ τὸν καρκίνον ἡμικύκλιον τὸ ΔΕΒ, ἐν ἐλάσσονι δὲ τὸ ΕΒΖ, καὶ ἐπὶ τοῦ ΕΒΖ ἐλάσσον τὸ ΝΒΜ, ἐν ἐλαχίστῳ δὲ τὸ μετὰ τὸν αἰγόκερων τὸ ΒΖΔ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_4" type="diagram">
+          <l xml:id="line_page_599_4_1">sphere crossed by curved parallel circles and oblique arcs, labelled Α, Β, Γ, Δ, Ε, Ζ, Η, Θ, Κ, Λ, Μ and Ν</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_5" type="paragraph">
+          <l xml:id="line_page_599_5_1">ΛΕΓΩ ὅτι ὅσα τὰς ἀρχὰς ἔχει ὑπὸ τὸ αὐτὸ τῶν παραλλήλων, ἐν ἴσοις χρόνοις ἀνατέλλει. ἐχέτωσαν δὴ τὰ ΜΔΝ, ΕΒΖ ἡμικύκλια τὰς ἀρχὰς ὑπὸ τὸ αὐτὸ τῶν παραλλήλων· λέγω ὅτι ἐν ἴσοις χρόνοις ἀνατέλλει τὰ ΜΔΝ, ΕΒΖ ἡμικύκλια.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_6" type="paragraph">
+          <l xml:id="line_page_599_6_1">Ἐπεὶ γὰρ ἐν ἴσῳ χρόνῳ τὸ Μ σημεῖον ἀρξάμενον ἀπὸ τοῦ Θ τὴν ΘΜΗ περιφέρειαν διαπορεύεται, ᾧ τὸ Ε ἀρξάμενον ἀπὸ τοῦ Θ τὴν ΘΜΗ περιφέρειαν διαπορεύεται· ἀλλ’ ἐν ᾧ μὲν χρόνῳ τὸ Μ σημεῖον ἀρξάμενον ἀπὸ τοῦ Θ τὴν ΘΜΗ διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Ν ἀρξάμενον ἀπὸ τοῦ Κ τὴν ΚΝΛ περιφέρειαν διαπορεύεται, καὶ ἀνατέλλει τὸ ΜΔΝ ἡμικύκλιον· ἐν ᾧ δὲ χρόνῳ τὸ Ε σημεῖον ἀρξάμενον ἀπὸ τοῦ Θ σημείου τὴν ΘΜΗ περιφέρειαν διαπορεύεται, ἐν τούτῳ τὸ κατὰ διάμετρον αὐτῷ τὸ Ζ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_7" type="paragraph">
+          <l xml:id="line_page_599_7_1">per diametrum eſt puncto Ν. &amp; quoniam circumferentia ΑΔ major eſt circumferentia ΗΜΘ quam ut ei ſimilis ſit; &amp; ΗΜΘ major etiam eſt ipſa ΚΖΛ quam ut ei ſimilis ſit; quinetiam ipſa ΚΖΛ major eſt circumferentia ΒΓ quam ut ei ſimilis ſit: majori igitur tempore punctum Δ incipiens à Δ circumferentiam ΔΑ percurrit, quam punctum Ε inchoans à puncto Θ circumferentiam ΘΜΗ pertranſiit; &amp; punctum Ε incipiens à Θ majori tempore percurrit circumferentiam ΘΜΗ, quam punctum Ν inchoans à puncto Λ circumferentiam ΛΖΚ pertranſiit; quinetiam punctum Ν inchoans à puncto Λ majori tempore percurrit circumferentiam ΛΖΚ, quam Β incipiens à puncto Γ circumferentiam ΓΒ pertranſiit. ſed quo quidem tempore punctum Δ circumferentiam ΔΑ percurrit, hoc ipſo tempore punctum Β per diametrum ipſi Δ poſitum percurrit alternam circumferentiam ΒΓ, &amp; oritur quidem ſemicirculus ΔΕΒ; &amp; quo tempore punctum Ε incipiens à puncto Θ circumferentiam ΘΜΗ percurrit, hoc ipſo tempore ipſi per diametrum poſitum Ζ incipiens à puncto Κ circumferentiam ΚΝΛ percurrit; &amp; ſemicirculus ΕΒΖ oritur; quinetiam quo tempore punctum Ν incipiens à puncto Λ circumferentiam ΛΖΚ pertranſiit, hoc ipſo tempore &amp; punctum Μ ipſi per diametrum poſitum incipiens à puncto Η circumferentiam ΗΕΘ percurrit, &amp; ſemicirculus ΝΒΜ oritur; &amp; etiam quo tempore punctum Β incipiens à puncto Γ circumferentiam ΓΒ pertranſiit, hoc ipſo tempore &amp; punctum Δ ipſi per diametrum poſitum, inchoans à puncto Α circumferentiam alternam ΑΔ percurrit, &amp; ſemicirculus ΒΖΔ oritur: quare ſemicirculus ΔΕΒ, qui eſt poſt cancrum, majori tempore oritur; ſed minori tempore oritur ΕΒΖ quam ΔΕΒ; quinetiam minori tempore ΝΒΜ oritur quam ſemicirculus ΕΒΖ; at vero minimo tempore oritur ſemicirculus ΒΖΔ qui eſt poſt capricornum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_8" type="paragraph">
+          <l xml:id="line_page_599_8_1">DICO etiam quod quicunque initium habent ab eodem circulo parallelo, æqualibus temporibus oriuntur. habeant ſiquidem ſemicirculi ΜΔΝ, ΕΒΖ initium ab eodem circulo parallelo: dico quod æqualibus temporibus oriuntur ΜΔΝ, ΕΒΖ.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_9" type="paragraph">
+          <l xml:id="line_page_599_9_1">Quoniam enim æquali tempore punctum Μ inchoans à puncto Θ circumferentiam ΘΜΗ percurrit, atque punctum Ε ſimiliter inchoans à puncto Θ circumferentiam ΘΜΗ pertranſiit: ſed quo tempore punctum Μ incipiens à puncto Θ circumferentiam ΘΜΗ percurrit, hoc ipſo tempore &amp; punctum Ν ipſi per diametrum poſitum incipiens à puncto Κ circumferentiam ΚΝΛ pertranſiit, &amp; oritur ΜΔΝ ſemicirculus; &amp; quo tempore punctum Ε inchoans à puncto Θ circumferentiam ΘΜΗ percurrit, hoc ipſo tempore &amp; punctum Ζ ipſi per diametrum poſitum</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_599_10" type="catchword">
+          <l xml:id="line_page_599_10_1">ἀρξά-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

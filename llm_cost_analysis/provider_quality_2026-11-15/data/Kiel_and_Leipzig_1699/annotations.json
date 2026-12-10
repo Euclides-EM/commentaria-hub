@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ann_3qttq6",
+    "created_at": "2026-10-09T15:04:55.575966459+02:00",
+    "updated_at": "2026-10-09T15:04:55.575966459+02:00",
+    "name": "Base",
+    "pages": "1-413",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_l2ztyi",
+    "applied_rules": null,
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

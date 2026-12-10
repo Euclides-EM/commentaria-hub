@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ÉLÉMENTS&#xA;DE  &#xA;GÉOMÉTRIE,  &#xA;&#xA;AVEC DES NOTES:  &#xA;&#xA;Par ADRIEN-MARIE LEGENDRE.  &#xA;&#xA;Si quid novisti rectius istis,  &#xA;Candidus imperti.</title>
+            <title type="short">Éléments de géométrie avec des notes</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;&#xA;WITH NOTES:&#xA;&#xA;By ADRIEN-MARIE LEGENDRE.&#xA;&#xA;If you have learned anything more correct than these,&#xA;I will impart it to you.</title>
+            <editor>Adrien-Marie Legendre</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1794">1794</date>
+            <publisher>Firmin Didot</publisher>
+            <p>Imprint: À PARIS,  &#xA;Chez FIRMIN DIDOT, rue de Thionville, No. 116,  &#xA;Libraire pour les Mathématiques et l’Architecture.  &#xA;&#xA;L’an IIe de la République.  &#xA;M. DCC. XCIV.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS,  &#xA;At Firmin Didot, Rue de Thionville, No. 116,  &#xA;Bookseller for Mathematics and Architecture.  &#xA;&#xA;Year II of the Republic.  &#xA;1794.</p>
+            <p>Digital scan: https://www.google.com/books/edition/%C3%89l%C3%A9ments_de_g%C3%A9om%C3%A9trie/Sx_WtPKsq98C</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k1521831j</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1794</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8</note>
+            <note type="reprintOf">KVSFF1</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/%C3%89l%C3%A9ments_de_g%C3%A9om%C3%A9trie/Sx_WtPKsq98C</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1794_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://gallica.bnf.fr/ark:/12148/bpt6k1521831j</note>
+            <note type="shelfmark[1].copyright">Public domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_main">main</interp>
+        <interp xml:id="zone_cat_main_head_section">main_head_section</interp>
+        <interp xml:id="zone_cat_numbering">numbering</interp>
+        <interp xml:id="zone_cat_running_title">running_title</interp>
+      </interpGrp>
+      <certainty target="#line_page_212_1_1" locus="value" degree="0.903"></certainty>
+      <certainty target="#line_page_212_1_2" locus="value" degree="0.997"></certainty>
+      <certainty target="#line_page_212_1_3" locus="value" degree="0.906"></certainty>
+      <certainty target="#line_page_212_1_4" locus="value" degree="0.914"></certainty>
+      <certainty target="#line_page_212_1_5" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_6" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_212_1_7" locus="value" degree="0.998"></certainty>
+      <certainty target="#line_page_212_1_8" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_9" locus="value" degree="0.758"></certainty>
+      <certainty target="#line_page_212_1_10" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_11" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_12" locus="value" degree="0.962"></certainty>
+      <certainty target="#line_page_212_1_13" locus="value" degree="0.977"></certainty>
+      <certainty target="#line_page_212_1_14" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_15" locus="value" degree="0.972"></certainty>
+      <certainty target="#line_page_212_1_16" locus="value" degree="0.998"></certainty>
+      <certainty target="#line_page_212_1_17" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_212_1_18" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_19" locus="value" degree="0.735"></certainty>
+      <certainty target="#line_page_212_1_20" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_21" locus="value" degree="0.993"></certainty>
+      <certainty target="#line_page_212_1_22" locus="value" degree="0.915"></certainty>
+      <certainty target="#line_page_212_1_23" locus="value" degree="0.987"></certainty>
+      <certainty target="#line_page_212_1_24" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_212_1_25" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_26" locus="value" degree="0.854"></certainty>
+      <certainty target="#line_page_212_1_27" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_28" locus="value" degree="0.941"></certainty>
+      <certainty target="#line_page_212_1_29" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_212_1_30" locus="value" degree="0.937"></certainty>
+      <certainty target="#line_page_212_1_31" locus="value" degree="0.840"></certainty>
+      <certainty target="#line_page_212_2_1" locus="value" degree="0.984"></certainty>
+      <certainty target="#line_page_212_2_2" locus="value" degree="0.978"></certainty>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_212" facs="/data/euclides/commentaria-hub/store/data/ds_fcnxho/imgs/page-0212.png" n="212" ulx="0" uly="0" lrx="1066" lry="1800">
+      <zone xml:id="zone_blk_page_212_1" type="text-block" ana="#zone_cat_main" ulx="203.67863720073666" uly="117.05521472392638" lrx="967.1054327808472" lry="1514.355828220859" corresp="alto:textblock:b4e6341d-9ad9-44f3-9171-105e06498a70"></zone>
+      <zone xml:id="zone_blk_page_212_2" type="text-block" ana="#zone_cat_main_head_section" ulx="302.5732044198895" uly="1050.79754601227" lrx="879.499079189687" lry="1146.0122699386502" corresp="alto:textblock:c30c75d2-d76d-4e1c-ac0e-94aa849ce7c5"></zone>
+      <zone xml:id="zone_blk_page_212_3" type="text-block" ana="#zone_cat_running_title" ulx="418.40009208103135" uly="137.66871165644173" lrx="738.1510128913444" lry="175.4601226993865" corresp="alto:textblock:232702fd-26bc-4845-9551-3793559152ad"></zone>
+      <zone xml:id="zone_blk_page_212_4" type="text-block" ana="#zone_cat_numbering" ulx="202.69705340699818" uly="137.91411042944785" lrx="266.25460405156537" lry="179.87730061349694" corresp="alto:textblock:8421916b-ad1e-45f2-8e8d-0ff627e587d7"></zone>
+      <zone xml:id="z_line_page_212_1_1" type="text-line" ulx="203.9240331491713" uly="179.87730061349694" lrx="949.9277163904236" lry="224.78527607361963" corresp="alto:textline:eSc_line_2bd8323376a5"></zone>
+      <zone xml:id="z_line_page_212_1_2" type="text-line" ulx="202.94244935543279" uly="218.8957055214724" lrx="949.9277163904236" lry="262.82208588957053" corresp="alto:textline:eSc_line_ad87c53b283e"></zone>
+      <zone xml:id="z_line_page_212_1_3" type="text-line" ulx="202.94244935543279" uly="257.9141104294479" lrx="951.8908839779006" lry="306.99386503067484" corresp="alto:textline:eSc_line_337286073717"></zone>
+      <zone xml:id="z_line_page_212_1_4" type="text-line" ulx="201.9608655616943" uly="299.8773006134969" lrx="951.8908839779006" lry="341.840490797546" corresp="alto:textline:eSc_line_d2cf6855ecd8"></zone>
+      <zone xml:id="z_line_page_212_1_5" type="text-line" ulx="201.9608655616943" uly="335.9509202453988" lrx="951.8908839779006" lry="379.8773006134969" corresp="alto:textline:eSc_line_9746d2a1f482"></zone>
+      <zone xml:id="z_line_page_212_1_6" type="text-line" ulx="202.94244935543279" uly="374.96932515337426" lrx="954.835635359116" lry="419.8773006134969" corresp="alto:textline:eSc_line_30faa390e97e"></zone>
+      <zone xml:id="z_line_page_212_1_7" type="text-line" ulx="202.94244935543279" uly="414.96932515337426" lrx="953.8540515653776" lry="460.8588957055215" corresp="alto:textline:eSc_line_13b8ac9e0b5c"></zone>
+      <zone xml:id="z_line_page_212_1_8" type="text-line" ulx="203.9240331491713" uly="454.96932515337426" lrx="719.9917127071824" lry="495.9509202453988" corresp="alto:textline:eSc_line_67ad306be8fc"></zone>
+      <zone xml:id="z_line_page_212_1_9" type="text-line" ulx="237.7886740331492" uly="489.81595092024537" lrx="956.798802946593" lry="534.9693251533743" corresp="alto:textline:eSc_line_ba4667682764"></zone>
+      <zone xml:id="z_line_page_212_1_10" type="text-line" ulx="204.90561694290977" uly="529.8159509202454" lrx="956.798802946593" lry="574.9693251533743" corresp="alto:textline:eSc_line_4cd5a7451f04"></zone>
+      <zone xml:id="z_line_page_212_1_11" type="text-line" ulx="204.90561694290977" uly="570.7975460122699" lrx="957.7803867403316" lry="611.7791411042945" corresp="alto:textline:eSc_line_2cd485c10a8e"></zone>
+      <zone xml:id="z_line_page_212_1_12" type="text-line" ulx="204.90561694290977" uly="610.7975460122699" lrx="958.76197053407" lry="652.760736196319" corresp="alto:textline:eSc_line_f1cfe8a2f79a"></zone>
+      <zone xml:id="z_line_page_212_1_13" type="text-line" ulx="205.88720073664825" uly="649.8159509202454" lrx="959.9889502762431" lry="693.9877300613497" corresp="alto:textline:eSc_line_f22e9bdcbab9"></zone>
+      <zone xml:id="z_line_page_212_1_14" type="text-line" ulx="205.88720073664825" uly="690.7975460122699" lrx="958.76197053407" lry="731.7791411042945" corresp="alto:textline:eSc_line_ea5f0e817570"></zone>
+      <zone xml:id="z_line_page_212_1_15" type="text-line" ulx="206.86878453038676" uly="728.8343558282209" lrx="958.76197053407" lry="771.7791411042945" corresp="alto:textline:eSc_line_fa80ef4e5650"></zone>
+      <zone xml:id="z_line_page_212_1_16" type="text-line" ulx="205.88720073664825" uly="765.8895705521472" lrx="960.9705340699817" lry="810.7975460122699" corresp="alto:textline:eSc_line_301b5d4633b1"></zone>
+      <zone xml:id="z_line_page_212_1_17" type="text-line" ulx="205.88720073664825" uly="807.8527607361963" lrx="959.9889502762431" lry="849.8159509202454" corresp="alto:textline:eSc_line_ddbca0b69ab9"></zone>
+      <zone xml:id="z_line_page_212_1_18" type="text-line" ulx="206.86878453038676" uly="846.8711656441718" lrx="555.82182320442" lry="882.9447852760736" corresp="alto:textline:eSc_line_1649ce31c2a3"></zone>
+      <zone xml:id="z_line_page_212_1_19" type="text-line" ulx="239.9972375690608" uly="883.9263803680982" lrx="961.9521178637201" lry="930.7975460122699" corresp="alto:textline:eSc_line_31e15e9ba424"></zone>
+      <zone xml:id="z_line_page_212_1_20" type="text-line" ulx="204.90561694290977" uly="922.9447852760736" lrx="961.9521178637201" lry="970.7975460122699" corresp="alto:textline:eSc_line_3770ab68e64d"></zone>
+      <zone xml:id="z_line_page_212_1_21" type="text-line" ulx="208.83195211786372" uly="963.9263803680982" lrx="960.9705340699817" lry="1010.7975460122699" corresp="alto:textline:eSc_line_7ca15f24e1c4"></zone>
+      <zone xml:id="z_line_page_212_1_22" type="text-line" ulx="209.81353591160223" uly="1001.963190184049" lrx="564.901473296501" lry="1049.8159509202453" corresp="alto:textline:eSc_line_c47e6e3c6569"></zone>
+      <zone xml:id="z_line_page_212_1_23" type="text-line" ulx="240.97882136279927" uly="1148.9570552147238" lrx="963.9152854511971" lry="1196.8098159509202" corresp="alto:textline:eSc_line_523141909942"></zone>
+      <zone xml:id="z_line_page_212_1_24" type="text-line" ulx="209.81353591160223" uly="1192.8834355828221" lrx="965.878453038674" lry="1235.8282208588957" corresp="alto:textline:eSc_line_74612ae95ebd"></zone>
+      <zone xml:id="z_line_page_212_1_25" type="text-line" ulx="210.7951197053407" uly="1229.9386503067485" lrx="598.7661141804789" lry="1272.8834355828221" corresp="alto:textline:eSc_line_d1c9e8dc2c7d"></zone>
+      <zone xml:id="z_line_page_212_1_26" type="text-line" ulx="242.94198895027625" uly="1269.9386503067485" lrx="966.8600368324126" lry="1315.8282208588957" corresp="alto:textline:eSc_line_9827b2e8aa89"></zone>
+      <zone xml:id="z_line_page_212_1_27" type="text-line" ulx="210.7951197053407" uly="1308.9570552147238" lrx="966.8600368324126" lry="1353.8650306748466" corresp="alto:textline:eSc_line_d46614d2f15e"></zone>
+      <zone xml:id="z_line_page_212_1_28" type="text-line" ulx="211.7767034990792" uly="1346.993865030675" lrx="965.878453038674" lry="1392.8834355828221" corresp="alto:textline:eSc_line_3fff695a23bb"></zone>
+      <zone xml:id="z_line_page_212_1_29" type="text-line" ulx="206.86878453038676" uly="1384.7852760736196" lrx="965.878453038674" lry="1433.8650306748466" corresp="alto:textline:eSc_line_247aea15ae99"></zone>
+      <zone xml:id="z_line_page_212_1_30" type="text-line" ulx="208.83195211786372" uly="1426.993865030675" lrx="963.9152854511971" lry="1482.9447852760736" corresp="alto:textline:eSc_line_344888d11f6c"></zone>
+      <zone xml:id="z_line_page_212_1_31" type="text-line" ulx="209.81353591160223" uly="1465.7668711656443" lrx="424.7803867403315" lry="1523.926380368098" corresp="alto:textline:eSc_line_6d2664620d66"></zone>
+      <zone xml:id="z_line_page_212_2_1" type="text-line" ulx="314.84300184162066" uly="1050.79754601227" lrx="862.8121546961327" lry="1100.8588957055215" corresp="alto:textline:eSc_line_839ec4ae0059"></zone>
+      <zone xml:id="z_line_page_212_2_2" type="text-line" ulx="471.89640883977904" uly="1106.993865030675" lrx="710.9120626151014" lry="1145.7668711656443" corresp="alto:textline:eSc_line_944eb5dccc3b"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_212" n="212"></pb>
+      <div type="transcription" n="212">
+        <ab xml:id="transcription_anon_blk_page_212_1" facs="#zone_blk_page_212_1" type="transcription-block">
+          <l xml:id="line_page_212_1_1" facs="#z_line_page_212_1_1">si le coté est 1, la solidité sera 1XIXI, ou 1; si le cõté est</l>
+          <l xml:id="line_page_212_1_2" facs="#z_line_page_212_1_2">2, la solidité sera aXaX2, ou 8; si le coté est 8, la soli¬</l>
+          <l xml:id="line_page_212_1_3" facs="#z_line_page_212_1_3">dité sera SXSXS, ou a7, et ainsi de suite; ainsi les cotes</l>
+          <l xml:id="line_page_212_1_4" facs="#z_line_page_212_1_4">des cubes étant comme les nombres 1, a, S, etc., les</l>
+          <l xml:id="line_page_212_1_5" facs="#z_line_page_212_1_5">cubes eux-mémes ou leurs solidités sont comme les</l>
+          <l xml:id="line_page_212_1_6" facs="#z_line_page_212_1_6">nombres 1, 8, 27, etc. De là vient qu’on appelle en</l>
+          <l xml:id="line_page_212_1_7" facs="#z_line_page_212_1_7">arithmétique cube d’un nombre le produit qui résulte</l>
+          <l xml:id="line_page_212_1_8" facs="#z_line_page_212_1_8">de trois facteurs égaux à ce nombre.</l>
+          <l xml:id="line_page_212_1_9" facs="#z_line_page_212_1_9">Si on proposoit de faire un cube double d’un cube</l>
+          <l xml:id="line_page_212_1_10" facs="#z_line_page_212_1_10">donné, il faudroit que le coté du cube cherché fût au</l>
+          <l xml:id="line_page_212_1_11" facs="#z_line_page_212_1_11">eoté du cube donné comme la racine cube de a est à</l>
+          <l xml:id="line_page_212_1_12" facs="#z_line_page_212_1_12">l’unité. Or on trouve facilement par une construction</l>
+          <l xml:id="line_page_212_1_13" facs="#z_line_page_212_1_13">géométrique la racine quarrée de a, mais on ne peut</l>
+          <l xml:id="line_page_212_1_14" facs="#z_line_page_212_1_14">pas trouver de méme sa racine cube, du moins par les</l>
+          <l xml:id="line_page_212_1_15" facs="#z_line_page_212_1_15">opérations de la géométrie élémentaire, lesquelles con¬</l>
+          <l xml:id="line_page_212_1_16" facs="#z_line_page_212_1_16">sistent à n’employer que des lignes droites dont on</l>
+          <l xml:id="line_page_212_1_17" facs="#z_line_page_212_1_17">connoit deux points, et des cercles dont les centres et les</l>
+          <l xml:id="line_page_212_1_18" facs="#z_line_page_212_1_18">rayons sont déterminés.</l>
+          <l xml:id="line_page_212_1_19" facs="#z_line_page_212_1_19">A raison de cette difficulté le problême de la dupli¬</l>
+          <l xml:id="line_page_212_1_20" facs="#z_line_page_212_1_20">cation du cube a été célebre parmi les anciens géome¬</l>
+          <l xml:id="line_page_212_1_21" facs="#z_line_page_212_1_21">tres, comme celui de la trisection de l’angle qui est à¬</l>
+          <l xml:id="line_page_212_1_22" facs="#z_line_page_212_1_22">peu-près du méme ordre.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_212_2" facs="#zone_blk_page_212_1" type="transcription-block">
+          <l xml:id="line_page_212_2_1" facs="#z_line_page_212_2_1">PROPOSITION XIV.</l>
+          <l xml:id="line_page_212_2_2" facs="#z_line_page_212_2_2">THEOREME.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_212_3" facs="#zone_blk_page_212_1" type="transcription-block">
+          <l xml:id="line_page_212_1_23" facs="#z_line_page_212_1_23">La solidité d’un parallelepipede et en genéral la</l>
+          <l xml:id="line_page_212_1_24" facs="#z_line_page_212_1_24">solidité d’un prisme quelconque est égale au produit</l>
+          <l xml:id="line_page_212_1_25" facs="#z_line_page_212_1_25">de sa base par sa hauteur.</l>
+          <l xml:id="line_page_212_1_26" facs="#z_line_page_212_1_26">Car 10. un parallélépipede quelconque est équivalent</l>
+          <l xml:id="line_page_212_1_27" facs="#z_line_page_212_1_27">à un parallélépipede rectangle de méme hauteur et de</l>
+          <l xml:id="line_page_212_1_28" facs="#z_line_page_212_1_28">base équivalentez. Or la solidité de celui-ci est égale</l>
+          <l xml:id="line_page_212_1_29" facs="#z_line_page_212_1_29">à sa base multipliée par sa hauteur; donc la solidité</l>
+          <l xml:id="line_page_212_1_30" facs="#z_line_page_212_1_30">du premier est pareillement égale au produit de sa base</l>
+          <l xml:id="line_page_212_1_31" facs="#z_line_page_212_1_31">par sa hauteur.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

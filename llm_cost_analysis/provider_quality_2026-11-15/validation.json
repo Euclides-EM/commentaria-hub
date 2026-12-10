@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-16",
+  "scored_alignment_distances_validated": 46,
+  "independent_optimality_cases": 1890,
+  "local_HTML_targets_validated": 105,
+  "public_annotation_snapshots": 28,
+  "mixed_import_status_joins": 13,
+  "arithmetic": "passed",
+  "pdf": {
+    "pages": 12,
+    "link_annotations": 18,
+    "text_characters": 16528
+  },
+  "visual_review": "All 12 pages rendered and inspected in contact sheets; revised detail crops checked on full rendered pages 6\u20138 and cohort chart on page 4; no clipping or overlapping text observed."
+}

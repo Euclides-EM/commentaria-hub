@@ -1,0 +1,58 @@
+[
+  {
+    "Plan": "Audit existing outputs",
+    "Facsimile_pages": 500,
+    "Selected_fraction_assumption": 0,
+    "Selected_pages": 0,
+    "Evidence_status": "Illustrative scope, not validated confidence-policy savings",
+    "Review_cost": "Unpriced; staff time not measured",
+    "Fable_low_USD": 0.0,
+    "Fable_typical_USD": 0.0,
+    "Fable_high_USD": 0.0,
+    "OpenAI_low_USD": 0.0,
+    "OpenAI_typical_USD": 0.0,
+    "OpenAI_high_USD": 0.0
+  },
+  {
+    "Plan": "Targeted: 25% scenario",
+    "Facsimile_pages": 500,
+    "Selected_fraction_assumption": 0.25,
+    "Selected_pages": 125.0,
+    "Evidence_status": "Illustrative scope, not validated confidence-policy savings",
+    "Review_cost": "Unpriced; staff time not measured",
+    "Fable_low_USD": 18.374633377897712,
+    "Fable_typical_USD": 47.607004660916786,
+    "Fable_high_USD": 123.34542116692077,
+    "OpenAI_low_USD": 8.179610429322219,
+    "OpenAI_typical_USD": 15.679294642857142,
+    "OpenAI_high_USD": 30.05525539654577
+  },
+  {
+    "Plan": "Targeted: 50% scenario",
+    "Facsimile_pages": 500,
+    "Selected_fraction_assumption": 0.5,
+    "Selected_pages": 250.0,
+    "Evidence_status": "Illustrative scope, not validated confidence-policy savings",
+    "Review_cost": "Unpriced; staff time not measured",
+    "Fable_low_USD": 36.749266755795425,
+    "Fable_typical_USD": 95.21400932183357,
+    "Fable_high_USD": 246.69084233384154,
+    "OpenAI_low_USD": 16.359220858644438,
+    "OpenAI_typical_USD": 31.358589285714285,
+    "OpenAI_high_USD": 60.11051079309154
+  },
+  {
+    "Plan": "Full correction",
+    "Facsimile_pages": 500,
+    "Selected_fraction_assumption": 1,
+    "Selected_pages": 500,
+    "Evidence_status": "Illustrative scope, not validated confidence-policy savings",
+    "Review_cost": "Unpriced; staff time not measured",
+    "Fable_low_USD": 73.49853351159085,
+    "Fable_typical_USD": 190.42801864366714,
+    "Fable_high_USD": 493.3816846676831,
+    "OpenAI_low_USD": 32.718441717288876,
+    "OpenAI_typical_USD": 62.71717857142857,
+    "OpenAI_high_USD": 120.22102158618308
+  }
+]

@@ -1,0 +1,231 @@
+
+SCAN 50 probability
+BASELINE
+ſes (BC, FI)& tota triangula (X, Z) &
+reliqui ad baſim anguli (B, F & C, I)
+qui lateribus aqualibus opponuntur.
+Nam ſi intelligamus triangulum Z trian¬
+gulo X ſuperponi, latera LF, LI perfecté
+congruent a ſibi æqualibus lateribus AB,
+AC, ſic vt puncta tria L, F, I, cadant ſuper
+triapuncta A, B,C, ergo tum etiam baſis FI
+tota cadet ſupra totam baſim BC: Sed &
+anguli F, B, itemque I,C, totaque triangula
+ſibi mutuo tunc congruent. Omnia igitur
+per 7.ax.æqualia ſunt. Quod erat demon¬
+ſtrandum.
+Scholium.
+Imili ſerè ratiocionio, theorema ſequens, cuius Fig 15
+mox erit vſus, licebit demonſtrare.
+Si duorumtriangulorum 1, Z, latera BC, FI
+qualia fuerint, & anguli illis lateribus adiacen¬
+tes, nimium B& Cipſis F, & I fuerint equales,
+omnia reliqua, & triangula ipſa, aqualia erunt.
+Quoniam enim anguli B & C aquantur an¬
+gulis F, & I, ſi latus FI imponas lateri ſibi equali
+BC, illi d tongruet. Tum verò ob aqualitatem
+angulorum lB, & I, C etiam e FLcadet ſupra
+e Per axie.
+BA,& IL ſupra CA. Ergo etiam punctum, L, in
+ddet in punctun'a; (ſi enim caileret extra A, la¬
+iena FI, IL,’hon inciderent in larera BA,CA)
+M omma fo pr ueimag aqul.
+EDITION
+ſes (B C, F I) & tota triangula (X, Z) & reliqui ad baſim anguli (B, F & C, I) qui lateribus æqualibus opponuntur.
+Nam ſi intelligamus triangulum Z triangulo X ſuperponi, latera L F, L I perfectè congruent a ſibi æqualibus lateribus A B, A C, ſic vt puncta tria L, F, I, cadant ſuper tria puncta A, B, C, ergo tum etiam baſis F I tota cadet ſupra totam baſim B C : Sed & anguli F, B, itemque I, C, totaque triangula ſibi mutuo tunc congruent. Omnia igitur per 7. ax. æqualia ſunt. Quod erat demonſtrandum.
+a Per axio. 8.
+Scholium.
+SImili ferè ratiocionio, theorema ſequens, cuius mox erit vſus, licebit demonſtrare.
+Fig. 25.
+Si duorum triangulorum X, Z, latera B C, F I æqualia fuerint, & anguli illis lateribus adiacentes, nimirum B & C ipſis F, & I fuerint æquales, omnia reliqua, & triangula ipſa, æqualia erunt.
+Quoniam enim anguli B & C æquantur angulis F, & I, ſi latus F I imponas lateri ſibi æquali B C, illi d congruet. Tum verò ob æqualitatem angulorum F, B, & I, C etiam e F L cadet ſupra B A, & I L ſupra C A. Ergo etiam punctum, L, incidet in punctum A; (ſi enim caderet extra A, latera F L, I L, non inciderent in latera B A, C A.) Ergo omnia ſunt per axioma 7. æqualia.
+d Per axio. 8.
+e Per axio. 8.
+
+
+SCAN 131 probability
+BASELINE
+Namb centrumeſt & inrecta Ix, & iu
+recta LZ. Etgoincommuiipſis picto Oi.
+Frau. couro’ſ ſompto in arcu, aeſente cireu
+lom, eolenq, interuai, dis i arci centros, d
+ſie du ain crenlos quron ſogus prieoren oi
+ſint. Pes interſctious dicte rete ſui meu
+occurrentes inO dabunt centrum.
+PROPOSITIOXXVI.
+& XXVII.
+N cireulie aqualibus recte aquales
+Fi5.37.
+CCE,FI) ſubtendunt arcus aquales;
+& ſiarcu ſunt aquales, ctum ſubtenſe
+aquales erunt.
+. Pars. Ad centra A & B ducantir
+CAEA,FB,IB. Quia triangula CAE.
+EBI, ſibi mutu equilatera ſont, etiam
+erntſibi mutuo e xquiangua Ergo cun
+aFer 8.l.1.
+circuli ſibi mutuo imponentur, triangoluo
+PBI congruere poterit teiangulo CAE,
+e proinde centron B ineides in cenum
+A & puncta F, I, in punctaC.E. Cum
+ioitr circuliſint aqules, etiamarcus FLI
+eceſſano congruet arcui COE, & arcus
+FOi areuCSE, ae proinde aqules
+S erunt ctiam ipſi.
+Per axio
+Farss. Quonam circulorm aqualium
+7
+areus FLI,C &E ponuntur equles, ſiba
+EDITION
+b Per corol. p. 1. l. 3.
+Fig. 36.
+Nam b centrum eſt & in recta I X, & in recta L Z. Ergo in communi ipſis pũcto O.
+Praxis. Centro B ſumpto in arcu, deſcribe circulum, eodemq́; interuallo, alijs in arcu centris, deſcribe duos alios circulos quorum ſinguli priorem bis ſecent. Per interſectiones ductæ rectæ ſibi mutuo occurrentes in O dabunt centrum.
+PROPOSITIO XXVI. & XXVII.
+Fig. 37.
+IN circulis æqualibus rectæ æquales ( C E, F I ) ſubtendunt arcus æquales; & ſi arcus ſunt æquales, etiam ſubtenſæ æquales erunt.
+1. Pars. Ad centra A & B ducantur C A, E A, F B, I B. Quia triangula C A E, F B I, ſibi mutuo æquilatera ſunt, etiam erunt ſibi mutuo a æquiangula. Ergo cum circuli ſibi mutuo imponentur, triangulum F B I congruere poterit triangulo C A E, ac proinde centrum B incidet in centrum A, & puncta F, I, in puncta C, E. Cum igitur circuli ſint æquales, etiam arcus F L I neceſſariò congruet arcui C Q E, & arcus F O I arcui C S E, ac proinde æquales b erunt etiam ipſi.
+a Per 8. l. 1.
+b Per axio. 7.
+Pars 2. Quoniam circulorum æqualium arcus F L I, C Q E ponuntur æquales, ſibi
+
+
+SCAN 259 probability
+BASELINE
+RAB rectus eſt. Ergo anguli, RAB &
+RAO æquales ſunt. Quod eſt abſurdum.
+PROPOSITIO VI.
+Inea rectee (AB, CD) qua eidem
+814.
+plano (EF) ſunt perpendiculares, in¬
+ter ſe ſunt parallela.
+Poſtulari poterat vt per ſe notum; licebit
+tamen ſic demonſtrare.
+Iunctà BD, fac in plano FE, lineam
+G normalẽ ad BD & parem BA, iungan¬
+turq: D A, GA, GB. Recte BD, DG æquã¬
+tur BD, a BA, & anguli BDG, bDB A sũt
+recti. Ergo AD, BGe ſunt æquales. Igitur
+triangula ABG, GD A ſibi mutuo æquila¬
+tera ſunt, ac proinde anguli ABG, ADG
+æquales. Sed ABGe rectus eſt. Quare&
+ADG rectus. Sunt vero & BDG ex cõ¬
+ſtr. & CDG definit. 3.recti. ErgOGD ad
+tres CD, AD, BD, recta eſt. ErgoCD
+cum AD, BD eſt in vnos plano, ſed etiam
+AB cum AD, BD o in vno plano eſt. Eroo
+AB, CD ſunt in vno plano. Ergo cum an¬
+guli ABD, CDB, ſint p recti, erunt AB,
+CDa parallelæ. Quod erat demonſtran
+dum.
+EDITION
+R A B rectus eſt. Ergo anguli, R A B & R A O æquales ſunt. Quod eſt abſurdum.
+PROPOSITIO VI.
+Fig.14.
+LIneæ rectæ (A B, C D) quæ eidem plano (E F) ſunt perpendiculares, inter ſe ſunt parallelæ.
+Poſtulari poterat vt per ſe notum; licebit tamen ſic demonſtrare.
+Iunctâ B D, fac in plano F E, lineam D G normalẽ ad B D & parem B A, iunganturq́; D A, G A, G B. Rectę B D, D G æquãtur B D, ᵃ B A; & anguli B D G, ᵇ D B A sũt recti. Ergo A D, B G ᶜ ſunt æquales. Igitur triangula A B G, G D A ſibi mutuo æquilatera ſunt, ac proinde anguli A B G, A D G æquales. Sed A B G ᵉ rectus eſt. Quare & A D G rectus. Sunt vero & B D G ex cõſtr. & C D G definit.3.recti. Ergo G D ad tres C D, A D, B D, recta eſt. Ergo C D cum A D, B D eſt in vno ⁱ plano, ſed etiam A B cum A D, B D ᵒ in vno plano eſt. Ergo A B, C D ſunt in vno plano. Ergo cum anguli A B D, C D B, ſint ᵖ recti, erunt A B, C D 𐞥 parallelæ. Quod erat demonſtrandum.
+a Per conſtr.
+b Per defin. 3.l.11.
+c Per 4.l.1.
+e Per defin. 3.l.11.
+i Per præc.
+o Per 2.l.11.
+p Per defin. 3.l.11.
+q Per 29. l.1. & defin.36.l.1.
+
+
+SCAN 343 probability
+BASELINE
+Ductà enim perpendiculari BA, a angu¬
+lus rectus B biſecatur, adeoque ABD le¬
+mirectus eſt, eſt autem & ADBs ſemire¬
+ctus. Ergo DA, BAs æquales ſunt ac pro¬
+inde BD eſt diameter quadrati AK latus
+vero AD. Eſt vero-eadem AD ſemidu¬
+meter baſeos PT, cum perpendicularis AB,
+ſecet a bifariam ED. Ex quibus & hac 14
+patet corollarium.
+3. Superfieies cylindri recti (GK) eſ
+ad ſuperficiem coni recti (GBN,) vi
+cylindri latus ad dimidium latus coni.
+Nam ſuperficies coni GBN eſt ad ba
+ſim MI, vt latus BN ad: ſemidiametru
+ePer 14.
+baſisQ N; hoe eſt vt dimidium lateris BN
+huius.
+ad quartam partem diametri GN. Eſt au¬
+temhſis MI ad ſuperficiemcylindri GK,
+vti quarta pars diametri ad NK cylindri
+Per 22.
+buius.
+latus. Ex æquo igitur ſuperficies conic
+GBN eſt ad ſuperfciem cylindricam GK,
+vt dimidium latus coni ad cylindri latus
+NK. Quod erat dem.
+Lemma ad ſequen.
+Ntriangulo NPV ducta ſit OD parallela a
+Fig.10.
+Dico rectaugulum ſub PN & NE, aquari re¬
+ctangulo ſus POOD, rna cim rectangulo ſui
+N &C duabus ſimniu ſumptu NI,OD.
+EDITION
+Ductâ enim perpendiculari B A, a angulus rectus B biſecatur, adeoque A B D ſemirectus eſt, eſt autem & A D B b ſemirectus. Ergo D A, B A c æquales ſunt ac proinde B D eſt diameter quadrati A K latus vero A D. Eſt vero eadem A D ſemidiameter baſeos P T, cum perpendicularis A B, ſecet d bifariam E D. Ex quibus & hac 14 patet corollarium.
+a Patet ex 26.l.1.
+b Per corol. 11.p.32.l.1.
+c Per 6. l.1.
+d Patet ex 26.l.1.
+Fig.24.
+3. Superficies cylindri recti (G K) eſt ad ſuperficiem coni recti ( G B N, ) vt cylindri latus ad dimidium latus coni.
+Nam ſuperficies coni G B N eſt ad baſim M I, vt latus B N ad e ſemidiametrum baſis Q N; hoc eſt vt dimidium lateris B N ad quartam partem diametri G N. Eſt autem baſis M I ad ſuperficiem cylindri G K, vt i quarta pars diametri ad N K cylindri latus. Ex æquo igitur ſuperficies conica G B N eſt ad ſuperficiem cylindricam GK, vt dimidium latus coni ad cylindri latus N K. Quod erat dem.
+e Per 14. huius.
+i Per 12. huius.
+Lemma ad ſequen.
+IN triangulo N P V ducta ſit Q D parallela ad N V.
+Fig.10.
+Dico rectangulum ſub P N & N V, æquari rectangulo ſub P Q, Q D , vna cum rectangulo ſub N Q & duabus ſimul ſumptis N V, Q D.
+
+
+SCAN 32 low_confidence_challenge
+BASELINE
+SVMMA PRIVILEGII.
+HILIP FVS Dei gratia, Hiſpaniarum,
+Indiarum, &c. Rex Catholicus, Archi¬
+dux Auſtriæ, Dux Burgundix, Brabantiæ,
+&c. Sereniſſimus Belgarum Princeps, di¬
+plomate ſuo ſanxit, ne quis librum, cui ti¬
+tulus eſt R. P. ANDREA TAcOVET Ele¬
+menta Geometriæ citra IA con1 MrvnSiI
+voluntatem, vllo modo imprimat, aut alibi
+terrarum impreſſum, in Inferioris Germa¬
+niæ ditiones importet, venalémve habeat.
+Qui ſecùs faxit, confiſcatione librerum &
+alia graui pœnà mulctabitur, vti latius paiet
+in Litteris datis Bruxelle XXIV. Decemb.
+M.DC. LIII.
+Signat
+EDITION
+SVMMA PRIVILEGII.
+PHILIPPVS Dei gratiâ, Hiſpaniarum, Indiarum, &c. Rex Catholicus, Archidux Auſtriæ, Dux Burgundiæ, Brabantiæ, &c. Sereniſſimus Belgarum Princeps, diplomate ſuo ſanxit, ne quis librum, cui titulus eſt R. P. ANDREÆ TACQVET Elementa Geometriæ citra IACOBI MEVRSII voluntatem, ullo modo imprimat, aut alibi terrarum impreſſum, in Inferioris Germaniæ ditiones importet, venalémve habeat. Qui ſecùs faxit, confiſcatione librorum & aliâ gravi pœnâ mulctabitur, uti latiùs patet in Litteris datis Bruxellæ XXIV. Decemb. M. DC. LIII.
+Signat
+De Frem.
+
+
+SCAN 19 high_confidence_control
+BASELINE
+pertam, ab aquilatero cons eidem ſphere circum¬
+ſcripto, tam in ſoliditate, quàm in ſuperficie conti¬
+nuari. Euclidi porro Archimedea illa ſubnexui; non
+quaſi adhuc elementa, ſed quia ſubtilitate pariter
+atque vſu eximia ſunt: tum deinde vt Geometrie
+candidatus intelligat, cum maximi Geometre in¬
+uenta admiranda aſſequi ſſſe viderit, nihil in Ma
+theſi futurum tam ſubtile vel arduum, quod his
+instructus elementis percipere non poßit.
+Tu hec habe; &, ſi placuerint, lege ac diſce: in¬
+uenturus in his principia nobilißime & ſortà
+omnium antiquißime ſcientie; quoctoſtendet tibi,
+quam ſubnecto,
+EDITION
+pertam, ab æquilatero cono eidem ſphæræ circumſcripto, tam in ſoliditate, quam in ſuperficie continuari. Euclidi porro Archimedea illa ſubnexui; non quaſi adhuc elementa, ſed quia ſubtilitate pariter atque vſu eximia ſunt: tum deinde vt Geometriæ candidatus intelligat, cum maximi Geometræ inuenta admiranda aſſequi ſeſe viderit, nihil in Matheſi futurum tam ſubtile vel arduum, quod his inſtructus elementis percipere non poßit.
+Tu hæc habe; &, ſi placuerint, lege ac diſce: inuenturus in his principia nobilißimæ & fortè omnium antiquißimæ ſcientiæ; quod oſtendet tibi, quam ſubnecto,

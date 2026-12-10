@@ -1,0 +1,395 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 77,
+    "kind": "parallel calculations",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected": [
+      "Separate named calculations for triangle DBE and triangle CDE/DCE",
+      "Left calculation remains associated with DBE",
+      "Right calculation and its intermediate side computations remain associated with CDE/DCE"
+    ],
+    "uncertain": [
+      "Full exact fractional values require specialist validation"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 31,
+    "kind": "stacked radical calculations",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected": [
+      "The displayed Quadrati sunt pair is followed by a Summa block",
+      "The Summa line contains 8039 with fraction 1/16, and a subtraction of 83 with fraction 3/4",
+      "Independent numerical working columns to its right remain distinguishable from that Summa expression"
+    ],
+    "uncertain": [
+      "Historical nested-radical scope requires specialist validation"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 69,
+    "kind": "numeric table",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected_rows": [
+      [
+        "G",
+        6,
+        "A",
+        18,
+        "C",
+        6,
+        "E",
+        12
+      ],
+      [
+        "H",
+        4,
+        "B",
+        12,
+        "D",
+        4,
+        "F",
+        8
+      ],
+      [
+        "G",
+        14,
+        "A",
+        35,
+        "C",
+        7,
+        "E",
+        21
+      ],
+      [
+        "H",
+        10,
+        "B",
+        25,
+        "D",
+        5,
+        "F",
+        15
+      ]
+    ],
+    "expected": [
+      "Explanatory prose about E,F and G,H is a separate text block, not table cells"
+    ],
+    "uncertain": [
+      "First G6 cell is faint"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 67,
+    "kind": "numeric table with wrapping prose",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected_rows": [
+      [
+        "A",
+        4,
+        "B",
+        2,
+        "E",
+        10,
+        "AE",
+        14
+      ],
+      [
+        "C",
+        6,
+        "D",
+        3,
+        "F",
+        15,
+        "CF",
+        21
+      ]
+    ],
+    "expected": [
+      "Proposition II prose begins to the table's right and continues underneath it in one logical sentence",
+      "Labels and values remain attached to the proper table cells"
+    ],
+    "uncertain": [],
+    "judgment": null
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 93,
+    "kind": "fraction and multiplication scope",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected": [
+      "Parallelogram surface = BC × AD",
+      "Triangle surface = (1/2) BC × AD, equivalently BC × (1/2) AD",
+      "The 1/2 coefficient must not apply only to BC's letter or turn AD into a denominator"
+    ],
+    "uncertain": [],
+    "judgment": null
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 212,
+    "kind": "numerical products",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected_products": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        8
+      ],
+      [
+        3,
+        3,
+        3,
+        27
+      ]
+    ],
+    "expected": [
+      "Sides 1,2,3 correspond to solidities 1,8,27 respectively"
+    ],
+    "uncertain": [],
+    "judgment": null
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 308,
+    "kind": "footnote versus main-text order",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected": [
+      "The footnote is separate from the preceding main-text argument",
+      "Footnote reads Voyez l’édition latine d’Euclide donnée par cet auteur. Glasguae, 1756.",
+      "Do not append the note as if part of the main sentence ending Nous"
+    ],
+    "uncertain": [
+      "Precise Latin place-name typography not part of content judgment"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 191,
+    "kind": "primed geometric identifiers",
+    "GT_source": "Scan crop inspected before opening sampled output",
+    "expected": [
+      "B′E",
+      "EAB",
+      "AB′",
+      "BO",
+      "SC",
+      "OCB″",
+      "B″",
+      "SB″ = SB′",
+      "CSB″"
+    ],
+    "uncertain": [],
+    "judgment": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 29,
+    "kind": "diagram-wrapped construction",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Given point A and segment BC; construct equal segment from A",
+      "Draw AB; construct equilateral triangle DAB; extend DA and DB to AZ and BE",
+      "Circle CIT uses centre B and distance BC; circle IKL uses centre D and distance DI",
+      "The sentence beginning beside the figure continues below the figure in that order"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 187,
+    "kind": "ratio statement and segment labels",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Theorem 19 / Proposition 19",
+      "Whole AB compared with whole CD; removed AE compared with CZ",
+      "Remainders EB and ZD are compared in the same ratio",
+      "The paragraph wrapped beside the long-segment diagram remains continuous"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 69,
+    "kind": "square construction and diagram wrap",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Problem 14 / Proposition 46",
+      "Start from AB; construct AC; take AD equal to AB",
+      "Draw DE parallel to AB and BE parallel to AD",
+      "Sides AB,AD,DE,EB are equal; the same construction is rectangular",
+      "The line split beside the square resumes with Digo que también es rectangulo below it"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 233,
+    "kind": "parallelogram identifiers and diagram wrap",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Theorem 19 / Proposition 26",
+      "Remove similar similarly placed parallelogram AZ from ABCD with common angle DAB",
+      "Alternative diagonal ATC; through T construct TK parallel to AD and BC",
+      "The words split beside the figure resume with the relation involving A,AK below it"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 187,
+    "kind": "abbreviated statement and geometric labels",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "First complete proposition is 103",
+      "A medial surface is subtracted from a rational surface",
+      "The remainder-producing line is one of two irrationals: residuum or linea minor",
+      "First proof refers to rational total a.b, medial b, and remaining a"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 248,
+    "kind": "solid geometry and diagram association",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "First complete proposition below continuation is 15",
+      "An eight-faced body with equilateral triangular faces is placed in a circumscribable sphere",
+      "The sphere diameter has twice the power/square of a side",
+      "The line through diameter intersections e.g and f.h identifies point k"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 92,
+    "kind": "proportion and diagram association",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "First complete proposition is 4",
+      "Two equiangular triangles have proportional corresponding sides",
+      "The initial printed proportion compares d.e to a.b, d.f to a.c and e.f to b.c",
+      "The construction mentions a.f parallel to d.e, and d.f parallel to a.c"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 205,
+    "kind": "solid construction and identifiers",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "First complete proposition in the target is 27",
+      "On given line a.b construct a solid parallelepiped similar to given c.d",
+      "Three lines forming the given solid angle at c are c.e,c.f,c.g",
+      "The completed construction later refers to the solid m.p"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 72,
+    "kind": "Latin construction with figure wrap",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "First Campanus proposition in target is 11",
+      "A line through the centres of two touching circles necessarily passes through the contact",
+      "Proof has the centre-connecting line a.b.c.d",
+      "Both internal and external contact cases are retained"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 61,
+    "kind": "Greek point identifiers and diagram wrap",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Problem 2 / Proposition 14",
+      "Construct a square equal to the given rectilinear figure",
+      "The initial figure α is compared with a rectangular parallelogram; the displayed β/δ sentence is accepted by owner Card D",
+      "Equal adjacent sides complete the square immediately; unequal sides trigger extension and semicircle construction",
+      "Text printed to the left of the diagram continues under the diagram"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 159,
+    "kind": "reciprocal-side theorem and proof wrap",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Campanus Proposition 13",
+      "Two equal parallelograms with one equal angle have reciprocal sides around that angle",
+      "Conversely reciprocal sides around equal angles give equal surfaces",
+      "Both directions of the theorem must be preserved",
+      "The paragraph wraps to the left of the L-shaped figure then continues below it"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 366,
+    "kind": "solid-angle theorem and two labeled figures",
+    "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+    "expected": [
+      "Campanus Proposition 10",
+      "ab and ac meet at a; ed and df meet at d and are respectively parallel",
+      "The two line pairs are not in one plane; their included angles are equal",
+      "Lower Zamberti theorem gives the corresponding Greek-letter formulation",
+      "Do not combine labels from the upper Latin-letter figure with the lower Greek-letter figure"
+    ],
+    "uncertain": [
+      "Historical abbreviation and full-page coverage not independently validated"
+    ],
+    "judgment": null
+  }
+]

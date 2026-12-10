@@ -3,17 +3,15 @@ import styled from "@emotion/styled";
 import { FaExternalLinkAlt } from "react-icons/fa";
 import { css } from "@emotion/react";
 import {
+  ABOUT_ROUTE,
   CATALOGUE_ROUTE,
   GALLERY_ROUTE,
   HOME_ROUTE,
   ITEM_EDIT_ROUTE,
   MAP_ROUTE,
-  TITLE_PAGES_ROUTE,
   TRENDS_ROUTE,
 } from "./routes.ts";
-import { MACTUTOR_URL } from "../../constants";
 import { ActionsMenu } from "./ActionsMenu.tsx";
-import { inEuclidesMode } from "../../utils/mode.ts";
 import {
   preserveQueryParams,
   useNavigateWithQuery,
@@ -41,8 +39,7 @@ const StyledNavItem = styled.li<{
 
   a {
     text-decoration: none;
-    color: ${({ active }) =>
-      active ? "#ffffff" : inEuclidesMode() ? "#cecece" : "#aaaaaa"};
+    color: ${({ active }) => (active ? "#ffffff" : "#cecece")};
     font-weight: ${({ active }) => (active ? "bold" : "normal")};
     font-size: 1rem;
     line-height: 1;
@@ -199,15 +196,6 @@ export const NavItems = ({ mobile }: { mobile: boolean }) => {
         >
           Gallery
         </NavItem>
-        {!inEuclidesMode() && (
-          <NavItem
-            to={TITLE_PAGES_ROUTE}
-            active={location.pathname === TITLE_PAGES_ROUTE}
-            mobile={mobile}
-          >
-            Title Pages
-          </NavItem>
-        )}
         <NavItem
           to={TRENDS_ROUTE}
           active={location.pathname === TRENDS_ROUTE}
@@ -219,21 +207,17 @@ export const NavItems = ({ mobile }: { mobile: boolean }) => {
           to={MAP_ROUTE}
           active={location.pathname === MAP_ROUTE}
           mobile={mobile}
-          hideSeparator={inEuclidesMode()}
         >
           Map
         </NavItem>
-        {!inEuclidesMode() && (
-          <NavItem
-            to={MACTUTOR_URL}
-            active={false}
-            external
-            mobile={mobile}
-            hideSeparator
-          >
-            MacTutor Index Graph
-          </NavItem>
-        )}
+        <NavItem
+          to={ABOUT_ROUTE}
+          active={location.pathname === ABOUT_ROUTE}
+          mobile={mobile}
+          hideSeparator
+        >
+          About
+        </NavItem>
         <DevNavItem mobile={mobile} hideSeparator>
           <ActionsMenu
             mobile={mobile}

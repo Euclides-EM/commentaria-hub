@@ -53,3 +53,13 @@ The page-count columns in items_print_elements_or_selected_studies.csv were adde
 Sources: Huma-Num /commentaria/api/v1/datasets, /facsimilies, /shelfmarks, and /datasets/{id}/images?uniqueOnly=true. Open rights are checked against linked shelfmark copyright or the existing local facsimile manifest. For open PDFs without image datasets, counts are matched by exact PDF filename to https://raw.githubusercontent.com/Euclides-EM/elements-facsimile/refs/heads/main/page_counts.csv. Matching local PDFs are used when the filename and byte size match the server metadata; those rows identify this source explicitly. Huma-Num's PDF download endpoint requires authentication, so some counts remain unavailable.
 
 Results: 150 open rights not confirmed; 143 no hosted facsimile; 52 available; 10 page count unavailable; 1 incomplete volume coverage. Blank page counts are not zero. “Open rights not confirmed” means an edition has a hosted scan but the linked metadata does not establish an open scan. It does not establish that the scan is restricted.
+
+## Combined edition and cost CSV
+
+Use editions-and-llm-costs.csv for the combined view. It preserves the 356 catalogue edition rows and adds four rows for separately logged volumes (Paris_1814_vol1/2/3 and Rome_1574_vol1), for 360 rows total. Parent edition and Row scope identify the volume rows. Volume rows inherit catalogue metadata from their parent edition. Costs appear exactly once on their matching edition or volume row; parent edition rows do not repeat volume costs. The two source CSVs are retained.
+
+Publication year, Language and Publication place combine the matching metadata columns. Facsimile pages is the catalogue total and, on a volume row, is inherited from the parent edition. Cost analysis facsimile pages preserves the denominator used by the original cost analysis; the OpenAI/Fable $/facsimile page columns use this count. These counts can differ for a volume, a replacement scan, or multi-volume editions. Blank costs mean no recorded amount, not zero.
+
+## LLM correction value pilot
+
+See [value_study_2026-11-14/report.html](value_study_2026-11-14/report.html) or its [PDF](value_study_2026-11-14/report.pdf) for the first empirical study of substantive changes, confidence-based selection and staged budgets. The [study README](value_study_2026-11-14/README.md) explains the frozen evidence, 72 usable page pairs, 15 image-backed examples and 60 short reference passages and limitations. Change measurements are not accuracy-improvement estimates.

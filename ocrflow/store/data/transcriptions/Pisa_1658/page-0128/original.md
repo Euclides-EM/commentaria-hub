@@ -1,0 +1,13 @@
+<!-- Running title: LIBER III. -->
+<!-- Page number: 113 -->
+
+*A ipſi B, nec non C ipſi D incommenſurabiles ſint: & reperiri poſſit tertia quędam proportio commenſurabilis, quęlibet ex infinitis, quę proponi poſſunt ( quę licet inter duos ſeparatos terminos ſupponi poſſit, nihilominùs commoditatis gratia concipi poteſt inter vnicum terminum ſeparatum H, & quartum terminum D ); Sitque proportio ipſius A ad B maior cõmenſurabili proportione, quam habet H ad D; nec non proportio tertię C ad quartam D ſit minor eadem commenſurabili proportione, quam habet H ad D: Tunc vocabitur proportio quantitatis primæ A ad ſecundam B maior illa incommenſurabili proportione, quam teria{printer-error-correction:tertia} C habet ad quartam D. Vt autem verificetur, quòd proportio primę ad ſecundam B ſit maior commenſurabili illa proportione, quam H habet ad D, poni debet alia quantitas G, quæ ad B habeat eandem commenſurabilem proportionem, quam H habet ad D. & neceße eſt, ex nona definitione, vt prima A maior ſit, quàm G; ſic enim A maior erit illa quantitate, quę habet ad ſecundam B eandem proportionem commenſurabilem, quam H habet ad D. Simili modo, vt verificetur, quòd proportio tertiæ quantitatis C ad quartam D ſit minor eadem commenſurabili proportione, quam H habet ad D, neceſſe eſt, vt H ſit maior, quàm C. Quare quotieſcunque proportio primæ A ad ſecundam B conceditur maior proportione incommenſurabili, quam tertia C habet ad quartam D: debet etiam concedi ex vi huius definitionis, quòd duę alię quantitates reperiri poßunt, vt ſunt G & H, quæ habeant eandem proportionem commenſurabilem ad conſequentes B & D, ita vt G minor ſit, quàm A; at H maior ſit quàm D{printer-error-correction:C}. Et è conuerſo, quando hæ conditiones verificari poſſunt, ſcilicet ſi duæ alię quantitates G & H aſſignari poſſunt, eandem commenſurabilem rationem habentes ad conſequentes B & D, quarum G minor ſit, quàm A, & H maior ſit, quàm C: tunc vocabitur proportio primę A ad ſecundã B, Maior incommenſurabili illa proportione, quam tertia C habet ad quartam quantitatem D.*
+
+[Diagram: lines labelled A, G (dotted, divided) and B beside a rectangle labelled C, a dotted divided rectangle labelled H and a divided square labelled D]
+
+*Si verò in eiſdem incommenſurabilibus quantitatibus proportio primę A ad ſecundam B minor fuerit tertia quadam commenſurabili proportione, quam H habet ad D: Sed proportio tertiæ C ad quartam D maior ſit eadem commenſurabili proportione ipſius H ad D: tunc quidem proportio primę A ad ſecundam B vocabitur Minor*
+
+[Diagram: lines labelled A, G (dotted) and B beside a rectangle labelled C, a dotted rectangle labelled H and a circle labelled D]
+
+<!-- Signature: T -->
+<!-- Catchword: nor -->

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="220"></pb>
+      <div type="transcription" n="220">
+        <ab xml:id="transcription_anon_blk_page_220_1" type="page-number">
+          <l xml:id="line_page_220_1_1">208</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_2" type="running-title">
+          <l xml:id="line_page_220_2_1">ELEMENS D&#39;EUCLIDE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_3" type="diagram">
+          <l xml:id="line_page_220_3_1">ruled frame containing two rows of rectangles: on the left, m A beside a shaded bar m B followed by a dotted rectangle n B; on the right, m C beside a shaded bar m D followed by a dotted rectangle n D; below, on the left a rectangle A beside a shaded bar B, and on the right a rectangle C beside a shaded bar D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_220_4_1">PROPOSITION XVII. THEOREME XVII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_5" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_220_5_1">PROPOSITION XVII. THEOREME XVII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_6" type="header2">
+          <l xml:id="line_page_220_6_1">PROPOSITION XVII. THEOREME XVII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_7" type="paragraph">
+          <l xml:id="line_page_220_7_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>I les grandeurs compoſées ( A + B &amp; C + D comparées à leurs parties B &amp; D ) ſont proportionelles : les grandeurs diviſées le ſeront auſſi.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_8" type="header3">
+          <l xml:id="line_page_220_8_1">HYPOTHESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_9" type="paragraph">
+          <l xml:id="line_page_220_9_1">A + B : B = C + D : D</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_10" type="header3">
+          <l xml:id="line_page_220_10_1">THESE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_11" type="paragraph">
+          <l xml:id="line_page_220_11_1">A : B = C : D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_12" type="header3">
+          <l xml:id="line_page_220_12_1">Préparation.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_13" type="paragraph">
+          <l xml:id="line_page_220_13_1">1. Prenez des équimult. quelconques m A, m B, m C, m D des grandeurs A, B, C, D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_14" type="paragraph">
+          <l xml:id="line_page_220_14_1">2. Prenez encore des équimult. quelconques n B, n D des grandeurs B &amp; D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_15" type="margin">
+          <l xml:id="line_page_220_15_1">Dem. 1. L. 5.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_16" type="header3">
+          <l xml:id="line_page_220_16_1">DEMONSTRATION.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_17" type="paragraph">
+          <l xml:id="line_page_220_17_1">
+            <hi rend="dropcap lines=2 style=plain">L</hi>A gdr. entiere m A + m B eſt donc autant multiple de la gdr. A + B, que m A l&#39;eſt de A, ou m C de C.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_18" type="paragraph">
+          <l xml:id="line_page_220_18_1">2. De même, la gdr. entiere m C + m D eſt autant multiple de la gdr. C + D, que m C l&#39;eſt de C.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_19" type="paragraph">
+          <l xml:id="line_page_220_19_1">3. Par conſéquent m A + m B eſt multiple de A + B, autant que m C + m D l&#39;eſt de C + D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_20" type="paragraph">
+          <l xml:id="line_page_220_20_1">4. On voit auſſi que les gdrs. entieres m B + n B, m D + n D ſont équimult. des gdrs B &amp; D.</l>
+          <l xml:id="line_page_220_20_2">Or A + B : B = C + D : D : (
+            <hi rend="italic">Hyp</hi>)., &amp; m A + m B, m C + m D ſont équimult. des antécédens A + B &amp; C + D (
+            <hi rend="italic">Arg.</hi> 3); item m B + n B, m D + n D ſont équimult. des conſéquens B &amp; D (
+            <hi rend="italic">Arg.</hi> 4.);
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_21" type="paragraph">
+          <l xml:id="line_page_220_21_1">5. Par conſéquent, ſi m A + m B eſt &gt;, =, ou &lt; m B + n B; m C + m D eſt auſſi &gt;, =, ou &lt; m D + n D.</l>
+          <l xml:id="line_page_220_21_2">Mais, ſi m A + m B eſt &gt;, =, ou &lt; m B + n B; en rétranchant la partie commune m B,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_22" type="paragraph">
+          <l xml:id="line_page_220_22_1">6. Le reſte m A eſt encore &gt;, =, ou &lt; le reſte n B.</l>
+          <l xml:id="line_page_220_22_2">De méme, ſi m C + m D eſt &gt;, =, ou &lt; m D + n D; en rétranchant la partie commune m D,</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_23" type="paragraph">
+          <l xml:id="line_page_220_23_1">7. Le reſte m C eſt encore &gt;, =, ou &lt; le reſte n D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_24" type="paragraph">
+          <l xml:id="line_page_220_24_1">8. C&#39;eſt pourquoi, ſi m A eſt &gt;, =, ou &lt; n B; m C eſt pareillement &gt;, =, ou &lt; n D.</l>
+          <l xml:id="line_page_220_24_2">Mais m A &amp; m C ſont des équimult. de A &amp; de C pris comme antécédens (
+            <hi rend="italic">Prep.</hi> 1); &amp; n B, n D des équimult. de B &amp; D conſidérés comme conſéquens (
+            <hi rend="italic">Prep.</hi> 2);
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_25" type="paragraph">
+          <l xml:id="line_page_220_25_1">9. Partant A : B = C : D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_26" type="margin">
+          <l xml:id="line_page_220_26_1">Prop. 1. L. 5.</l>
+          <l xml:id="line_page_220_26_2">Prop. 1. L. 5.</l>
+          <l xml:id="line_page_220_26_3">Prop. 2. L. 5.</l>
+          <l xml:id="line_page_220_26_4">Def. 5. L. 5. §. 8 &amp; 9.</l>
+          <l xml:id="line_page_220_26_5">Def. 5. L. 5.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_220_27" type="paragraph">
+          <l xml:id="line_page_220_27_1">C. Q. F. D.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

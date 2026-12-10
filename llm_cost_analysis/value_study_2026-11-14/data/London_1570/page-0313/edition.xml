@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">THE ELEMENTS OF GEOMETRIE of the most auncient Philosopher EVCLIDE of Megara. Faithfully (now first) translated into the Englishe toung, by H. Billingsley, Citizen of London. Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age. With a very fruitfull Præface made by M. I. Dee, specifying the chiefe Mathematicall Sciences, what they are, and wherunto commodious: where, also, are disclosed certaine new Secrets Mathematicall and Mechanicall, vntill these our daies, greatly missed.</title>
+            <title type="short">The elements of geometrie of the most ancient philosopher Euclide of Megara</title>
+            <editor>Henry Billingsley</editor>
+            <editor>John Dee</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>London</pubPlace>
+            <date when="1570">1570</date>
+            <publisher>John Daye</publisher>
+            <p>Imprint: Imprinted at London by Iohn Daye.</p>
+            <p>Colophon: AT LONDON Printed by Iohn Daye, dwelling ouer Aldersgate beneath Saint Martins. These Bookes are to be solde at his shop vnder the gate. 1570.</p>
+            <p>Digital scan: https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">London_1570</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">english</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16</note>
+            <note type="shelfmark[0].scan">https://archive.org/details/elementsgeometr00eucl/page/n21/mode/2up</note>
+            <note type="shelfmark[0].titlePageImg">London_1570_tp.png</note>
+            <note type="shelfmark[0].copyright">Public domain. The Library considers that this work is no longer under copyright protection</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="313"></pb>
+      <div type="transcription" n="313">
+        <ab xml:id="transcription_anon_blk_page_313_1" type="running-title">
+          <l xml:id="line_page_313_1_1">of Euclides Elementes.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_2" type="page-number">
+          <l xml:id="line_page_313_2_1">Fol.124.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_3" type="paragraph">
+          <l xml:id="line_page_313_3_1">drawen right lines touching the circle, then ſhall there be deſcribed about the circle an Hexagon figure equilater and equiangle, which may be demonſtrated by that which hath bene ſpoken of the deſcribing of a Pentagon about a circle. And moreouer by thoſe thinges which haue ben ſpokẽ of Pentagons we may in a Hexagon geuen either deſcribe or circumſcribe a circle: which was required to be done.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_4" type="header2">
+          <l xml:id="line_page_313_4_1">¶ The 16. Probleme. The 16. Propoſition.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_5" type="paragraph">
+          <l xml:id="line_page_313_5_1">In a circle geuen to deſcribe a quindecagon or figure of fiftene angles, equilater and equiangle.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_6" type="paragraph">
+          <l xml:id="line_page_313_6_1">
+            <hi rend="dropcap lines=4 style=decorated decoration=criblé woodcut initial">S</hi>Vppoſe that the circle geuen be ABCD. It is required in the circle ABCD to deſcribe a figure of fiftene angles conſiſting of equall ſides and of equall angles. Deſcribe in the circle ABCD the ſides of an equilater triangle, and let the ſame be AC, and in ŷ arke AC deſcribe the ſide of an equilater pentagon and let the ſame be AB. Now then of ſuch equall partes wherof the whole circle ABCD containeth fiftene, of ſuch partes I ſay, the circumference ABC being the third parte of the circle ſhall contayne fiue. And the circumferenee
+            <note ana="printer-error-correction"> [correction: circumference]</note> AB being the fift part of a circle ſhall contain thre, wherefore the reſidue BC ſhall containe two. Deuide (by the 30. of the firſt) the arke BC into two equall partes in the point E. Wherfore either of theſe circumferences BE &amp; EC is the fiftene part of the circle ABCD. If therfore there be drawn right
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_7" type="margin">
+          <l xml:id="line_page_313_7_1">Conſtruction.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_8" type="figure">
+          <l xml:id="line_page_313_8_1">circle with point A at the top, B and E on the left, C and D at the bottom, with an inscribed equilateral triangle, pentagon and other chords drawn within the circle</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_9" type="margin">
+          <l xml:id="line_page_313_9_1">Demonſtration.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_10" type="signature">
+          <l xml:id="line_page_313_10_1">Hh.ij</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_313_11" type="catchword">
+          <l xml:id="line_page_313_11_1">lines.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

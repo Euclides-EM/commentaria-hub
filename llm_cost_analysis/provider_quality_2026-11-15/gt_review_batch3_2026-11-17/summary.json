@@ -1,0 +1,21 @@
+{
+  "Basel_1537": {
+    "Scoped pass": 2,
+    "Partial check": 1,
+    "Fail": 1
+  },
+  "Lyon_1603": {
+    "Fail": 2,
+    "Scoped pass": 2
+  },
+  "Paris_1794": {
+    "Scoped pass": 4
+  },
+  "Seville_1576": {
+    "Scoped pass": 4
+  },
+  "Venice_1482": {
+    "Fail": 1,
+    "Scoped pass": 3
+  }
+}

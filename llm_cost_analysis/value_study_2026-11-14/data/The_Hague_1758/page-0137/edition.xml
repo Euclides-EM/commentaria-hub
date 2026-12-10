@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="137"></pb>
+      <div type="transcription" n="137">
+        <ab xml:id="transcription_anon_blk_page_137_1" type="running-title">
+          <l xml:id="line_page_137_1_1">LIVRE TROISIEME.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_2" type="page-number">
+          <l xml:id="line_page_137_2_1">125</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_3" type="diagram">
+          <l xml:id="line_page_137_3_1">two unequal circular segments ADB and ACB on chord AB, with lines AC, BD and BC</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_137_4_1">PROPOSITION XXIII. THEOREME XXI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_5" type="curated-heading" subtype="theorems" n="2">
+          <l xml:id="line_page_137_5_1">PROPOSITION XXIII. THEOREME XXI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_6" type="header2">
+          <l xml:id="line_page_137_6_1">PROPOSITION XXIII. 
+            <hi rend="italic">THEOREME XXI.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_7" type="paragraph">
+          <l xml:id="line_page_137_7_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>Ur une même ligne droite (AB) &amp; du même côté: on ne ſçauroit placer deux ſegmens de cercles (ADB, ACB) ſemblables &amp; inégaux.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_8" type="table">
+          <l xml:id="line_page_137_8_1">HYPOTHESE. | THESE.</l>
+          <l xml:id="line_page_137_8_2">
+            <hi rend="italic">Les ſegmens ſemblables, ADB, ACB ſont placés ſur une même ligne droite &amp; du même côté.</hi> | 
+            <hi rend="italic">Ces ſegmens ne ſçauroient être ſemblables &amp; inégaux.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_9" type="header3">
+          <l xml:id="line_page_137_9_1">DEMONSTRATION.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_10" type="paragraph">
+          <l xml:id="line_page_137_10_1">
+            <hi rend="dropcap lines=2 style=plain">S</hi>I non.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_11" type="paragraph">
+          <l xml:id="line_page_137_11_1">Les ſegmens ADB, ACB placés ſur la même corde AB &amp; du même côté ſeront ſemblables &amp; inégaux.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_12" type="header3">
+          <l xml:id="line_page_137_12_1">
+            <hi rend="italic">Préparation.</hi>
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_13" type="paragraph">
+          <l xml:id="line_page_137_13_1">1. Tirez une droite quelconque AC, qui coupe les ſegmens ADB, ACB aux points D &amp; C.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_14" type="paragraph">
+          <l xml:id="line_page_137_14_1">2. Tirez les droites BD, BC.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_15" type="margin">
+          <l xml:id="line_page_137_15_1">Dem. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_16" type="paragraph">
+          <l xml:id="line_page_137_16_1">
+            <hi rend="dropcap lines=2 style=plain">P</hi>Uiſque les ∠ BDA, BCA ſont placés dans des ſegmens ſemblables ADB, ACB (
+            <hi rend="italic">Hyp.</hi> &amp; 
+            <hi rend="italic">Prep.</hi> 1 &amp; 2).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_17" type="paragraph">
+          <l xml:id="line_page_137_17_1">1. Ces ∠ ſont donc = entr’eux.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_18" type="margin">
+          <l xml:id="line_page_137_18_1">Ax. 2. L. 3.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_19" type="paragraph">
+          <l xml:id="line_page_137_19_1">2. L’angle extérieur ADB du △ BDC ſeroit donc = à ſon intérieur oppoſé BCD; ce qui eſt impoſſible.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_20" type="margin">
+          <l xml:id="line_page_137_20_1">Prop. 16. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_21" type="paragraph">
+          <l xml:id="line_page_137_21_1">3. Partant, on ne ſçauroit placer ſur une même ligne droite AB &amp; du même côté deux ſegmens de ⊙ ADB, ACB ſemblables &amp; inégaux.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_22" type="paragraph">
+          <l xml:id="line_page_137_22_1">C. Q. F. D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_137_23" type="signature">
+          <l xml:id="line_page_137_23_1">Q 3</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

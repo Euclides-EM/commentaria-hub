@@ -3,6 +3,8 @@
 
 interface ImportMetaEnv {
   readonly VITE_COMMENTARIA_APP_URL?: string;
+  readonly VITE_TITLE_PAGES_MODE?: string;
+  readonly VITE_REDIRECT_URL?: string;
 }
 
 interface ImportMeta {

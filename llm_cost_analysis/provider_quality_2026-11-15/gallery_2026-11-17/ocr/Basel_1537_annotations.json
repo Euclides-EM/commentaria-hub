@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ann_y4w2ef",
+    "created_at": "2026-10-09T15:58:55.102714923+02:00",
+    "updated_at": "2026-10-09T15:58:55.102714923+02:00",
+    "name": "Base",
+    "pages": "1-599",
+    "segmented": false,
+    "ground_truth": false,
+    "ocred": false,
+    "lines_detected": false,
+    "hidden": false,
+    "dataset_id": "ds_yp3x8a",
+    "applied_rules": null,
+    "pipeline_stage": "raw",
+    "transcription_fallback": {
+      "format": "markdown",
+      "level": "dataset",
+      "partial": false
+    }
+  }
+]

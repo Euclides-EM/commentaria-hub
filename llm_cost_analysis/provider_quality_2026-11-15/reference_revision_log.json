@@ -1,0 +1,38 @@
+[
+  {
+    "edition": "Basel_1537",
+    "page": 60,
+    "change": "Reference sunt corrected to printed fiunt.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 336,
+    "change": "Abbreviation represented as q plus tilde for the content score; glyph-shape variants are not treated as semantic errors.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "page": 129,
+    "change": "Printed conjunction abbreviation expanded to καὶ in evaluation reference only; transcription files untouched.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "page": 134,
+    "change": "Reference point label ΑΓ corrected to printed ΔΓ in Latin window.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "page": 373,
+    "change": "Reference point label ΑΒ corrected to printed ΔΒ in French window.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 203,
+    "change": "Reference eisdem corrected to printed eisdẽ; nasal abbreviation retained.",
+    "basis": "Rechecked scan after a disagreement with model text; unblinded revision, retained openly"
+  }
+]

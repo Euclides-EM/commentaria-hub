@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-11-14",
+  "dataset": "ds_ej5frn",
+  "edition": "Oxford_1703",
+  "scan_page": 360,
+  "printed_page": 335,
+  "urls": {
+    "annotation": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/annotations/ann_skdyji/tei/360",
+    "greek_annotation": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/annotations/ann_bzfzp2/tei/360",
+    "edition": "https://euclides.huma-num.fr/commentaria/api/v1/editions/Oxford_1703/tei/360",
+    "image": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/images/360?variant=preview"
+  },
+  "hub_url": "https://euclides.huma-num.fr/hub/?datasetId=ds_ej5frn&datasetTab=annotations&annotationId=ann_skdyji&currentPageOrKey=360&annotationTab=text",
+  "convenience_example_not_random_sample": true,
+  "attribution": "Current edition transcription vs current annotation OCR; pure LLM attribution not yet established",
+  "sha256": {
+    "annotation.xml": "a7b3d1372ca17ed1f382dcc02762832dc11dbd16b8377fe5afa147863ffe7788",
+    "greek_annotation.xml": "6445a072f948cc9695d03ad3b2a79493c5d38136463298592e25a173f01f13ed",
+    "edition.xml": "18e42d54a484d94271307142540989f25dfeaed77f2bc72033284fae7884c85a"
+  }
+}

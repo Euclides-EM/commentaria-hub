@@ -1,0 +1,63 @@
+{
+  "raw_probability_subset": {
+    "windows": 29,
+    "reference_characters": 3118,
+    "OCR_CER": 0.04939063502245029,
+    "OCR_block_CER": 0.03880692751763951,
+    "Archived_CER": 0.0028864656831302116
+  },
+  "non_Oxford_probability": {
+    "windows": 37,
+    "reference_characters": 3773,
+    "OCR_errors": 257,
+    "Edition_errors": 11,
+    "OCR_CER": 0.06811555791147628,
+    "OCR_block_CER": 0.035515504903260005,
+    "recognition_gain_windows": 6,
+    "block_fewer_error_windows": 27,
+    "block_equal_error_windows": 10,
+    "Edition_CER": 0.0029154518950437317,
+    "fewer_error_windows": 28,
+    "equal_error_windows": 9,
+    "more_error_windows": 0,
+    "substantial_local_gains": 10
+  },
+  "all": {
+    "windows": 60,
+    "reference_characters": 5737,
+    "OCR_errors": 516,
+    "Edition_errors": 34,
+    "OCR_CER": 0.08994247864737667,
+    "OCR_block_CER": 0.06466794491894719,
+    "recognition_gain_windows": 14,
+    "block_fewer_error_windows": 45,
+    "block_equal_error_windows": 14,
+    "Edition_CER": 0.005926442391493812,
+    "fewer_error_windows": 46,
+    "equal_error_windows": 13,
+    "more_error_windows": 1,
+    "substantial_local_gains": 17
+  },
+  "probability": {
+    "windows": 40,
+    "reference_characters": 3983,
+    "OCR_errors": 390,
+    "Edition_errors": 23,
+    "OCR_CER": 0.09791614361034397,
+    "OCR_block_CER": 0.06201355761988451,
+    "recognition_gain_windows": 9,
+    "block_fewer_error_windows": 30,
+    "block_equal_error_windows": 10,
+    "Edition_CER": 0.005774541802661311,
+    "fewer_error_windows": 31,
+    "equal_error_windows": 9,
+    "more_error_windows": 0,
+    "substantial_local_gains": 13
+  },
+  "exclusions": 12,
+  "primary_exclusions": 8,
+  "reference_status": "Unblinded assistant-produced references; exploratory regional estimate. No independent expert ground truth. Exclusions are concentrated in difficult notation and early type.",
+  "confidence_vs_initial_window_error": 0.1450548833415252,
+  "confidence_vs_window_gain": 0.11142216505201771,
+  "confidence_vs_recognition_gain": 0.1691457960456551
+}

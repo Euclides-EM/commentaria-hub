@@ -42,7 +42,6 @@ import { exportCitationsAsRTF } from "../utils/chicagoCitationExport";
 import { useLocalStorage } from "usehooks-ts";
 import { withAppBasePath } from "../utils/basePath";
 import { PiArrowBendDownRightBold } from "react-icons/pi";
-import { inEuclidesMode } from "../utils/mode.ts";
 import { useAutoOpenEditionFromQuery } from "../hooks/useAutoOpenEditionFromQuery.ts";
 import { FacsimileLinks } from "../components/FacsimileLinks.tsx";
 import {
@@ -804,18 +803,17 @@ export function Catalogue() {
             cell: (info) => joinArr(info.getValue()),
             size: 140,
           }),
-        inEuclidesMode() &&
-          columnHelper.accessor("study_corpora", {
-            header: () => <Row gap={0.5}>Study Corpus</Row>,
-            cell: (info) =>
-              joinArr(
-                info
-                  .getValue()
-                  .sort()
-                  .map((val) => STUDY_CORPUSES[val] || val),
-              ),
-            size: 120,
-          }),
+        columnHelper.accessor("study_corpora", {
+          header: () => <Row gap={0.5}>Study Corpus</Row>,
+          cell: (info) =>
+            joinArr(
+              info
+                .getValue()
+                .sort()
+                .map((val) => STUDY_CORPUSES[val] || val),
+            ),
+          size: 120,
+        }),
       ].filter(Boolean) as ColumnDef<ItemWithCluster>[],
     [
       viewMode,

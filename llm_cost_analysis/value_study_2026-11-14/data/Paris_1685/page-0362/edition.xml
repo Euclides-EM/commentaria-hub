@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LES&#xA;ELEMENS&#xA;DE&#xA;GEOMETRIE&#xA;OU&#xA;DE LA MESURE&#xA;DU CORPS.&#xA;Qui comprennent tout ce qu’Euclide, en a enseigné: Les plus belles propositions d’Archimede &amp; l’Analyse.&#xA;Par le R. P. BERNARD LAMY,&#xA;Prêtre de l’Oratoire.</title>
+            <title type="short">Les elemens de geometrie</title>
+            <title type="translated" xml:lang="en">THE&#xA;ELEMENTS&#xA;OF&#xA;GEOMETRY&#xA;OR&#xA;OF THE MEASUREMENT&#xA;OF THE BODY.&#xA;Which include all that Euclid has taught: The most beautiful propositions of Archimedes &amp; the Analysis.&#xA;By R. P. BERNARD LAMY,&#xA;Priest of the Oratory.</title>
+            <editor>Bernard Lamy</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Paris</pubPlace>
+            <date when="1685">1685</date>
+            <publisher>André Pralard</publisher>
+            <p>Imprint: A PARIS ;&#xA;Chez ANDRE PRALARD, ruë S. Jacques,&#xA;à l’Occasion.&#xA;M. DC. LXXXV.&#xA;AVEC PRIVILEGE DU ROY.</p>
+            <p xml:lang="en">Imprint translation: IN PARIS;&#xA;At ANDRE PRALARD&#39;s, St. Jacques Street,&#xA;at the Occasion.&#xA;M. DC. LXXXV.&#xA;WITH THE KING&#39;S PRIVILEGE.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</p>
+            <p>Digital scan: https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</p>
+            <p>Digital scan: https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Paris_1685</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, tps_experiment, Angela_metadata, axiomatics_16, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Les_%C3%A9l%C3%A9mens_de_g%C3%A9om%C3%A9trie_ou_de_la_me/5acUAAAAQAAJ</note>
+            <note type="shelfmark[0].titlePageImg">Paris_1685_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Les_elemens_de_geometrie_ou_De_la_mesure/iqo2AAAAMAAJ</note>
+            <note type="shelfmark[1].titlePageImg">paris_1685_tp_b24cd2.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://gallica.bnf.fr/ark:/12148/bpt6k87020495?rk=21459;2</note>
+            <note type="shelfmark[2].copyright">Public domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="362"></pb>
+      <div type="transcription" n="362">
+        <ab xml:id="transcription_anon_blk_page_362_1" type="page-number">
+          <l xml:id="line_page_362_1_1">334</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_362_2" type="running-title">
+          <l xml:id="line_page_362_2_1">ELEMENS DE GEOMETRIE.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_362_3" type="paragraph">
+          <l xml:id="line_page_362_3_1">d’arriver par cette voye enfin à un polygone égal à un cercle. Cette figure eſt ainſi incomprehenſible, quoy qu’elle ſoit la plus ſimple de toutes les figures de Geometrie.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_362_4" type="paragraph">
+          <l xml:id="line_page_362_4_1">Neanmoins, quoy que l’on ne puiſſe pas trouver preciſement la raiſon de la circonference d’un cercle avec le diametre, on le peut à peu pres. La raiſon du circuit de l’exagone, au diametre du cercle où il eſt inſcrit, eſt comme 3 à 1, chaque côté étant égal au rayon du cercle, &amp; par conſequent puiſque le circuit eſt plus petit que la circonference du cercle, il faut que la raiſon du diametre du cercle à la circonference ſoit plus petite que celle de 1 à 3, ou de 7 à 22.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_362_5" type="paragraph">
+          <l xml:id="line_page_362_5_1">Archimede trouve auſſi qu’elle eſt plus grande que celle de 7 à 22. Pour cela il conſidere un poligone de 96 côtés, dont le circuit eſt au diametre du cercle où il eſt inſcrit, comme 223 à 71, laquelle raiſon eſt moindre que celle de la circonference au diametre, puiſque ce poligone inſcrit eſt plus petit que le cercle.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_362_6" type="paragraph">
+          <l xml:id="line_page_362_6_1">Le même Archimede a trouvé que la raiſon du circuit d’un poligone de 96 côtés circonſcrits avec le diametre étoit comme 22 à 7. laquelle eſt plus grande que celle de la circonference du cercle avec le diametre, puiſque ce polygone</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

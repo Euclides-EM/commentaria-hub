@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">LOS SEIS LIBROS PRIMEROS DELA GEOMETRIA DE&#xA;EVCLIDES. Traduzidos en lengua Española por Rodrigo çamorano Astrologo y Mathematico, y Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla Dirigidos al jllustre señor Luciano de Negron, Canonigo dela sancta yglesia de Seuilla.</title>
+            <title type="short">Los seis libros primeros de la geometría de Euclides</title>
+            <title type="translated" xml:lang="en">THE FIRST SIX BOOKS OF EUCLID&#39;S GEOMETRY. Translated into the Spanish language by Rodrigo Zamorano, Astrologer and Mathematician, and Professor of Cosmography by His Majesty in the House of Trade of Seville. Directed to the illustrious Lord Luciano de Negron, Canon of the holy church of Seville.</title>
+            <editor>Rodorigo de Zamorano</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Seville</pubPlace>
+            <date when="1576">1576</date>
+            <publisher>Alonso de la Barrera</publisher>
+            <p>Imprint: Con licencia del Consejo Real. En Seuilla en casa de Alonso de la Barrera. 1576.</p>
+            <p xml:lang="en">Imprint translation: With license from the Royal Council. In Seville at the house of Alonso de la Barrera. 1576.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</p>
+            <p>Digital scan: https://books.google.com/books?id=zWy8BnTDHHoC</p>
+            <p>Digital scan: https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</p>
+            <p>Digital scan: http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</p>
+            <p>Digital scan: https://archive.org/details/ARes21304/page/n3/mode/2up</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Seville_1576</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">336161</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">spanish</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Los_Seis_libros_primeros_dela_geometria/zWy8BnTDHHoC</note>
+            <note type="shelfmark[0].titlePageImg">Seville_1576_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://books.google.com/books?id=zWy8BnTDHHoC</note>
+            <note type="shelfmark[1].copyright">unknown</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://www.bibliotecadigitaldeandalucia.es//catalogo/consulta/registro.cmd?id=6060</note>
+            <note type="shelfmark[2].copyright">unknown</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+            <note type="shelfmark[3].volume">1</note>
+            <note type="shelfmark[3].scan">http://books.google.com/books?id=zWy8BnTDHHoC&amp;dq=y&amp;source=gbs_navlinks_s</note>
+            <note type="shelfmark[3].copyright">unknown</note>
+            <note type="shelfmark[3].transcriptionAvailable">none</note>
+            <note type="shelfmark[4].volume">1</note>
+            <note type="shelfmark[4].scan">https://archive.org/details/ARes21304/page/n3/mode/2up</note>
+            <note type="shelfmark[4].titlePageImg">seville_1576_tp_h573al.jpg</note>
+            <note type="shelfmark[4].copyright">Public domain</note>
+            <note type="shelfmark[4].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+    <standOff>
+      <interpGrp xml:id="zone_categories" type="zone_categories">
+        <interp xml:id="zone_cat_catch_word">catch_word</interp>
+        <interp xml:id="zone_cat_drop_capital">drop_capital</interp>
+        <interp xml:id="zone_cat_main">main</interp>
+        <interp xml:id="zone_cat_numbering">numbering</interp>
+        <interp xml:id="zone_cat_quire_marks">quire_marks</interp>
+        <interp xml:id="zone_cat_running_title">running_title</interp>
+      </interpGrp>
+      <certainty target="#line_page_11_1_1" locus="value" degree="0.969"></certainty>
+      <certainty target="#line_page_11_1_2" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_11_1_3" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_11_1_4" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_11_1_5" locus="value" degree="0.997"></certainty>
+      <certainty target="#line_page_11_1_6" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_11_1_7" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_11_1_8" locus="value" degree="0.949"></certainty>
+      <certainty target="#line_page_11_1_9" locus="value" degree="0.989"></certainty>
+      <certainty target="#line_page_11_1_10" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_11_1_11" locus="value" degree="0.960"></certainty>
+      <certainty target="#line_page_11_1_12" locus="value" degree="0.992"></certainty>
+      <certainty target="#line_page_11_1_13" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_11_1_14" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_11_1_15" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_11_1_16" locus="value" degree="0.982"></certainty>
+      <certainty target="#line_page_11_1_17" locus="value" degree="1.000"></certainty>
+      <certainty target="#line_page_11_1_18" locus="value" degree="0.979"></certainty>
+      <certainty target="#line_page_11_1_19" locus="value" degree="0.987"></certainty>
+      <certainty target="#line_page_11_1_20" locus="value" degree="0.903"></certainty>
+      <certainty target="#line_page_11_1_21" locus="value" degree="0.996"></certainty>
+      <certainty target="#line_page_11_1_22" locus="value" degree="0.999"></certainty>
+      <certainty target="#line_page_11_1_23" locus="value" degree="0.997"></certainty>
+    </standOff>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="page_11" facs="/data/euclides/commentaria-hub/store/data/ds_uwclpr/imgs/page-0011.png" n="11" ulx="0" uly="0" lrx="1262" lry="1800">
+      <zone xml:id="zone_blk_page_11_1" type="text-block" ana="#zone_cat_main" ulx="114.27559055118111" uly="50.79754601226994" lrx="1044.4899387576554" lry="1518.4049079754602" corresp="alto:textblock:216e6d27-638c-44e7-82a6-e67e5ac596ad"></zone>
+      <zone xml:id="zone_blk_page_11_2" type="text-block" ana="#zone_cat_numbering" ulx="902.6115485564305" uly="90" lrx="1029.0323709536308" lry="171.16564417177915" corresp="alto:textblock:56db2b5e-29ef-465b-8564-94d5c02324a6"></zone>
+      <zone xml:id="zone_blk_page_11_3" type="text-block" ana="#zone_cat_catch_word" ulx="933.5266841644795" uly="1480.8588957055215" lrx="1038.4173228346458" lry="1538.2822085889572" corresp="alto:textblock:f1d5a555-6e34-4b1c-ae27-8c4da121e665"></zone>
+      <zone xml:id="zone_blk_page_11_4" type="text-block" ana="#zone_cat_running_title" ulx="324.60892388451447" uly="91.1042944785276" lrx="733.6824146981628" lry="181.1042944785276" corresp="alto:textblock:14d13400-2e97-4ff6-90a8-2c22088e9fd7"></zone>
+      <zone xml:id="zone_blk_page_11_5" type="text-block" ana="#zone_cat_quire_marks" ulx="787.7839020122485" uly="1495.2147239263804" lrx="838.573053368329" lry="1548.2208588957055" corresp="alto:textblock:a38447d7-f966-4d8a-bdf5-9a3a78380c18"></zone>
+      <zone xml:id="zone_blk_page_11_6" type="text-block" ana="#zone_cat_drop_capital" ulx="120.34820647419073" uly="218.09815950920247" lrx="404.6570428696413" lry="504.6625766871166" corresp="alto:textblock:d5b68d76-c8f7-40fc-b319-6bafabb8d18f"></zone>
+      <zone xml:id="z_line_page_11_1_1" type="text-line" ulx="396.92825896762906" uly="211.4723926380368" lrx="1000.8775153105862" lry="270" corresp="alto:textline:eSc_line_b55f541ab2f1"></zone>
+      <zone xml:id="z_line_page_11_1_2" type="text-line" ulx="396.92825896762906" uly="262.8220858895706" lrx="1000.8775153105862" lry="327.9754601226994" corresp="alto:textline:eSc_line_72222731875c"></zone>
+      <zone xml:id="z_line_page_11_1_3" type="text-line" ulx="397.4803149606299" uly="321.90184049079755" lrx="1004.7419072615924" lry="384.84662576687117" corresp="alto:textline:eSc_line_7963ffbca799"></zone>
+      <zone xml:id="z_line_page_11_1_4" type="text-line" ulx="397.4803149606299" uly="377.66871165644176" lrx="1007.5021872265968" lry="441.717791411043" corresp="alto:textline:eSc_line_52d24f0bd20c"></zone>
+      <zone xml:id="z_line_page_11_1_5" type="text-line" ulx="395.82414698162734" uly="433.98773006134974" lrx="1011.9186351706038" lry="500.79754601226995" corresp="alto:textline:eSc_line_c5b9a9dd8c4d"></zone>
+      <zone xml:id="z_line_page_11_1_6" type="text-line" ulx="128.62904636920385" uly="487.5460122699387" lrx="1008.6062992125985" lry="559.8773006134969" corresp="alto:textline:eSc_line_486ce42af32d"></zone>
+      <zone xml:id="z_line_page_11_1_7" type="text-line" ulx="131.9413823272091" uly="544.9693251533743" lrx="1009.7104111986002" lry="609.5705521472393" corresp="alto:textline:eSc_line_92351f546dac"></zone>
+      <zone xml:id="z_line_page_11_1_8" type="text-line" ulx="134.70166229221348" uly="604.6012269938651" lrx="1015.7830271216098" lry="671.9631901840492" corresp="alto:textline:eSc_line_0e049e4fa663"></zone>
+      <zone xml:id="z_line_page_11_1_9" type="text-line" ulx="132.49343832020998" uly="653.7423312883436" lrx="1015.7830271216098" lry="721.6564417177915" corresp="alto:textline:eSc_line_bdfc2e9d4d17"></zone>
+      <zone xml:id="z_line_page_11_1_10" type="text-line" ulx="135.80577427821524" uly="706.7484662576687" lrx="1019.647419072616" lry="773.558282208589" corresp="alto:textline:eSc_line_0819dd8bd3a6"></zone>
+      <zone xml:id="z_line_page_11_1_11" type="text-line" ulx="135.80577427821524" uly="764.7239263803682" lrx="1022.9597550306213" lry="834.8466257668712" corresp="alto:textline:eSc_line_70556356a4c5"></zone>
+      <zone xml:id="z_line_page_11_1_12" type="text-line" ulx="136.909886264217" uly="827.6687116564418" lrx="1021.8556430446195" lry="891.717791411043" corresp="alto:textline:eSc_line_dd59c68827b7"></zone>
+      <zone xml:id="z_line_page_11_1_13" type="text-line" ulx="140.77427821522312" uly="880.6748466257669" lrx="1018.5433070866143" lry="949.6932515337423" corresp="alto:textline:eSc_line_f326cae93aff"></zone>
+      <zone xml:id="z_line_page_11_1_14" type="text-line" ulx="140.77427821522312" uly="932.5766871165645" lrx="1025.7200349956256" lry="1002.6993865030676" corresp="alto:textline:eSc_line_c6dc552ea0b2"></zone>
+      <zone xml:id="z_line_page_11_1_15" type="text-line" ulx="142.9825021872266" uly="987.7914110429448" lrx="1028.48031496063" lry="1055.7055214723928" corresp="alto:textline:eSc_line_83cf7a933e94"></zone>
+      <zone xml:id="z_line_page_11_1_16" type="text-line" ulx="143.5345581802275" uly="1050.7361963190185" lrx="1024.6159230096239" lry="1112.5766871165645" corresp="alto:textline:eSc_line_ba72da879427"></zone>
+      <zone xml:id="z_line_page_11_1_17" type="text-line" ulx="144.63867016622925" uly="1099.877300613497" lrx="1028.48031496063" lry="1166.6871165644172" corresp="alto:textline:eSc_line_f1f9030e08c1"></zone>
+      <zone xml:id="z_line_page_11_1_18" type="text-line" ulx="144.63867016622925" uly="1156.7484662576687" lrx="1026.8241469816273" lry="1225.7668711656443" corresp="alto:textline:eSc_line_d19e53396866"></zone>
+      <zone xml:id="z_line_page_11_1_19" type="text-line" ulx="150.71128608923885" uly="1209.7546012269938" lrx="1032.896762904637" lry="1283.7423312883436" corresp="alto:textline:eSc_line_a18d3e50f7a2"></zone>
+      <zone xml:id="z_line_page_11_1_20" type="text-line" ulx="150.71128608923885" uly="1264.9693251533743" lrx="1030.6885389326335" lry="1335.6441717791413" corresp="alto:textline:eSc_line_377e872236e3"></zone>
+      <zone xml:id="z_line_page_11_1_21" type="text-line" ulx="156.7839020122485" uly="1321.8404907975462" lrx="1026.8241469816273" lry="1392.515337423313" corresp="alto:textline:eSc_line_50115523f445"></zone>
+      <zone xml:id="z_line_page_11_1_22" type="text-line" ulx="161.75240594925634" uly="1375.950920245399" lrx="1029.5844269466318" lry="1453.803680981595" corresp="alto:textline:eSc_line_3fd2c5c668cf"></zone>
+      <zone xml:id="z_line_page_11_1_23" type="text-line" ulx="156.7839020122485" uly="1430.6134969325153" lrx="1029.5844269466318" lry="1507.9141104294479" corresp="alto:textline:eSc_line_48c88dc5b62f"></zone>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb facs="#page_11" n="11"></pb>
+      <div type="transcription" n="11">
+        <ab xml:id="transcription_anon_blk_page_11_1" facs="#zone_blk_page_11_1" type="transcription-block">
+          <l xml:id="line_page_11_1_1" facs="#z_line_page_11_1_1">Rimero q la Geometria (curio</l>
+          <l xml:id="line_page_11_1_2" facs="#z_line_page_11_1_2">so lector) se reduxese al ser q̃ ao</l>
+          <l xml:id="line_page_11_1_3" facs="#z_line_page_11_1_3">ra tiene, anduuo é vso entre las</l>
+          <l xml:id="line_page_11_1_4" facs="#z_line_page_11_1_4">lgẽtes. Cuyos inuẽtores dizé ha</l>
+          <l xml:id="line_page_11_1_5" facs="#z_line_page_11_1_5">luer sido los Egyptios por la grã</l>
+          <l xml:id="line_page_11_1_6" facs="#z_line_page_11_1_6">de ne ceslidad q della teniá.Porq como elrio</l>
+          <l xml:id="line_page_11_1_7" facs="#z_line_page_11_1_7">Nilo enel estio crecia tãto q̃ su creciẽte les re</l>
+          <l xml:id="line_page_11_1_8" facs="#z_line_page_11_1_8">gasse y aun anegasse todos los cãpos, venia a</l>
+          <l xml:id="line_page_11_1_9" facs="#z_line_page_11_1_9">deshacer y borrar los terminos y linderos de¬</l>
+          <l xml:id="line_page_11_1_10" facs="#z_line_page_11_1_10">las heredades de toda la tierra. Y assi sobre la</l>
+          <l xml:id="line_page_11_1_11" facs="#z_line_page_11_1_11">aucriguacion de lo q̃ a cada vno despues de la</l>
+          <l xml:id="line_page_11_1_12" facs="#z_line_page_11_1_12">méguante le pertenecia, auia ordinariamete,</l>
+          <l xml:id="line_page_11_1_13" facs="#z_line_page_11_1_13">no pequeños pleytos y cõriendas entre los ve</l>
+          <l xml:id="line_page_11_1_14" facs="#z_line_page_11_1_14">nos y los otros, escogiẽdo a cada vno para si</l>
+          <l xml:id="line_page_11_1_15" facs="#z_line_page_11_1_15">lo mas y mejor Por lo qual les era forçado ca</l>
+          <l xml:id="line_page_11_1_16" facs="#z_line_page_11_1_16">da año acudir de nucuo a los juezes y gouer¬</l>
+          <l xml:id="line_page_11_1_17" facs="#z_line_page_11_1_17">nadores dela tierra, para q̃ los concertassen.</l>
+          <l xml:id="line_page_11_1_18" facs="#z_line_page_11_1_18">De aqui vino q los juczes median por las re¬</l>
+          <l xml:id="line_page_11_1_19" facs="#z_line_page_11_1_19">glas que cada vno hallaua mas ciertas yverda</l>
+          <l xml:id="line_page_11_1_20" facs="#z_line_page_11_1_20">deras lo que a cada vno le pertenecia. De los</l>
+          <l xml:id="line_page_11_1_21" facs="#z_line_page_11_1_21">quales el primero que se lee hauer dado re¬</l>
+          <l xml:id="line_page_11_1_22" facs="#z_line_page_11_1_22">clas para la medida fue Meris Rey de Egypto</l>
+          <l xml:id="line_page_11_1_23" facs="#z_line_page_11_1_23">al qual se atribuyela inuencion de la Gcome.</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

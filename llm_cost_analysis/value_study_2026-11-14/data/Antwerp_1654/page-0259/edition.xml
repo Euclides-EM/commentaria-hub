@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENTA GEOMETRIÆ PLANÆ AC SOLIDÆ. QVIBVS ACCEDVNT SELECTA EX ARCHIMEDE THEOREMATA. AVCTORE ANDREA TACQVET SOCIETATIS IESV Sacerdote &amp;&#xA;Matheseos Professore. Quid noui in utrisque præstitum sit, præfatio ad Lectorem indicabit.</title>
+            <title type="short">Elementa geometriae planae et solidae</title>
+            <title type="translated" xml:lang="en">ELEMENTS OF PLANE AND SOLID GEOMETRY. TO WHICH ARE ADDED SELECT THEOREMS FROM ARCHIMEDES. BY ANDREW TACQUET, PRIEST OF THE SOCIETY OF JESUS &amp; Professor of Mathematics. What new has been accomplished in both will be indicated in the preface to the Reader.</title>
+            <editor>André Tacquet</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Antwerp</pubPlace>
+            <date when="1654">1654</date>
+            <publisher>Jacob Meursius</publisher>
+            <p>Imprint: ANTVERPIÆ, Apud IACOBVM MEVRSIVM. ANNO&#xA;M. DC. LIV.</p>
+            <p xml:lang="en">Imprint translation: ANTWERP, By JACOB MEURSIUS. YEAR&#xA;1654.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae_Qu/0PD97TBimBcC</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae/HBjO5i7DpcoC</p>
+            <p>Digital scan: https://babel.hathitrust.org/cgi/pt?id=ucm.5323607736</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="8">8</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Antwerp_1654</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="ustcId">-</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae_Qu/0PD97TBimBcC</note>
+            <note type="shelfmark[0].titlePageImg">Antwerp_1654_tp.png</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].scan">https://www.google.com/books/edition/Elementa_geometriae_planae_ac_solidae/HBjO5i7DpcoC</note>
+            <note type="shelfmark[1].titlePageImg">antwerp_1654_tp_b7jepf.png</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://babel.hathitrust.org/cgi/pt?id=ucm.5323607736</note>
+            <note type="shelfmark[2].copyright">Public Domain, Google-digitized.</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="259"></pb>
+      <div type="transcription" n="259">
+        <ab xml:id="transcription_anon_blk_page_259_1" type="page-number">
+          <l xml:id="line_page_259_1_1">226</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_2" type="running-title">
+          <l xml:id="line_page_259_2_1">Elementorum Geometriæ</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_3" type="paragraph">
+          <l xml:id="line_page_259_3_1">R A B rectus eſt. Ergo anguli, R A B &amp; R A O æquales ſunt. Quod eſt abſurdum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_259_4_1">PROPOSITIO VI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_5" type="header2">
+          <l xml:id="line_page_259_5_1">PROPOSITIO VI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_6" type="curated-heading" subtype="figures" n="5">
+          <l xml:id="line_page_259_6_1">Fig. 14</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_7" type="margin">
+          <l xml:id="line_page_259_7_1">Fig.14.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_8" type="paragraph">
+          <l xml:id="line_page_259_8_1">
+            <hi rend="dropcap lines=2 style=plain">L</hi>Ineæ rectæ (A B, C D) quæ eidem plano (E F) ſunt perpendiculares, inter ſe ſunt parallelæ.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_9" type="paragraph">
+          <l xml:id="line_page_259_9_1">Poſtulari poterat vt per ſe notum; licebit tamen ſic demonſtrare.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_10" type="paragraph">
+          <l xml:id="line_page_259_10_1">Iunctâ B D, fac in plano F E, lineam D G normalẽ ad B D &amp; parem B A, iunganturq́; D A, G A, G B. Rectę B D, D G æquãtur B D, ᵃ B A; &amp; anguli B D G, ᵇ D B A sũt recti. Ergo A D, B G ᶜ ſunt æquales. Igitur triangula A B G, G D A ſibi mutuo æquilatera ſunt, ac proinde anguli A B G, A D G æquales. Sed A B G ᵉ rectus eſt. Quare &amp; A D G rectus. Sunt vero &amp; B D G ex cõſtr. &amp; C D G definit.3.recti. Ergo G D ad tres C D, A D, B D, recta eſt. Ergo C D cum A D, B D eſt in vno ⁱ plano, ſed etiam A B cum A D, B D ᵒ in vno plano eſt. Ergo A B, C D ſunt in vno plano. Ergo cum anguli A B D, C D B, ſint ᵖ recti, erunt A B, C D 𐞥 parallelæ. Quod erat demonſtrandum.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_11" type="margin">
+          <l xml:id="line_page_259_11_1">a Per conſtr.</l>
+          <l xml:id="line_page_259_11_2">b Per defin. 3.l.11.</l>
+          <l xml:id="line_page_259_11_3">c Per 4.l.1.</l>
+          <l xml:id="line_page_259_11_4">e Per defin. 3.l.11.</l>
+          <l xml:id="line_page_259_11_5">i Per præc.</l>
+          <l xml:id="line_page_259_11_6">o Per 2.l.11.</l>
+          <l xml:id="line_page_259_11_7">p Per defin. 3.l.11.</l>
+          <l xml:id="line_page_259_11_8">q Per 29. l.1. &amp; defin.36.l.1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_259_12" type="catchword">
+          <l xml:id="line_page_259_12_1">PRO</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

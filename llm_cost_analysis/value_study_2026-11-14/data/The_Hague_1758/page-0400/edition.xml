@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">ELEMENS&#xA;DE  &#xA;GEOMETRIE,  &#xA;CONTENANT  &#xA;LES SIX PREMIERS LIVRES  &#xA;D’EUCLIDE,  &#xA;&#xA;Mis dans un Nouvel ordre, et à la portée de la  &#xA;Jeunesse sous les Directions  &#xA;De Mr. Le Professeur KOENIG,  &#xA;et Revus  &#xA;Par Mr. A. KUYPERS.</title>
+            <title type="short">Elemens de geometrie contenant les six premiers livres d’Euclide</title>
+            <title type="translated" xml:lang="en">ELEMENTS&#xA;OF&#xA;GEOMETRY,&#xA;CONTAINING&#xA;THE FIRST SIX BOOKS&#xA;OF EUCLID,&#xA;&#xA;Arranged in a new order, and adapted to the capacity of youth,&#xA;under the direction&#xA;of Professor Koenig,&#xA;and revised&#xA;by Mr. A. Kuypers.</title>
+            <editor>A. Kuypers</editor>
+            <editor>Johann Samuel König</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>The Hague</pubPlace>
+            <date when="1758">1758</date>
+            <publisher>Henri Scheurleer</publisher>
+            <p>Imprint: A LA HAYE,  &#xA;Chez HENRI SCHEURLEER, F.Z.  &#xA;M. D. CC. LVIII.</p>
+            <p xml:lang="en">Imprint translation: THE HAGUE,  &#xA;At Henri Scheurleer, F.Z.  &#xA;1758.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</p>
+            <p>Digital scan: https://dlc.mpg.de/!metadata/86838870X/5/-/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="4">4</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">The_Hague_1758</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">french</note>
+            <note type="corpus">dh, axiomatics_16, Angela_metadata</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 11, 12</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Elemens_de_geometrie/8y4SCfynpxEC</note>
+            <note type="shelfmark[0].titlePageImg">The_Hague_1758_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://dlc.mpg.de/!metadata/86838870X/5/-/</note>
+            <note type="shelfmark[1].titlePageImg">the_hague_1758_tp_bhxhqy.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="400"></pb>
+      <div type="transcription" n="400">
+        <ab xml:id="transcription_anon_blk_page_400_1" type="page-number">
+          <l xml:id="line_page_400_1_1">388</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_2" type="running-title">
+          <l xml:id="line_page_400_2_1">ELEMENS D&#39;EUCLIDE</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_3" type="figure">
+          <l xml:id="line_page_400_3_1">hemisphere and inscribed polyhedron construction within two concentric spheres, labelled V, O, R, T, Q, P, S, B, F, C, X, G, K, Y, I, E, N, L, H, M, D, A</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_4" type="curated-heading" subtype="propositions" n="2">
+          <l xml:id="line_page_400_4_1">PROPOSITION XVII. PROBLEME II.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_5" type="curated-heading" subtype="problems" n="2">
+          <l xml:id="line_page_400_5_1">PROPOSITION XVII. PROBLEME II.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_6" type="header2">
+          <l xml:id="line_page_400_6_1">PROPOSITION XVII. PROBLEME II.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_7" type="paragraph">
+          <l xml:id="line_page_400_7_1">
+            <hi rend="dropcap lines=2 style=plain">E</hi>Tant donnés deux ſphères (KON &amp; GFEH), ayant un même centre (I): inſcrire dans le plus grand (KON) un polyëdre (KCSPTQVRO &amp;c.) dont les Plans ne touchent point la petite ſphère (GFEH).
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_8" type="subhead">
+          <l xml:id="line_page_400_8_1">### DONNEES.</l>
+          <l xml:id="line_page_400_8_2">Deux ſphères concentriques KON &amp; GFEH.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_9" type="subhead">
+          <l xml:id="line_page_400_9_1">CHERCHEES.</l>
+          <l xml:id="line_page_400_9_2">I. Inſcrire dans la plus grande ſphère KON un polyëdre KPTRVO &amp;c.</l>
+          <l xml:id="line_page_400_9_3">II. Les Plans de ce polyëdre inſcrit ne doivent point toucher la petite ſphère GFEH.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_10" type="header3">
+          <l xml:id="line_page_400_10_1">Reſolution.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_11" type="paragraph">
+          <l xml:id="line_page_400_11_1">1. 
+            <hi rend="dropcap lines=2 style=plain">C</hi>Oupez les deux ſphères par un Plan KBND paſſant par leur centre commun.
+          </l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_12" type="paragraph">
+          <l xml:id="line_page_400_12_1">2. Tirez dans le ⊙ ABCD, les diamêtres AC &amp; BD, ſe coupant en angle droit.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_13" type="margin">
+          <l xml:id="line_page_400_13_1">Dem. 1. L. 1.</l>
+          <l xml:id="line_page_400_13_2">Prop. 12 L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_14" type="paragraph">
+          <l xml:id="line_page_400_14_1">3. Dans ce plus grand ⊙ ABCD, inſcrivez le polygone CKLMD &amp;c. de façon, qu&#39;il ne touche point le petit ⊙ GFEH.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_15" type="margin">
+          <l xml:id="line_page_400_15_1">Prop. 16. L. 12.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_16" type="paragraph">
+          <l xml:id="line_page_400_16_1">4. Tirez le diamêtre KIN.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_17" type="paragraph">
+          <l xml:id="line_page_400_17_1">5. Du centre I ſur le Plan du ⊙ ABCD, élevez la ⊥ IO, &amp; prolongez la juſqu&#39;à la ſuperficie concave de la grande ſphère en O.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_18" type="margin">
+          <l xml:id="line_page_400_18_1">Prop. 12 L 12.</l>
+          <l xml:id="line_page_400_18_2">Dem. 2. L. 1.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_19" type="paragraph">
+          <l xml:id="line_page_400_19_1">6. Par IO &amp; les diamêtres AC, BD &amp; KN, faites paſſer les Plans AOC, BOD &amp; KON. *</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_20" type="footnote">
+          <l xml:id="line_page_400_20_1">* On a ſupprimé une partie de la Reſolution &amp;c. dans la fig. pour éviter la confuſion.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_400_21" type="catchword">
+          <l xml:id="line_page_400_21_1">7. Divi-</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,9 @@
+scenario,provider,n,median_rate
+Primary,Fable,16,0.3811305894308943
+Primary,OpenAI,17,0.12543435714285714
+Without Venice_1482,Fable,15,0.3666666666666667
+Without Venice_1482,OpenAI,17,0.12543435714285714
+Reconciled or explicit page counts only,Fable,9,0.33281746031746035
+Reconciled or explicit page counts only,OpenAI,8,0.14011417857142855
+Exclude partial Paris_1794 log,Fable,16,0.3811305894308943
+Exclude partial Paris_1794 log,OpenAI,16,0.1316380212680578

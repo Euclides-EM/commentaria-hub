@@ -1,0 +1,226 @@
+[
+  {
+    "edition": "Antwerp_1654",
+    "dataset_id": "ds_9ni7al",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9ni7al/annotations",
+    "annotations": 5,
+    "provider_rules": [],
+    "sha256": "1046b03e1f80ccfc8daa69aef05d99cf6e9850a3cc415943a42209b0805aa8d7"
+  },
+  {
+    "edition": "Basel_1537",
+    "dataset_id": "ds_yp3x8a",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "d9efde31c4512bcc5b5bb4acbad73c2b95eb4d70a3af17c8ea815113a2641d80"
+  },
+  {
+    "edition": "Basel_1562",
+    "dataset_id": "ds_emvd28",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_emvd28/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "a67360e871cd88e21f9afb61fa209f3ac044050bcb2f3fd2f06d4fba20609b5d"
+  },
+  {
+    "edition": "Glasgow_1756",
+    "dataset_id": "ds_ii8nbl",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ii8nbl/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "bd354fb3469bad47a03b0ef066b6f5af180983c023a83b33fde77101b9768d3f"
+  },
+  {
+    "edition": "Kiel_and_Leipzig_1699",
+    "dataset_id": "ds_l2ztyi",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_l2ztyi/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "8f79841fed64beb87bb2908567a77c845262ee4b4a435f12d729811f7b6af0b1"
+  },
+  {
+    "edition": "London_1570",
+    "dataset_id": "ds_9lpdf8",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9lpdf8/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "54a0b6f045b51679956eecb0473b7939c7f11850b30e8ce6f38da7f262d20a5b"
+  },
+  {
+    "edition": "Lyon_1557",
+    "dataset_id": "ds_wqmfll",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_wqmfll/annotations",
+    "annotations": 3,
+    "provider_rules": [],
+    "sha256": "e1aa2b6d0fc2c5e6335534a6e01ffa3aa6fcae596e23fd1818e4ec1ad3ecdbab"
+  },
+  {
+    "edition": "Lyon_1603",
+    "dataset_id": "ds_69jfii",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "2173b003c6e884e0f87daaf03b135b7d21b7a14ac9c0bf0b537071782ca14d87"
+  },
+  {
+    "edition": "Lyon_1672",
+    "dataset_id": "ds_71gygq",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_71gygq/annotations",
+    "annotations": 8,
+    "provider_rules": [],
+    "sha256": "6bf646436e5428b61779e600a15a7fd1506a5fd8d9528489e87788b72270f1c0"
+  },
+  {
+    "edition": "Nuremberg_1821",
+    "dataset_id": "ds_tjokpg",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_tjokpg/annotations",
+    "annotations": 7,
+    "provider_rules": [],
+    "sha256": "0a2c5e6ab094e9b456463702321d4bc3dcfd39fe338a29ac3dfd139d3116fbbc"
+  },
+  {
+    "edition": "Oxford_1703",
+    "dataset_id": "ds_ej5frn",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ej5frn/annotations",
+    "annotations": 5,
+    "provider_rules": [],
+    "sha256": "d6e6110c4eb89e75c5a9004bae5258a3973cee1c30b86e410523084fb8825915"
+  },
+  {
+    "edition": "Paris_1566",
+    "dataset_id": "ds_sfmbfc",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_sfmbfc/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "eba88e446ac89e0167ed12cb99442f9821cce2b796f364efb1edf1d55f9c657e"
+  },
+  {
+    "edition": "Paris_1615",
+    "dataset_id": "ds_57vh5j",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_57vh5j/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "40caa19b6febca98395875ab554c289782e87ad10ce2c2684589fad84e7962ba"
+  },
+  {
+    "edition": "Paris_1634",
+    "dataset_id": "ds_w5j2g1",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_w5j2g1/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "69e1a1941346482497d80857745a5e4f4fa72aca4f7de68974c27a680477efc9"
+  },
+  {
+    "edition": "Paris_1639",
+    "dataset_id": "ds_lysuca",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_lysuca/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "f6f5f73eef2ae71faea8b91e193a342528d59be1634985d4660f1616f43642e1"
+  },
+  {
+    "edition": "Paris_1667",
+    "dataset_id": "ds_j0l55w",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_j0l55w/annotations",
+    "annotations": 1,
+    "provider_rules": [],
+    "sha256": "4618fc859dbb8de41daa183bef3d7a84746f1e0a0f47e1820dc279d3498881e5"
+  },
+  {
+    "edition": "Paris_1685",
+    "dataset_id": "ds_fa95xr",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fa95xr/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "bbb052206d87762296467ebfe76cfb2057ce94ca350159c2d0a3405f3873517b"
+  },
+  {
+    "edition": "Paris_1794",
+    "dataset_id": "ds_fcnxho",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "b3c9468fc5be30bce6b2d08d055ee618ff87c93c478725f89c27edf111833d53"
+  },
+  {
+    "edition": "Paris_1814_vol1",
+    "dataset_id": "ds_mz3oph",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_mz3oph/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "c2b057082af69f451cc700dbf3bbca4be96a40ea4268c723352d689976185909"
+  },
+  {
+    "edition": "Paris_1814_vol2",
+    "dataset_id": "ds_a2q3yy",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_a2q3yy/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "340457487cd7149fa8d501c7e96eb88f19de2f60381e4bd2f4033e8f4f1e3419"
+  },
+  {
+    "edition": "Paris_1814_vol3",
+    "dataset_id": "ds_9s7hg3",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9s7hg3/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "0e143380b8665c642d3c666b0ccd4df41dce3d79747810b4d747d83eeb8516d6"
+  },
+  {
+    "edition": "Pesaro_1572",
+    "dataset_id": "ds_g17zx1",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_g17zx1/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "ab72b6f8558b2f3c4fd1a26dc1d1067771269f957fda529e5b803d83e2d9eaf1"
+  },
+  {
+    "edition": "Rome_1574_vol1",
+    "dataset_id": "ds_0m73by",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_0m73by/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "abf758a01ec816ecc660e678cf8406aca80085e539cb521b7827c5ed1fc5d2e1"
+  },
+  {
+    "edition": "Seville_1576",
+    "dataset_id": "ds_uwclpr",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "693e170fa7ac0e7a532d771f3ecbaec8ba51c188e24560d30d5a9ab9e047ccce"
+  },
+  {
+    "edition": "Strasbourg_1564",
+    "dataset_id": "ds_ypncw4",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ypncw4/annotations",
+    "annotations": 5,
+    "provider_rules": [],
+    "sha256": "8423cee2e2063a816b53635ccd25c9d23b055bcf92bae023bdc03a12b20bfddb"
+  },
+  {
+    "edition": "Strasbourg_1566",
+    "dataset_id": "ds_ilx0l7",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_ilx0l7/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "9db29c2e813b11205d8f0f6dfd9df731b4a80fea2e7ee4a3e3127b74a9181015"
+  },
+  {
+    "edition": "The_Hague_1758",
+    "dataset_id": "ds_9m13nh",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_9m13nh/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "5693fd9e316c7d5195efd414d4b1edc061fe408ca70bc53bc2acd437a39e7f9a"
+  },
+  {
+    "edition": "Venice_1482",
+    "dataset_id": "ds_6vegrr",
+    "annotations_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/annotations",
+    "annotations": 4,
+    "provider_rules": [],
+    "sha256": "a6d50bb240ec26ea0934e58c0d265d53f413dcd54b7c1bbb891932079fcc52d8"
+  }
+]

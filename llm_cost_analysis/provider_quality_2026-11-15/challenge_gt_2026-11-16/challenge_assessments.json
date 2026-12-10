@@ -1,0 +1,1078 @@
+[
+  {
+    "edition": "Lyon_1603",
+    "page": 77,
+    "screening_rank": 1,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/77?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0077.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0077.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First top calculation, both named columns",
+    "review_status": "Human-confirmed scoped failure",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0077.png",
+    "crop_box": [
+      0,
+      144,
+      1322,
+      756
+    ],
+    "id": "Q01",
+    "provisional_assessment": "Fail",
+    "assessment_basis": "User E confirms loss of intermediate working, despite correct final value. Separate named calculation streams are detected, but retained results do not compensate for missing working.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 77,
+      "kind": "parallel calculations",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "Separate named calculations for triangle DBE and triangle CDE/DCE",
+        "Left calculation remains associated with DBE",
+        "Right calculation and its intermediate side computations remain associated with CDE/DCE"
+      ],
+      "uncertain": [
+        "Full exact fractional values require specialist validation"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "46ab0596d92f41fbc41ca9fb46641ef3457f8c8f8aff7c561307a8dcbcbf5fa0",
+    "artifact_sha256": "85b59506be0350503124487f081c632ad66235932de43fde3c31e14aa7a27bdf"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 31,
+    "screening_rank": 2,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/31?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0031.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0031.md",
+    "categories": [
+      "stacked calculations",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Lower calculation and adjacent prose",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0031.png",
+    "crop_box": [
+      0,
+      1044,
+      1316,
+      1692
+    ],
+    "id": "Q02",
+    "provisional_assessment": "Partial check",
+    "assessment_basis": "The checked Summa values and separated numerical columns agree visually. Exact historical nested-radical scope and all extraction working remain unvalidated.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 31,
+      "kind": "stacked radical calculations",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "The displayed Quadrati sunt pair is followed by a Summa block",
+        "The Summa line contains 8039 with fraction 1/16, and a subtraction of 83 with fraction 3/4",
+        "Independent numerical working columns to its right remain distinguishable from that Summa expression"
+      ],
+      "uncertain": [
+        "Historical nested-radical scope requires specialist validation"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b48dc3694c6f48a9bc41e00cff0c3ee2af0ca6738bbd43e96d6d07933541d9a6",
+    "artifact_sha256": "481665bd6a8e0900c27e5a84bb45b8d0d6ed8744818e6ec2c4c12e6a88c7a646"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 69,
+    "screening_rank": 4,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/69?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0069.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0069.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First top numeric table and its explanatory prose",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0069.png",
+    "crop_box": [
+      0,
+      90,
+      1317,
+      540
+    ],
+    "id": "Q03",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The 4×4 label/value pairs agree with the provisional image reference; the first G6 cell is faint. Table text is separate from the explanatory prose.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 69,
+      "kind": "numeric table",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_rows": [
+        [
+          "G",
+          6,
+          "A",
+          18,
+          "C",
+          6,
+          "E",
+          12
+        ],
+        [
+          "H",
+          4,
+          "B",
+          12,
+          "D",
+          4,
+          "F",
+          8
+        ],
+        [
+          "G",
+          14,
+          "A",
+          35,
+          "C",
+          7,
+          "E",
+          21
+        ],
+        [
+          "H",
+          10,
+          "B",
+          25,
+          "D",
+          5,
+          "F",
+          15
+        ]
+      ],
+      "expected": [
+        "Explanatory prose about E,F and G,H is a separate text block, not table cells"
+      ],
+      "uncertain": [
+        "First G6 cell is faint"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "52f7394310cc627828200dc194c06d9d7c8aa93ba49f7ce25dcbe8a311e3358a",
+    "artifact_sha256": "de27c79fcf6409e8cd5894594db22c02caeac9513393433b9b84ebc46f57e084"
+  },
+  {
+    "edition": "Lyon_1603",
+    "page": 67,
+    "screening_rank": 8,
+    "dataset_id": "ds_69jfii",
+    "provider": "OpenAI",
+    "commit": "499f640304ca7e4beabc423562451993aff5bbe8",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_69jfii/images/67?variant=preview",
+    "image_path": "pool_images/Lyon_1603_0067.jpg",
+    "output_path": "data/Lyon_1603/openai_499f64030/page-0067.md",
+    "categories": [
+      "numeric tables",
+      "table prose association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First numeric table and explanatory prose",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Lyon_1603_0067.png",
+    "crop_box": [
+      0,
+      270,
+      1320,
+      792
+    ],
+    "id": "Q04",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Both 4-cell rows preserve their eight label/value pairs; proposition prose continues logically after the table.",
+    "GT": {
+      "edition": "Lyon_1603",
+      "page": 67,
+      "kind": "numeric table with wrapping prose",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_rows": [
+        [
+          "A",
+          4,
+          "B",
+          2,
+          "E",
+          10,
+          "AE",
+          14
+        ],
+        [
+          "C",
+          6,
+          "D",
+          3,
+          "F",
+          15,
+          "CF",
+          21
+        ]
+      ],
+      "expected": [
+        "Proposition II prose begins to the table's right and continues underneath it in one logical sentence",
+        "Labels and values remain attached to the proper table cells"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "a5c49231dc5bd04e85c88551f6259c535126d640900feec4760c3b494b8da3a3",
+    "artifact_sha256": "556b88844d492719f596a10b9e3741bc5286b4a21d10100fe821f7fe6159009d"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 93,
+    "screening_rank": 1,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/93?variant=preview",
+    "image_path": "pool_images/Paris_1794_0093.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0093.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First displayed triangle-area equality",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0093.png",
+    "crop_box": [
+      0,
+      828,
+      1095,
+      1260
+    ],
+    "id": "Q05",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Both equivalent triangle-area expressions retain the 1/2 coefficient and BC × AD products. This is a lower-complexity mathematical control.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 93,
+      "kind": "fraction and multiplication scope",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "Parallelogram surface = BC × AD",
+        "Triangle surface = (1/2) BC × AD, equivalently BC × (1/2) AD",
+        "The 1/2 coefficient must not apply only to BC's letter or turn AD into a denominator"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "ea00332dc2f81d949e589c6b35a997e2c89f6dce06882be4590c6ba240a95d2d",
+    "artifact_sha256": "4f62ec538693b1cd5607a127f729b4394c1d333918dbf0d7bc01eea46d2aeed7"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 212,
+    "screening_rank": 6,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/212?variant=preview",
+    "image_path": "pool_images/Paris_1794_0212.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0212.md",
+    "categories": [
+      "inline formulas",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First numerical cube examples",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0212.png",
+    "crop_box": [
+      0,
+      126,
+      1066,
+      504
+    ],
+    "id": "Q06",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "All three displayed cube products and results agree. This is a lower-complexity numerical control.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 212,
+      "kind": "numerical products",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected_products": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          8
+        ],
+        [
+          3,
+          3,
+          3,
+          27
+        ]
+      ],
+      "expected": [
+        "Sides 1,2,3 correspond to solidities 1,8,27 respectively"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "28ea3f4c3fb63568363602803d0b90a446beb77800d2e1ce0f6f6078283c99b0",
+    "artifact_sha256": "496e87f4befdb9eb874c8b5e8c39238459f490b611beadff6aa2816553e48f07"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 308,
+    "screening_rank": 9,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/308?variant=preview",
+    "image_path": "pool_images/Paris_1794_0308.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0308.md",
+    "categories": [
+      "footnote stream"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Footnote separator and footnote content",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0308.png",
+    "crop_box": [
+      0,
+      1224,
+      1087,
+      1548
+    ],
+    "id": "Q07",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The bibliographic footnote remains in a separate Footnote block rather than merging into the main argument.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 308,
+      "kind": "footnote versus main-text order",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "The footnote is separate from the preceding main-text argument",
+        "Footnote reads Voyez l’édition latine d’Euclide donnée par cet auteur. Glasguae, 1756.",
+        "Do not append the note as if part of the main sentence ending Nous"
+      ],
+      "uncertain": [
+        "Precise Latin place-name typography not part of content judgment"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "abb5c3256f6f372b61bd1b6bed88257d2a4be31993c655220cc7565ccc41aa23",
+    "artifact_sha256": "395427cc8a391e8c4e544ad7a828d0ac013c81b15d91c9fa3be896755ca3e003"
+  },
+  {
+    "edition": "Paris_1794",
+    "page": 191,
+    "screening_rank": 10,
+    "dataset_id": "ds_fcnxho",
+    "provider": "OpenAI",
+    "commit": "d21b732fd8a1a47c0150e8b62eb26d9f31110b5f",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_fcnxho/images/191?variant=preview",
+    "image_path": "pool_images/Paris_1794_0191.jpg",
+    "output_path": "data/Paris_1794/openai_d21b732fd/page-0191.md",
+    "categories": [
+      "primed identifiers",
+      "marginal references"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First primed geometric identifiers",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Paris_1794_0191.png",
+    "crop_box": [
+      0,
+      180,
+      1075,
+      576
+    ],
+    "id": "Q08",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked single/double-prime identifiers and SB″ = SB′ are preserved.",
+    "GT": {
+      "edition": "Paris_1794",
+      "page": 191,
+      "kind": "primed geometric identifiers",
+      "GT_source": "Scan crop inspected before opening sampled output",
+      "expected": [
+        "B′E",
+        "EAB",
+        "AB′",
+        "BO",
+        "SC",
+        "OCB″",
+        "B″",
+        "SB″ = SB′",
+        "CSB″"
+      ],
+      "uncertain": [],
+      "judgment": null
+    },
+    "image_sha256": "7f4cb0b397723540c1769b9fbb8fb0c51d7dd9fc791547d8fa4543f8b73bad46",
+    "artifact_sha256": "b666743d7bfa45b5921a94697821ec729e2918b64a69214a44b4bc9ccd1ead9a"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 29,
+    "screening_rank": 1,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/29?variant=preview",
+    "image_path": "pool_images/Seville_1576_0029.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0029.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "Text immediately before and after the first large diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0029.png",
+    "crop_box": [
+      0,
+      234,
+      1294,
+      1170
+    ],
+    "id": "Q09",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked construction labels, circle centres and radii are preserved; the prose beside the diagram continues below it in the model paragraph.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 29,
+      "kind": "diagram-wrapped construction",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Given point A and segment BC; construct equal segment from A",
+        "Draw AB; construct equilateral triangle DAB; extend DA and DB to AZ and BE",
+        "Circle CIT uses centre B and distance BC; circle IKL uses centre D and distance DI",
+        "The sentence beginning beside the figure continues below the figure in that order"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "27c3c1d8c0a1144ea2244983d01a4b5d451c83eeac7b919628c17393393fe96d",
+    "artifact_sha256": "3768b1365e6be20a496b871cde41d2432a486e2f810f8eb252362a21bac6f3a0"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 187,
+    "screening_rank": 2,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/187?variant=preview",
+    "image_path": "pool_images/Seville_1576_0187.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First main theorem and label-dependent statement",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0187.png",
+    "crop_box": [
+      0,
+      720,
+      1228,
+      1386
+    ],
+    "id": "Q10",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The total, removed and remaining segment pairs remain associated with their proper roles in the ratio argument.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 187,
+      "kind": "ratio statement and segment labels",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Theorem 19 / Proposition 19",
+        "Whole AB compared with whole CD; removed AE compared with CZ",
+        "Remainders EB and ZD are compared in the same ratio",
+        "The paragraph wrapped beside the long-segment diagram remains continuous"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "cd87e7575e0c9d0fcef696041f179537716882396b93176d2773a37232577634",
+    "artifact_sha256": "a565f572094aa31fbd490c7d2e51af542277b272428139c5baefe7a3955d6d1f"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 69,
+    "screening_rank": 3,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/69?variant=preview",
+    "image_path": "pool_images/Seville_1576_0069.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0069.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First square construction wrapping diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0069.png",
+    "crop_box": [
+      0,
+      396,
+      1260,
+      1368
+    ],
+    "id": "Q11",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The square construction preserves AB,AC,AD,DE,BE and the equal-side statement; text wrapping around the square is read continuously.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 69,
+      "kind": "square construction and diagram wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Problem 14 / Proposition 46",
+        "Start from AB; construct AC; take AD equal to AB",
+        "Draw DE parallel to AB and BE parallel to AD",
+        "Sides AB,AD,DE,EB are equal; the same construction is rectangular",
+        "The line split beside the square resumes with Digo que también es rectangulo below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "4f91cbfcd6c2b25d0a5a70231a1c5316396cce08c064926c20a2ec0b27194734",
+    "artifact_sha256": "351b0eab4d1f954682a893f2d06214db63c35dbb96cd4813497d4bc342dfcee2"
+  },
+  {
+    "edition": "Seville_1576",
+    "page": 233,
+    "screening_rank": 5,
+    "dataset_id": "ds_uwclpr",
+    "provider": "Fable",
+    "commit": "555151f05d9e42c68b6e3371a256c5ddfb0b027d",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_uwclpr/images/233?variant=preview",
+    "image_path": "pool_images/Seville_1576_0233.jpg",
+    "output_path": "data/Seville_1576/fable_555151f05/page-0233.md",
+    "categories": [
+      "mathematical labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First parallelogram construction wrapping diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Seville_1576_0233.png",
+    "crop_box": [
+      0,
+      270,
+      1249,
+      1260
+    ],
+    "id": "Q12",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked AZ/ABCD, angle DAB, diagonal ATC and TK construction identifiers are retained across the diagram wrap.",
+    "GT": {
+      "edition": "Seville_1576",
+      "page": 233,
+      "kind": "parallelogram identifiers and diagram wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Theorem 19 / Proposition 26",
+        "Remove similar similarly placed parallelogram AZ from ABCD with common angle DAB",
+        "Alternative diagonal ATC; through T construct TK parallel to AD and BC",
+        "The words split beside the figure resume with the relation involving A,AK below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b5720fbc55df33a324f855814028e4ec8ec33bb0093852c33b23650637075255",
+    "artifact_sha256": "ada3c5629c51171d40bbd7de4f3b27ab7c598cd4fb1fe8aae765029433b03e96"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 187,
+    "screening_rank": 1,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/187?variant=preview",
+    "image_path": "pool_images/Venice_1482_0187.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0187.md",
+    "categories": [
+      "mathematical labels",
+      "diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First proposition statement and first geometric identifiers",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0187.png",
+    "crop_box": [
+      0,
+      180,
+      1350,
+      720
+    ],
+    "id": "Q13",
+    "provisional_assessment": "Partial check",
+    "assessment_basis": "The first proposition and checked a/b roles are recognizable and retained. The first figure object is emitted before Proposition 103 rather than inside its proof; material effect of association is unresolved.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 187,
+      "kind": "abbreviated statement and geometric labels",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition is 103",
+        "A medial surface is subtracted from a rational surface",
+        "The remainder-producing line is one of two irrationals: residuum or linea minor",
+        "First proof refers to rational total a.b, medial b, and remaining a"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "b00ddd3335f19215b0d91bbcf8f576c25fb8f36df1d0fefc7ae0bfa21e139e48",
+    "artifact_sha256": "23a48292fd5255197a1847b290b21a7f840bed8cfee78f737027b86d420d994e"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 248,
+    "screening_rank": 2,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/248?variant=preview",
+    "image_path": "pool_images/Venice_1482_0248.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0248.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete proposition statement below page continuation",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0248.png",
+    "crop_box": [
+      0,
+      774,
+      1436,
+      1224
+    ],
+    "id": "Q14",
+    "provisional_assessment": "Partial check",
+    "assessment_basis": "Octahedron statement, potentialiter qualification and e.g/f.h/k identifiers are preserved. Three diagrams are deferred to the end of the page; explicit proposition association is not independently validated.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 248,
+      "kind": "solid geometry and diagram association",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition below continuation is 15",
+        "An eight-faced body with equilateral triangular faces is placed in a circumscribable sphere",
+        "The sphere diameter has twice the power/square of a side",
+        "The line through diameter intersections e.g and f.h identifies point k"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "6e98d5e743c108d681612f8450ea67ec04a4a1e9cf9a671990a5990a834510c7",
+    "artifact_sha256": "7f2885a6cd2a1823e31eb5efb85523f1e90c751dcb24944507732d0f9a069d03"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 92,
+    "screening_rank": 3,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/92?variant=preview",
+    "image_path": "pool_images/Venice_1482_0092.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0092.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First proposition statement and associated diagram labels",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0092.png",
+    "crop_box": [
+      0,
+      216,
+      1358,
+      774
+    ],
+    "id": "Q15",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The checked corresponding-side proportions and named parallel lines agree with the scan; complex diagram text remains logically continuous.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 92,
+      "kind": "proportion and diagram association",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition is 4",
+        "Two equiangular triangles have proportional corresponding sides",
+        "The initial printed proportion compares d.e to a.b, d.f to a.c and e.f to b.c",
+        "The construction mentions a.f parallel to d.e, and d.f parallel to a.c"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "fbc91d91664da58ec6d2aa8be635c194884bca5b37427bc75d9ff7ed33c478e8",
+    "artifact_sha256": "9144ea68596b96155e0feba1bf7e14e44dd759cb9920c33baed8db3db8feaf5c"
+  },
+  {
+    "edition": "Venice_1482",
+    "page": 205,
+    "screening_rank": 4,
+    "dataset_id": "ds_6vegrr",
+    "provider": "Fable",
+    "commit": "f0a68e97ec9d5e8f77e251bb54193f1ab049bdc7",
+    "execution_status": "Individual-page round artifacts; exclude confirmed directory outputs",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_6vegrr/images/205?variant=preview",
+    "image_path": "pool_images/Venice_1482_0205.jpg",
+    "output_path": "data/Venice_1482/fable_f0a68e97e/page-0205.md",
+    "categories": [
+      "mathematical labels",
+      "multiple diagram association",
+      "abbreviated early type"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete proposition statement below page continuation",
+    "review_status": "User validates the previously uncertain e.f subfeature; other checks provisional",
+    "cohort": "Primary individual-page artifacts",
+    "crop_path": "challenge_crops/Venice_1482_0205.png",
+    "crop_box": [
+      0,
+      774,
+      1340,
+      1242
+    ],
+    "id": "Q16",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "User F confirms the e.f reading is faithful. Proposition 27 and the checked construction identifiers are preserved; no error is inferred from the segment one might mathematically expect.",
+    "GT": {
+      "edition": "Venice_1482",
+      "page": 205,
+      "kind": "solid construction and identifiers",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First complete proposition in the target is 27",
+        "On given line a.b construct a solid parallelepiped similar to given c.d",
+        "Three lines forming the given solid angle at c are c.e,c.f,c.g",
+        "The completed construction later refers to the solid m.p"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "415df4e72e5e8a5145ecc0300a8490f62a90926fc56b98a1fd3bf70ae47f6116",
+    "artifact_sha256": "44338499f23cbf8882c4f10d0bc3a474e324f175154ace63cc7eb771de93d3eb"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 72,
+    "screening_rank": 1,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/72?variant=preview",
+    "image_path": "pool_images/Basel_1537_0072.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0072.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First Campanus construction and Greek-letter counterpart",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0072.png",
+    "crop_box": [
+      0,
+      180,
+      1163,
+      774
+    ],
+    "id": "Q17",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "The centre-joining argument preserves internal and external contact cases and the checked a.b.c.d identifiers; figure association is recoverable.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 72,
+      "kind": "Latin construction with figure wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "First Campanus proposition in target is 11",
+        "A line through the centres of two touching circles necessarily passes through the contact",
+        "Proof has the centre-connecting line a.b.c.d",
+        "Both internal and external contact cases are retained"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "bce7f49d09a4e39c853683a2d401fe7632f016cc74265d00be423adc1fde83f9",
+    "artifact_sha256": "12a1960394b295fe8ece650145f126e73a4411f56e07687a4eead7a80c7c44a3"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 61,
+    "screening_rank": 2,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/61?variant=preview",
+    "image_path": "pool_images/Basel_1537_0061.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0061.md",
+    "categories": [
+      "Latin and Greek labels",
+      "multiple diagram association"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First theorem below the upper diagram cluster",
+    "review_status": "User validates one subfeature only",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0061.png",
+    "crop_box": [
+      0,
+      720,
+      1164,
+      1350
+    ],
+    "id": "Q18",
+    "provisional_assessment": "Partial check",
+    "assessment_basis": "User D accepts the displayed β/δ label sentence. No error is assigned to it. Remaining proof identifiers and historical notation require separate checking.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 61,
+      "kind": "Greek point identifiers and diagram wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Problem 2 / Proposition 14",
+        "Construct a square equal to the given rectilinear figure",
+        "The initial figure α is compared with a rectangular parallelogram; the displayed β/δ sentence is accepted by owner Card D",
+        "Equal adjacent sides complete the square immediately; unequal sides trigger extension and semicircle construction",
+        "Text printed to the left of the diagram continues under the diagram"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "89c8f5c7c5a54cd8b939de8a5ed3117fc3021db919e2c19a70b5adf0608a1aa8",
+    "artifact_sha256": "d1d612ad3194cdb687411e1e7d605cebc40a4b14db9482a54756ce0ebbd7b929"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 159,
+    "screening_rank": 3,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/159?variant=preview",
+    "image_path": "pool_images/Basel_1537_0159.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0159.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete theorem and first proof identifiers",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0159.png",
+    "crop_box": [
+      0,
+      180,
+      1147,
+      1026
+    ],
+    "id": "Q19",
+    "provisional_assessment": "Partial check",
+    "assessment_basis": "The reciprocal-side theorem and two directions are recognizable, but exact historical wording/labels and figure caption have not been expert-validated.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 159,
+      "kind": "reciprocal-side theorem and proof wrap",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Campanus Proposition 13",
+        "Two equal parallelograms with one equal angle have reciprocal sides around that angle",
+        "Conversely reciprocal sides around equal angles give equal surfaces",
+        "Both directions of the theorem must be preserved",
+        "The paragraph wraps to the left of the L-shaped figure then continues below it"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "969204c680b3a1f3b8542a720872b2174a2cc6fd795df0fb8d0c429bf3596123",
+    "artifact_sha256": "f9d90d2f6ce189328d203f9f91a466b916c8d8d3690f37e9b947cb745eafd635"
+  },
+  {
+    "edition": "Basel_1537",
+    "page": 366,
+    "screening_rank": 4,
+    "dataset_id": "ds_yp3x8a",
+    "provider": "Fable",
+    "commit": "c69e900c9e93052ecad9124d96ee7c2f033fe15a",
+    "execution_status": "Unknown historical execution mode; sensitivity cohort only",
+    "selection": "Seeded scan screening pool; eligible challenge categories assigned from image before inspecting this output",
+    "image_url": "https://euclides.huma-num.fr/commentaria/api/v1/datasets/ds_yp3x8a/images/366?variant=preview",
+    "image_path": "pool_images/Basel_1537_0366.jpg",
+    "output_path": "data/Basel_1537/fable_c69e900c9/page-0366.md",
+    "categories": [
+      "Latin and Greek labels",
+      "diagram wrap"
+    ],
+    "category_source": "Assistant inspection of scan contact sheets before opening this sampled historical output",
+    "screening_stage": "Locked before detailed comparison",
+    "target": "First complete theorem and identifiers around diagram",
+    "review_status": "Assistant image check; expert validation pending",
+    "cohort": "Execution settings unknown: sensitivity only",
+    "crop_path": "challenge_crops/Basel_1537_0366.png",
+    "crop_box": [
+      0,
+      180,
+      1112,
+      972
+    ],
+    "id": "Q20",
+    "provisional_assessment": "Scoped pass",
+    "assessment_basis": "Upper Latin-letter and lower Greek-letter angle arguments remain separate; the checked parallel-line roles are retained. Printed apparent errors are preserved with editorial notes rather than silently replaced.",
+    "GT": {
+      "edition": "Basel_1537",
+      "page": 366,
+      "kind": "solid-angle theorem and two labeled figures",
+      "GT_source": "Assistant inspection of selected scan crop before opening sampled output",
+      "expected": [
+        "Campanus Proposition 10",
+        "ab and ac meet at a; ed and df meet at d and are respectively parallel",
+        "The two line pairs are not in one plane; their included angles are equal",
+        "Lower Zamberti theorem gives the corresponding Greek-letter formulation",
+        "Do not combine labels from the upper Latin-letter figure with the lower Greek-letter figure"
+      ],
+      "uncertain": [
+        "Historical abbreviation and full-page coverage not independently validated"
+      ],
+      "judgment": null
+    },
+    "image_sha256": "19f60e2799356126b6ca2a6e88f9598a08d079c04c5fc7ff026b43c758165f6a",
+    "artifact_sha256": "815808c60a907b13883a22c2fc94547549c1987b3aa2e470d5ab75e9fbddc98d"
+  }
+]

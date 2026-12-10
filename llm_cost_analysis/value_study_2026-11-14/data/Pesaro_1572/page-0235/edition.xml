@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Converted from lines</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished research data</p>
+      </publicationStmt>
+      <sourceDesc>
+        <biblFull>
+          <titleStmt>
+            <title type="full">EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN&#xA;LATINVM conuersi, commentarijsque quibusdam illustrati.</title>
+            <title type="short">Euclidis elementorum libri XV una cum scholiis antiquis</title>
+            <title type="translated" xml:lang="en">THE FIFTEEN BOOKS OF EUCLID&#39;S ELEMENTS. Together with ancient Scholiums. RECENTLY TRANSLATED INTO LATIN by FEDERICO COMMANDINO OF URBINO, and illustrated with certain commentaries.</title>
+            <editor>Federico Commandino</editor>
+          </titleStmt>
+          <publicationStmt>
+            <pubPlace>Pesaro</pubPlace>
+            <date when="1572">1572</date>
+            <publisher>Camillo Franceschini</publisher>
+            <p>Imprint: PISAVRI, M D LXXII. Cum Priuilegio Pont. Max.</p>
+            <p xml:lang="en">Imprint translation: PISAVRI, 1572. With the Privilege of the Supreme Pontiff.</p>
+            <p>Colophon: PISAVRI. CVM LICENTIA SVPERIORVM. APVD CAMILLVM FRANCISCHINVM. M. D. LXXII.</p>
+            <p xml:lang="en">Colophon translation: PESARO. WITH THE PERMISSION OF THE AUTHORITIES. AT THE HOUSE OF CAMILLO FRANCISCHINI. M. D. LXXII.</p>
+            <p>Digital scan: https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</p>
+            <p>Digital scan: https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</p>
+            <p>Digital scan: https://dlc.mpg.de/image/868383821/6/</p>
+          </publicationStmt>
+          <extent>
+            <measure unit="volume" quantity="1">1 volume(s)</measure>
+            <measure unit="format" quantity="2">2</measure>
+          </extent>
+          <notesStmt>
+            <note type="key">Pesaro_1572</note>
+            <note type="shortTitleSource">Specified in source</note>
+            <note type="verified">true</note>
+            <note type="diagramCropsAvailable">true</note>
+            <note type="isManuscript">false</note>
+            <note type="titlePageStatus">Yes, based on digital facsimile</note>
+            <note type="isElements">true</note>
+            <note type="languages">latin</note>
+            <note type="corpus">origin_eip_csv, dh, axiomatics_16, tps_experiment, Angela_metadata, tps_experiment_reviewed, dotted_lines, dotted_lines_26_elements</note>
+            <note type="books">1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</note>
+            <note type="reprintOf">Pesaro_1619</note>
+            <note type="shelfmark[0].scan">https://www.google.com/books/edition/Euclidis_elementorum_libri_XV/jEoRPuxe_pcC</note>
+            <note type="shelfmark[0].titlePageImg">Pesaro_1572_tp.png</note>
+            <note type="shelfmark[0].copyright">unknown</note>
+            <note type="shelfmark[0].transcriptionAvailable">none</note>
+            <note type="shelfmark[1].volume">1</note>
+            <note type="shelfmark[1].scan">https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#</note>
+            <note type="shelfmark[1].titlePageImg">pesaro_1572_tp_z1ib0x.jpg</note>
+            <note type="shelfmark[1].copyright">Public Domain</note>
+            <note type="shelfmark[1].transcriptionAvailable">none</note>
+            <note type="shelfmark[2].volume">1</note>
+            <note type="shelfmark[2].scan">https://dlc.mpg.de/image/868383821/6/</note>
+            <note type="shelfmark[2].titlePageImg">pesaro_1572_tp_rn4hef.jpg</note>
+            <note type="shelfmark[2].copyright">Public Domain</note>
+            <note type="shelfmark[2].transcriptionAvailable">none</note>
+          </notesStmt>
+        </biblFull>
+        <p>Derived from extracted text lines</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile></facsimile>
+  <text>
+    <body>
+      <pb n="235"></pb>
+      <div type="transcription" n="235">
+        <ab xml:id="transcription_anon_blk_page_235_1" type="running-title">
+          <l xml:id="line_page_235_1_1">LIBER. NONVS.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_2" type="page-number">
+          <l xml:id="line_page_235_2_1">105</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_3" type="paragraph">
+          <l xml:id="line_page_235_3_1">rum æqualiter metietur, atque D ipſum E. Sed vnitas C numerum D metitur per vnitates, quæ ſunt in D. ergo &amp; numerus D ipſum E per vnitates, quæ ſunt in D metitur: ac propterea numerus D ſeipſum multiplicans fecit E. rurſus quoniam vt vnitas C ad D numerum, ita eſt E ad A; vnitas C ipſum D numerum æqualiter metitur, atque E ipſum A. ſed vnitas C ipſum D numerum metitur per vnitates, quæ ſunt in D. quare et E ipſum A per vnitates, quæ ſunt in D metietur: idcirco D ipſum E multiplicans fecit A. Eadem ratione &amp; F ſe ipſum multiplicans fecit G, multiplicans vero G ipſum B fecit. et quoniam D ſe ipſum multiplicans fecit E, multiplicans vero F fecit H; erit vt D ad F, ita E ad H. &amp; ob eandem cauſſam vt D ad F, ita H ad G. vt igitur E ad H, ita H ad G. rurſus quoniam D vtrumque ipſorum E H multiplicans fecit vtrumque A K; erit vt E ad H, ita A ad K. ſed vt E ad H, ita D ad F. &amp; vt igitur D ad F, ita A ad K. Rurſus quoniam vterque D F ipſum H multiplicans vtrumque K L fecit, vt D ad F, ita eſt K ad L. vt autem D ad F, ita erat A ad K. &amp; vt igitur A ad K, ita K ad L. præterea cum F vtrumque H G multiplicans vtrumque L B faciat, erit vt H ad G, ita L ad B. ſed vt H ad G, ita D ad F. ergo &amp; vt D ad F, ita L ad B. oſtenſum autem eſt &amp; vt D ad F, ita &amp; A ad K, &amp; K ad L, &amp; L ad B: quare A K L B numeri deinceps proportionales ſunt. quot igitur inter vtrumque ipſorum A B, &amp; vnitatem C cadunt numeri deinceps proportionales, totidem &amp; inter A B numeri deinceps proportionales cadent, quod demonſtrare oportebat.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_4" type="margin">
+          <l xml:id="line_page_235_4_1">6. com. not.</l>
+          <l xml:id="line_page_235_4_2"></l>
+          <l xml:id="line_page_235_4_3">9. com. not.</l>
+          <l xml:id="line_page_235_4_4"></l>
+          <l xml:id="line_page_235_4_5">10. diffi.</l>
+          <l xml:id="line_page_235_4_6"></l>
+          <l xml:id="line_page_235_4_7">9. com. not.</l>
+          <l xml:id="line_page_235_4_8"></l>
+          <l xml:id="line_page_235_4_9">17. ſeptimi.</l>
+          <l xml:id="line_page_235_4_10"></l>
+          <l xml:id="line_page_235_4_11">17. ſeptimi.</l>
+          <l xml:id="line_page_235_4_12"></l>
+          <l xml:id="line_page_235_4_13">17. ſeptimi.</l>
+          <l xml:id="line_page_235_4_14"></l>
+          <l xml:id="line_page_235_4_15">17. ſeptimi.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_5" type="header2">
+          <l xml:id="line_page_235_5_1">THEOREMA IX. PROPOSITIO. XI.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_6" type="subhead">
+          <l xml:id="line_page_235_6_1">Inter duos numeros quadratos vnus medius proportionalis cadit: et quadratus ad quadratum duplam proportionem habet eius, quam latus habet latus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_7" type="paragraph">
+          <l xml:id="line_page_235_7_1">Sint quadrati numeri A B; et ipſius quidem A latus ſit C, ipſius vero B latus D. Dico inter ipſos A B vnum medium proportionalem cadere, et A ad B duplam proportionem habere eius, quam habet C ad D.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_8" type="diagram">
+          <l xml:id="line_page_235_8_1">horizontal lines labelled A, C, E, D and B, with the numbers 4, 2, 6, 3 and 9</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_9" type="paragraph">
+          <l xml:id="line_page_235_9_1">numerus enim C multiplicans D faciat E: et quoniam A numerus quadratus eſt, cuius latus C; numerus C ſeipſum multiplicans fecit A. eadem ratione et D ſeipſum multiplicans fecit B. Quoniam igitur C vtrumque ipſorum C D multiplicans vtrumque A E fecit, vt C ad D, ita erit A ad E. Rurſus quoniam C multiplicans D ipſum E fecit; et D ſe ipſum multiplicans fecit B; duo numeri C D vnum, &amp; eundem numerum D multiplicantes ipſos E B fecerunt. eſt igitur vt C ad D, ita E ad B. ſed vt C ad D, ita erat A ad E. ergo et vt A ad E, ita E ad B. inter numeros igitur A B vnus medius proportionalis E cadit. Dico et A ad B duplam habere proportionem eius, quam habet C ad D. Quoniam enim tres numeri proportionales ſunt A E B, habebit A ad B duplam proportionem eius, quam habet A ad E. vt autem A ad E, ita C ad D. ergo A ad B duplam proportionem habet eius, quam C latus habet ad latus D. quod oportebat demonſtrare.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_10" type="margin">
+          <l xml:id="line_page_235_10_1">18. diffi.</l>
+          <l xml:id="line_page_235_10_2"></l>
+          <l xml:id="line_page_235_10_3">17. ſeptimi.</l>
+          <l xml:id="line_page_235_10_4"></l>
+          <l xml:id="line_page_235_10_5">11. ſeptimi.</l>
+          <l xml:id="line_page_235_10_6"></l>
+          <l xml:id="line_page_235_10_7">Diff. 19.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_11" type="header2">
+          <l xml:id="line_page_235_11_1">THEOREMA X. PROPOSITIO. XII.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_12" type="subhead">
+          <l xml:id="line_page_235_12_1">Inter duôs numeros cubos duo medij proportionales cadunt, et cubus ad cubum triplam habet proportionem eius, quam latus habet ad latus.</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_13" type="paragraph">
+          <l xml:id="line_page_235_13_1">Sint numeri cubi A B; &amp; ipſius quidem A latus ſit C, ipſius vero B latus D. Dico inter ipſos A B duos medios proportionales cadere; et numerum A ad B triplam habere proportionem eius, quam C habet ad D. numerus enim C ſe ipſum multiplicans faciat E; multiplicans vero D ipſum F faciat, et D ſe ipſum multiplicans fa</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_14" type="signature">
+          <l xml:id="line_page_235_14_1">D d</l>
+        </ab>
+        <ab xml:id="transcription_anon_blk_page_235_15" type="catchword">
+          <l xml:id="line_page_235_15_1">ciat</l>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

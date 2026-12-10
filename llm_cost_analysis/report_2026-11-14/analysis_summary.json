@@ -1,0 +1,362 @@
+{
+  "n_observations": 33,
+  "n_editions": 22,
+  "n_groups": 20,
+  "rates": [
+    {
+      "provider": "Fable",
+      "n": 16,
+      "edition_groups": 15,
+      "median_rate": 0.3808560372873343,
+      "planning_low": 0.1469970670231817,
+      "planning_high": 0.9867633693353661,
+      "median_ci_low": 0.30361504180452675,
+      "median_ci_high": 0.5551143451143451,
+      "empirical_p10": 0.20476650748620961,
+      "empirical_p90": 0.9,
+      "min": 0.12047023195876289,
+      "max": 1.099612676056338,
+      "error_band_log_quantile": 0.9520088144762342
+    },
+    {
+      "provider": "OpenAI",
+      "n": 17,
+      "edition_groups": 15,
+      "median_rate": 0.12543435714285714,
+      "planning_low": 0.06543688343457775,
+      "planning_high": 0.24044204317236617,
+      "median_ci_low": 0.10977009287925696,
+      "median_ci_high": 0.19349474137931033,
+      "empirical_p10": 0.0760798035035035,
+      "empirical_p90": 0.23218565662394844,
+      "min": 0.05983744444444444,
+      "max": 0.2886738851674641,
+      "error_band_log_quantile": 0.6506965046954414
+    }
+  ],
+  "cross_validation": [
+    {
+      "model": "Provider only",
+      "group_mean_absolute_log_error": 0.47989412773411316,
+      "typical_error_factor": 1.6159033137910097,
+      "log_rmse": 0.5476392418401381
+    },
+    {
+      "model": "+ publication year",
+      "group_mean_absolute_log_error": 0.43067039157988096,
+      "typical_error_factor": 1.538288433566265,
+      "log_rmse": 0.5403443918093438
+    },
+    {
+      "model": "+ language",
+      "group_mean_absolute_log_error": 0.41804308537779156,
+      "typical_error_factor": 1.5189861190831762,
+      "log_rmse": 0.4829338751344382
+    },
+    {
+      "model": "+ visual scan quality",
+      "group_mean_absolute_log_error": 0.4868815464236733,
+      "typical_error_factor": 1.627233846293459,
+      "log_rmse": 0.5675608795789563
+    },
+    {
+      "model": "+ automated clarity",
+      "group_mean_absolute_log_error": 0.4770819412039559,
+      "typical_error_factor": 1.6113654758718499,
+      "log_rmse": 0.5589110793448826
+    },
+    {
+      "model": "+ ink density",
+      "group_mean_absolute_log_error": 0.4738053453433785,
+      "typical_error_factor": 1.6060943228587616,
+      "log_rmse": 0.5449060130375792
+    },
+    {
+      "model": "Year + language + quality",
+      "group_mean_absolute_log_error": 0.39224181505968386,
+      "typical_error_factor": 1.4802956259011135,
+      "log_rmse": 0.4805837700509724
+    }
+  ],
+  "cv_improvement_bootstrap": [
+    {
+      "model": "+ publication year",
+      "improvement": 0.04922373615423218,
+      "ci_low": -0.019454507974442762,
+      "ci_high": 0.11287204064741217
+    },
+    {
+      "model": "+ language",
+      "improvement": 0.06185104235632163,
+      "ci_low": -0.06605947143719257,
+      "ci_high": 0.18100889633554207
+    },
+    {
+      "model": "+ visual scan quality",
+      "improvement": -0.006987418689560142,
+      "ci_low": -0.05209314206204188,
+      "ci_high": 0.03639056547755019
+    },
+    {
+      "model": "+ automated clarity",
+      "improvement": 0.0028121865301571876,
+      "ci_low": -0.04225216547462445,
+      "ci_high": 0.04474571946576447
+    },
+    {
+      "model": "+ ink density",
+      "improvement": 0.006088782390734645,
+      "ci_low": -0.049152989035860996,
+      "ci_high": 0.06020981922932046
+    },
+    {
+      "model": "Year + language + quality",
+      "improvement": 0.0876523126744293,
+      "ci_low": -0.046546680445680146,
+      "ci_high": 0.2021871622002255
+    }
+  ],
+  "correlations": [
+    {
+      "provider": "Fable",
+      "factor": "year",
+      "n": 16,
+      "spearman_rho": -0.31516970851820053,
+      "p_unadjusted_exploratory": 0.23443150754404016
+    },
+    {
+      "provider": "Fable",
+      "factor": "visual_score",
+      "n": 16,
+      "spearman_rho": 0.10164123123856857,
+      "p_unadjusted_exploratory": 0.7079894587513011
+    },
+    {
+      "provider": "Fable",
+      "factor": "clarity_score",
+      "n": 16,
+      "spearman_rho": 0.2323529411764706,
+      "p_unadjusted_exploratory": 0.38651134990798475
+    },
+    {
+      "provider": "Fable",
+      "factor": "ink_fraction",
+      "n": 16,
+      "spearman_rho": 0.2529411764705882,
+      "p_unadjusted_exploratory": 0.34456303133749866
+    },
+    {
+      "provider": "Fable",
+      "factor": "output_tokens_per_page",
+      "n": 16,
+      "spearman_rho": 0.95,
+      "p_unadjusted_exploratory": 1.834617266858831e-08
+    },
+    {
+      "provider": "OpenAI",
+      "factor": "year",
+      "n": 17,
+      "spearman_rho": -0.5384168018354654,
+      "p_unadjusted_exploratory": 0.02576497612975688
+    },
+    {
+      "provider": "OpenAI",
+      "factor": "visual_score",
+      "n": 17,
+      "spearman_rho": 0.05279788894075785,
+      "p_unadjusted_exploratory": 0.840503770120881
+    },
+    {
+      "provider": "OpenAI",
+      "factor": "clarity_score",
+      "n": 17,
+      "spearman_rho": 0.0,
+      "p_unadjusted_exploratory": 1.0
+    },
+    {
+      "provider": "OpenAI",
+      "factor": "ink_fraction",
+      "n": 17,
+      "spearman_rho": 0.35539215686274517,
+      "p_unadjusted_exploratory": 0.16154091235760826
+    },
+    {
+      "provider": "OpenAI",
+      "factor": "output_tokens_per_page",
+      "n": 17,
+      "spearman_rho": 0.9877450980392157,
+      "p_unadjusted_exploratory": 1.6270834281737186e-13
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "Primary",
+      "provider": "Fable",
+      "n": 16,
+      "median_rate": 0.3811305894308943
+    },
+    {
+      "scenario": "Primary",
+      "provider": "OpenAI",
+      "n": 17,
+      "median_rate": 0.12543435714285714
+    },
+    {
+      "scenario": "Without Venice_1482",
+      "provider": "Fable",
+      "n": 15,
+      "median_rate": 0.3666666666666667
+    },
+    {
+      "scenario": "Without Venice_1482",
+      "provider": "OpenAI",
+      "n": 17,
+      "median_rate": 0.12543435714285714
+    },
+    {
+      "scenario": "Reconciled or explicit page counts only",
+      "provider": "Fable",
+      "n": 9,
+      "median_rate": 0.33281746031746035
+    },
+    {
+      "scenario": "Reconciled or explicit page counts only",
+      "provider": "OpenAI",
+      "n": 8,
+      "median_rate": 0.14011417857142855
+    },
+    {
+      "scenario": "Exclude partial Paris_1794 log",
+      "provider": "Fable",
+      "n": 16,
+      "median_rate": 0.3811305894308943
+    },
+    {
+      "scenario": "Exclude partial Paris_1794 log",
+      "provider": "OpenAI",
+      "n": 16,
+      "median_rate": 0.1316380212680578
+    }
+  ],
+  "exclusions": [
+    {
+      "edition": "Basel_1537",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Basel_1537",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Kiel_and_Leipzig_1699",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Kiel_and_Leipzig_1699",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Lyon_1557",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Lyon_1557",
+      "provider": "Fable",
+      "reason": "Partial log has a conflicting output-path edition; excluded"
+    },
+    {
+      "edition": "Lyon_1603",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Lyon_1672",
+      "provider": "Fable",
+      "reason": "Unique provider page count unresolved"
+    },
+    {
+      "edition": "Nuremberg_1821",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1615",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1615",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1634",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1634",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1639",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1639",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1667",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1685",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1794",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Paris_1814_vol1",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Rome_1574_vol1",
+      "provider": "Fable",
+      "reason": "Tiny cost fragment cannot be paired with 734 pages"
+    },
+    {
+      "edition": "Seville_1576",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Strasbourg_1564",
+      "provider": "Fable",
+      "reason": "No recorded cost"
+    },
+    {
+      "edition": "Venice_1482",
+      "provider": "OpenAI",
+      "reason": "No recorded cost"
+    }
+  ],
+  "paired_n": 11,
+  "paired_median_ratio": 2.4543392517134217,
+  "max_year": 1821,
+  "min_year": 1482
+}
