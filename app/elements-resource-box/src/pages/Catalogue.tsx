@@ -39,6 +39,8 @@ import { AuthContext } from "../contexts/Auth.ts";
 import { Switch, SwitchOption } from "../components/map/Switch.tsx";
 import { Stats } from "../components/Stats.tsx";
 import { exportCitationsAsRTF } from "../utils/chicagoCitationExport";
+import { exportCitationsAsBibTeX } from "../utils/bibtexCitationExport";
+import { exportCitationsAsRIS } from "../utils/risCitationExport";
 import { useLocalStorage } from "usehooks-ts";
 import { withAppBasePath } from "../utils/basePath";
 import { PiArrowBendDownRightBold } from "react-icons/pi";
@@ -251,6 +253,16 @@ const SecondaryActionButton = styled(ExportButton)`
 
 const DetectReprintsButton = styled(SecondaryActionButton)``;
 
+const CitationExportSelect = styled.select`
+  background-color: white;
+  color: ${SEA_COLOR};
+  border: 1px solid ${SEA_COLOR};
+  border-radius: 0.25rem;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+`;
+
 const ExpandIcon = styled.div`
   display: flex;
   align-items: center;
@@ -419,15 +431,23 @@ export function Catalogue() {
     });
   };
 
-  const handleExportCitations = async () => {
+  const handleExportCitations = async (
+    format: "chicago" | "bibtex" | "ris",
+  ) => {
     setIsExporting(true);
     try {
       const itemsForExport = await fetchAllItemsForExport();
       const timestamp = new Date().toISOString().slice(0, 10);
-      exportCitationsAsRTF(
-        itemsForExport,
-        `chicago_citations_${timestamp}.rtf`,
-      );
+      if (format === "chicago") {
+        exportCitationsAsRTF(
+          itemsForExport,
+          `chicago_citations_${timestamp}.rtf`,
+        );
+      } else if (format === "bibtex") {
+        exportCitationsAsBibTeX(itemsForExport, `citations_${timestamp}.bib`);
+      } else {
+        exportCitationsAsRIS(itemsForExport, `citations_${timestamp}.ris`);
+      }
     } finally {
       setIsExporting(false);
     }
@@ -860,14 +880,28 @@ export function Catalogue() {
           </ViewModeToggle>
 
           <CatalogueActions>
-            <SecondaryActionButton
-              onClick={handleExportCitations}
+            <CitationExportSelect
+              aria-label="Export citations"
+              value=""
+              onChange={(event) => {
+                const format = event.target.value;
+                if (
+                  format === "chicago" ||
+                  format === "bibtex" ||
+                  format === "ris"
+                ) {
+                  void handleExportCitations(format);
+                }
+              }}
               disabled={isExporting}
             >
-              {isExporting
-                ? "Exporting citations..."
-                : "Export Citations (Chicago Style)"}
-            </SecondaryActionButton>
+              <option value="" disabled>
+                {isExporting ? "Exporting citations..." : "Export citations"}
+              </option>
+              <option value="chicago">Chicago style (.rtf)</option>
+              <option value="bibtex">BibTeX (.bib)</option>
+              <option value="ris">RIS (.ris)</option>
+            </CitationExportSelect>
             {token && (
               <DetectReprintsButton
                 onClick={handleDetectReprints}

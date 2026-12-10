@@ -11,7 +11,7 @@ We already integrated an LLM based subject classification of the editions, espec
 * Adapt the prompt if needed and conduct small experiments with limited number of editions, to test the adaptations.
 * Once we are satisfied, re-run the classifications on all of the editions to update the old classifications and classify the new editions.
 
-# Add manuscripts to the catalog [IN PROGRESS: Liri]
+# Add manuscripts to the catalog [PENDING REVIEW: Mia & Liri]
 
 This is a request received from multiple scholars at CIRM, Oct 2026.
 
@@ -146,12 +146,6 @@ This is a request received from multiple scholars at CIRM, Oct 2026.
 
 Currently, anonymous users can view only some of the metadata available on the edition. Many details are only available in the edit mode, which is accessible only to authenticated users. We need to enhance it, so all users will be to see the metadata. In particular, scholars at the CIRM conference (Oct 2026) asked to see shelfmarks.
 
-# Download as bibtex
-
-This is a request received from Catherine Goldstein, Oct 2026.
-
-Allow users to download bibtex files from the catalog, based on their search.
-
 # Add Russian editions
 
 This is a request received from Andrei Rodin, Oct 2026.
@@ -170,19 +164,11 @@ This is a request received from Catherine Goldstein, Oct 2026.
 
 Currently, we only support "or" logic in the catalog. So, if a user searches for editions that contain certain books of the Elements, and specifies "Book I", "Book VII" they will get all editions that include either books. However, ths is not intuitive and does not allow users to search for editions that include, for example, both Book I and Book VII. We need to integrate an intuitive, user-friendly, was to conduct such search, without complicating the UI.
 
-# Add acknowledgment page to the platform
+# Add acknowledgment page to the platform [PENDING: Mia]
 
 This is a request received from Vincenzo, Oct 2026.
 
 Add an acknowledgment page that mentions the all the researchers and funding sources of the project, including scholars that contributed by sending catalogs, feedbacks, etc.
-
-# Add Spanish and British editions [Reviewed, ready for action]
-
-This is a request received from Vincenzo, Oct 2026.
-
-A british scholar sent Vincenzo a list of Spanish and British editions to be added to the catalog (see email titled "Spanish anf British"). We need to both add them, and add the scholar's name to the acknowledgment page.
-
-Summary from the sources is at [this doc](https://docs.google.com/document/d/1o31L6fSTd4iv-RzofF5B-I3Sw-9Aum_7/edit?usp=sharing&ouid=107005912857829665978&rtpof=true&sd=true).
 
 # Add Scandinavian editions
 
