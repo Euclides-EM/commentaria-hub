@@ -46,3 +46,13 @@ go build -tags nogocv -o /srv/euclides/bin/ocrflow-api ./cmd/ocrflow
 
 Go to swagger UI at: http://localhost:8085/swagger/index.html
 And to the viewer at: http://localhost:8085/ui/viewer/viewer.html
+
+# Review suspected duplicate print editions
+
+From `ocrflow/`, run:
+
+```sh
+go run ./cmd/print-duplicates -out print-duplicates.md
+```
+
+The command reads `store/items_metadata/items_print.csv` and joins title-page and imprint transcriptions from `store/items_metadata/paratext_transcriptions.csv`. Use `-prints` and `-paratext` to select other CSV files. It reports connected clusters and the evidence and heuristic certainty for each matching pair; cluster membership alone does not mean every pair matches. Equal USTC IDs, matching author/editor, city and year, and similar title-page text can identify candidates. Text comparison ignores case and repeated whitespace and allows approximate matches. Conflicting years, USTC IDs, cities, or substantially different title text lower certainty; author, city and year alone are also low certainty. See [the review of selected candidates](print-duplicates-review.md) for examples and limitations. Review the report before treating records as duplicates.
