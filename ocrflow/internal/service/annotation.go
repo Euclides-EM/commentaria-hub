@@ -431,6 +431,10 @@ func (a *Annotation) CreateFromZip(aum *annotation.UploadMetadata, save func(dst
 	if err != nil {
 		return nil, fmt.Errorf("failed to infer pages from uploaded annotations: %w", err)
 	}
+	if len(pages) == 0 {
+		os.RemoveAll(a.fileSysMgt.DatasetAnnotationAltoDir(ann))
+		return nil, fmt.Errorf("no page-NNNN.xml files found in uploaded %s annotations, check that the selected format matches the archive", aum.Format)
+	}
 	ann.Pages = pagesparser.ToString(pages)
 
 	if ann.GroundTruth {
@@ -757,7 +761,7 @@ func (a *Annotation) getAnnotationIndexUncached(datasetID, id string, ann *annot
 }
 
 func (a *Annotation) Delete(datasetID string, annotationID string, fileSysClean bool) error {
-	ann, err := a.Get(datasetID, annotationID)
+	ann, err := a.getWithoutFallback(datasetID, annotationID)
 	if err != nil {
 		return fmt.Errorf("failed to get annotation: %w", err)
 	}
