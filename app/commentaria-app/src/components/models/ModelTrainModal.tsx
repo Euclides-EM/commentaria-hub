@@ -350,7 +350,9 @@ export function ModelTrainModal({
               disabled={isSaving}
             />
             <span>
-              <span className="block font-medium">Run manually on GPU farm</span>
+              <span className="block font-medium">
+                Run manually on GPU farm
+              </span>
               <span className="block text-gray-500">
                 Prepare a downloadable job bundle instead of submitting it over
                 SSH. The job details will include the instructions and download

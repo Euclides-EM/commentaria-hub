@@ -35,6 +35,9 @@ func ToString(pages []int) string {
 }
 
 func IntRange(pageStr string) ([]int, error) {
+	if pageStr == "" {
+		return nil, nil
+	}
 	ranges := strings.Split(pageStr, ",")
 	var pages []int
 	for _, r := range ranges {
